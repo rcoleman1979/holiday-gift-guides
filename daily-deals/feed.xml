@@ -5,8 +5,18 @@
     <link>https://pykkd.com/daily-deals/</link>
     <description>Today's featured deal of the day from a few deal sites. Two picks each morning, with a link to see them all.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:15:19 -0600</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:54:13 -0600</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Today's deals, Dec 9</title>
+      <link>https://pykkd.com/daily-deals/</link>
+      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 05:53:58 -0600</pubDate>
+      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-09/13deals.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Transforming Remote Control Cars - It&#x27;s a car, it&#x27;s a robot... it&#x27;s BOTH!</strong><br>13 Deals · $14.99</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-09/tanga.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Vera Bradley Poppy Meadow East West Tote Bag</strong><br>Tanga · $18.99</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
+      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-09/13deals.jpg" length="90011" type="image/jpeg" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-09/13deals.jpg" medium="image" type="image/jpeg" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-09/tanga.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>Today's deals, Dec 8</title>
       <link>https://pykkd.com/daily-deals/</link>
@@ -66,16 +76,6 @@
       <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-03/thatdailydeal.jpg" length="61556" type="image/jpeg" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-03/thatdailydeal.jpg" medium="image" type="image/jpeg" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-03/13deals.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Today's deals, Dec 2</title>
-      <link>https://pykkd.com/daily-deals/</link>
-      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 05:55:37 -0600</pubDate>
-      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-02/sidedeal.webp" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>2-Pack: Spectrum Optics EasyMicro 60X-120X LED Lighted Zoom Microscope</strong><br>SideDeal · 2 for $19.99</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-02/thatdailydeal.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Retro Handheld Game Console With Built in Games - Random color</strong><br>That Daily Deal · $19.99</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
-      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-02/sidedeal.webp" length="220272" type="image/webp" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-02/sidedeal.webp" medium="image" type="image/webp" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-02/thatdailydeal.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
