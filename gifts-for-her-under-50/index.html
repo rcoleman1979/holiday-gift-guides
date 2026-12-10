@@ -204,6 +204,30 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
 .sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
 .dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
 .dd-sub .sched{display:inline;margin:0 0 0 .5rem}
@@ -268,6 +292,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <div id="main"><main>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../category/for-her/">For Her</a></li><li aria-current="page">Christmas Gifts for Her Under $50</li></ol></nav>
 <header class="ghead has-gi cc-for-her"><span class="kicker">For Her gift guide</span><h1>Christmas Gifts for Her Under $50</h1><p>Cozy, trendy gifts that feel far more expensive than they are. Here&#x27;s every product from the pin, perfect for your wife, mom, sister, girlfriend or best friend.</p><p class="upd">Last checked: <time datetime="2026-11-15">November 15, 2026</time></p><span class="gi" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><polygon points="26,10 74,10 86,26 86,92 14,92 14,26" fill="#fc3a27"/><circle cx="50" cy="24" r="7" fill="#1b0e17"/><rect x="30" y="52" width="40" height="5" rx="2" fill="#f3ebe2" /><rect x="30" y="66" width="28" height="5" rx="2" fill="#f3ebe2" /></svg></span></header>
+<figure class="gphoto cc-for-her"><img src="../img/guides/gifts-for-her.webp" width="1200" height="1200" decoding="async" fetchpriority="high" alt="Silk scarf, jewelry box, perfume, pink and cream roses and a candle on marble"></figure>
 <section class="cmp" aria-labelledby="h-cmp"><h2 id="h-cmp">Compare at a glance</h2><div class="tw"><table><thead><tr><th scope="col">Pick</th><th scope="col">Best for</th><th scope="col">Key feature</th></tr></thead><tbody><tr><td data-l="Pick"><a href="#pick-1">1. STANLEY Quencher H2.0 FlowState Tumbler 40 oz</a></td><td data-l="Best for">Anyone who sips water all day and likes a big cup</td><td data-l="Key feature">The viral 40 oz Quencher keeps water cold all day</td></tr><tr><td data-l="Pick"><a href="#pick-2">2. LANEIGE Lip Sleeping Mask</a></td><td data-l="Best for">Anyone with dry, chapped lips in winter</td><td data-l="Key feature">A cult-favorite overnight lip mask that leaves lips soft and smooth by morning</td></tr><tr><td data-l="Pick"><a href="#pick-3">3. Owala FreeSip Insulated Water Bottle 24 oz</a></td><td data-l="Best for">Gym-goers and commuters who want a leak-proof bottle</td><td data-l="Key feature">The FreeSip spout lets her sip upright or swig from the wide mouth, and it&#x27;s leakproof in a bag</td></tr><tr><td data-l="Pick"><a href="#pick-4">4. Kitsch Satin Pillowcase with Zipper</a></td><td data-l="Best for">Anyone who wants smoother hair and skin overnight</td><td data-l="Key feature">Satin is gentler on hair and skin than cotton, helping reduce frizz and sleep creases</td></tr><tr><td data-l="Pick"><a href="#pick-5">5. PAVILIA Plush Sherpa Fleece Robe</a></td><td data-l="Best for">Anyone who loves lounging around the house in something cozy</td><td data-l="Key feature">An ultra-soft sherpa-lined robe that&#x27;s like wearing a warm blanket</td></tr><tr><td data-l="Pick"><a href="#pick-6">6. LifeAround2Angels Bath Bombs Gift Set (12)</a></td><td data-l="Best for">Bath lovers who like a little treat after a long day</td><td data-l="Key feature">A colorful set of a dozen bath bombs for relaxing self-care nights</td></tr><tr><td data-l="Pick"><a href="#pick-7">7. BAGSMART Travel Jewelry Organizer Roll</a></td><td data-l="Best for">Travelers who don&#x27;t want tangled necklaces</td><td data-l="Key feature">A compact roll that keeps necklaces untangled and rings and earrings organized when she travels</td></tr></tbody></table></div></section>
 
 

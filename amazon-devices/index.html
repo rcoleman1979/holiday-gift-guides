@@ -204,6 +204,30 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
 .sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
 .dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
 .dd-sub .sched{display:inline;margin:0 0 0 .5rem}
@@ -268,6 +292,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <div id="main"><main>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../category/tech/">Tech</a></li><li aria-current="page">Top 10 Amazon Devices: Ring, Echo, Fire TV, Kindle &amp; Blink</li></ol></nav>
 <header class="ghead has-gi cc-tech"><span class="kicker">Tech gift guide</span><h1>Top 10 Amazon Devices: Ring, Echo, Fire TV, Kindle &amp; Blink</h1><p>Amazon&#x27;s own gadgets make some of the easiest gifts to set up and use every day, and they all work together through Alexa. The Ring Battery Doorbell 2K leads the list, joined by the Fire TV Stick 4K Plus and the hands-free Fire TV Cube for streaming, the Echo Dot Max smart speaker and Echo Show 5 smart display, and the redesigned Kindle for distraction-free reading. For home security there&#x27;s the battery-powered Ring Outdoor Cam 2K and the wire-free Blink Outdoor 2K+ Floodlight Camera, plus an Amazon Ember 40-inch Fire TV for the bedroom or dorm and a Fire HD 8 Kids tablet with a kid-proof case. Some subscriptions, such as Ring Protect, Blink plans and Amazon Kids+, are optional and sold separately, so check each listing on Amazon for current details.</p><p class="upd">Last checked: <time datetime="2026-11-15">November 15, 2026</time></p><span class="gi" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="26" y="10" width="48" height="80" rx="11" fill="#f3ebe2" /><circle cx="50" cy="64" r="18" fill="#1b0e17"/><circle cx="50" cy="64" r="8" fill="#fc3a27"/><circle cx="50" cy="30" r="7" fill="#1b0e17"/></svg></span></header>
+
 <section class="cmp" aria-labelledby="h-cmp"><h2 id="h-cmp">Compare at a glance</h2><div class="tw"><table><thead><tr><th scope="col">Pick</th><th scope="col">Best for</th><th scope="col">Key feature</th></tr></thead><tbody><tr><td data-l="Pick"><a href="#pick-1">1. Ring Battery Doorbell 2K (newest model)</a></td><td data-l="Best for">Homeowners who want an easy doorbell camera</td><td data-l="Key feature">The Ring Battery Doorbell 2K shows who&#x27;s at the door in crisp Retinal 2K video</td></tr><tr><td data-l="Pick"><a href="#pick-2">2. Amazon Fire TV Stick 4K Plus</a></td><td data-l="Best for">Anyone who wants smooth 4K streaming</td><td data-l="Key feature">Amazon&#x27;s Fire TV Stick 4K Plus streams in 4K with Wi-Fi 6 and an Alexa Voice Remote</td></tr><tr><td data-l="Pick"><a href="#pick-3">3. Amazon Echo Dot Max (newest model)</a></td><td data-l="Best for">Alexa users who want better sound in a small speaker</td><td data-l="Key feature">The Echo Dot Max is Amazon&#x27;s room-filling Alexa speaker</td></tr><tr><td data-l="Pick"><a href="#pick-4">4. Amazon Kindle 16GB (newest model)</a></td><td data-l="Best for">Readers who want a simple, light Kindle</td><td data-l="Key feature">The redesigned Kindle is thinner, lighter and faster</td></tr><tr><td data-l="Pick"><a href="#pick-5">5. Blink Outdoor 2K+ Floodlight Camera (newest…</a></td><td data-l="Best for">Homeowners who want a light and camera in one</td><td data-l="Key feature">Blink&#x27;s Outdoor 2K+ Floodlight Camera pairs 2K video</td></tr><tr><td data-l="Pick"><a href="#pick-6">6. Amazon Fire TV Cube</a></td><td data-l="Best for">Anyone who wants hands-free TV control with Alexa</td><td data-l="Key feature">The Fire TV Cube is Amazon&#x27;s fastest streaming player, with hands-free Alexa built in</td></tr><tr><td data-l="Pick"><a href="#pick-7">7. Amazon Echo Show 5 (newest model)</a></td><td data-l="Best for">Anyone who wants a small smart display by the bed</td><td data-l="Key feature">The newest Echo Show 5 is a compact smart display for a nightstand</td></tr><tr><td data-l="Pick"><a href="#pick-8">8. Ring Outdoor Cam 2K (newest model)</a></td><td data-l="Best for">Homeowners who want a wire-free outdoor camera</td><td data-l="Key feature">The Ring Outdoor Cam 2K is a battery-powered</td></tr><tr><td data-l="Pick"><a href="#pick-9">9. Amazon Ember 40&quot; 2-Series with Fire TV</a></td><td data-l="Best for">Bedrooms, dorms and small spaces</td><td data-l="Key feature">The Amazon Ember 40-inch 2-Series is a Full HD smart TV with Fire TV built in, Wi-Fi 6</td></tr><tr><td data-l="Pick"><a href="#pick-10">10. Amazon Fire HD 8 Kids Tablet (ages 3-7)</a></td><td data-l="Best for">Young kids, ages 3 to 7</td><td data-l="Key feature">The Fire HD 8 Kids tablet is a full tablet (not a toy) for ages 3 to 7, with a kid-proof case</td></tr></tbody></table></div></section>
 
 

@@ -204,6 +204,30 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
 .sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
 .dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
 .dd-sub .sched{display:inline;margin:0 0 0 .5rem}
@@ -268,6 +292,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <div id="main"><main>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../category/beauty/">Beauty</a></li><li aria-current="page">Top 10 Sunscreen &amp; SPF Must-Haves: K-Beauty Sun Serums, EltaMD, Supergoop &amp; Tinted SPF</li></ol></nav>
 <header class="ghead has-gi cc-beauty"><span class="kicker">Beauty gift guide</span><h1>Top 10 Sunscreen &amp; SPF Must-Haves: K-Beauty Sun Serums, EltaMD, Supergoop &amp; Tinted SPF</h1><p>The sunscreens and SPF picks worth keeping in your bag, on your vanity and by the door, from featherlight K-beauty sun serums to cult-favorite daily face formulas. EltaMD UV Clear leads the list, joined by medicube No Cast Just Glow, Supergoop! Unseen, Anua Zero-Cast and La Roche-Posay Anthelios Melt-In Milk, plus a SKIN1004 Hyalu-Cica sun serum duo, the Abib Quick Sunstick, CeraVe tinted mineral sunscreen, Jack Black SPF lip balm and a Neutrogena Beach Defense stick for on-the-go reapplying. Splurge-worthy favorites and affordable everyday staples.</p><p class="upd">Last checked: <time datetime="2026-11-15">November 15, 2026</time></p><span class="gi" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span></header>
+
 <section class="cmp" aria-labelledby="h-cmp"><h2 id="h-cmp">Compare at a glance</h2><div class="tw"><table><thead><tr><th scope="col">Pick</th><th scope="col">Best for</th><th scope="col">Key feature</th></tr></thead><tbody><tr><td data-l="Pick"><a href="#pick-1">1. EltaMD UV Clear Face Sunscreen SPF 46</a></td><td data-l="Best for">Anyone with sensitive or acne-prone skin</td><td data-l="Key feature">A cult favorite with tens of thousands of reviews: an oil-free</td></tr><tr><td data-l="Pick"><a href="#pick-2">2. medicube No Cast Just Glow Sunscreen</a></td><td data-l="Best for">Anyone who wants a glowy, no-white-cast sunscreen</td><td data-l="Key feature">medicube&#x27;s SPF 50 sunscreen with collagen goes on with no white cast and leaves a soft</td></tr><tr><td data-l="Pick"><a href="#pick-3">3. Supergoop! Unseen Sunscreen SPF 50</a></td><td data-l="Best for">Anyone who wants an invisible sunscreen under makeup</td><td data-l="Key feature">The cult-favorite invisible SPF 50 with a silky</td></tr><tr><td data-l="Pick"><a href="#pick-4">4. Anua Zero-Cast Moisturizing Sunscreen</a></td><td data-l="Best for">Anyone with dry skin who wants no white cast</td><td data-l="Key feature">Anua&#x27;s SPF 50 is a lightweight moisturizing sunscreen designed for zero white cast</td></tr><tr><td data-l="Pick"><a href="#pick-5">5. La Roche-Posay Anthelios Melt-In Milk</a></td><td data-l="Best for">Anyone who wants a classic, high-protection sunscreen</td><td data-l="Key feature">La Roche-Posay&#x27;s Anthelios Melt-In Milk is a fast-absorbing SPF 60 lotion for face</td></tr><tr><td data-l="Pick"><a href="#pick-6">6. SKIN1004 Hyalu-Cica Sun Serum Duo</a></td><td data-l="Best for">Anyone who wants a light sun serum</td><td data-l="Key feature">SKIN1004&#x27;s Hyalu-Cica Water-Fit Sun Serum feels more like a watery serum than a sunscreen</td></tr><tr><td data-l="Pick"><a href="#pick-7">7. Abib Quick Sunstick Protection Bar</a></td><td data-l="Best for">Anyone who reapplies sunscreen on the go</td><td data-l="Key feature">A glowy SPF 50+ sun stick from Abib that glides on without sticky fingers</td></tr><tr><td data-l="Pick"><a href="#pick-8">8. CeraVe Tinted Mineral Sunscreen SPF 30</a></td><td data-l="Best for">Anyone with sensitive skin who wants a mineral SPF</td><td data-l="Key feature">CeraVe&#x27;s tinted mineral SPF 30 moisturizer evens out the look of skin with a sheer tint</td></tr><tr><td data-l="Pick"><a href="#pick-9">9. Jack Black SPF 25 Lip Balm</a></td><td data-l="Best for">Golfers, runners and anyone outdoors</td><td data-l="Key feature">Jack Black&#x27;s SPF 25 lip balm with shea butter and vitamin E keeps lips soft</td></tr><tr><td data-l="Pick"><a href="#pick-10">10. Neutrogena Beach Defense SPF 50 Stick</a></td><td data-l="Best for">Beachgoers and parents reapplying on kids</td><td data-l="Key feature">A mess-free SPF 50 sunscreen stick that&#x27;s water-resistant and easy to swipe on shoulders</td></tr></tbody></table></div></section>
 
 

@@ -204,6 +204,30 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
 .sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
 .dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
 .dd-sub .sched{display:inline;margin:0 0 0 .5rem}
@@ -268,6 +292,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <div id="main"><main>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../category/home-kitchen/">Home &amp; Kitchen</a></li><li aria-current="page">Top 10 Best Kitchen Knife Sets: Ninja NeverDull, Henckels Statement, Cuisinart &amp; Wüsthof</li></ol></nav>
 <header class="ghead has-gi cc-home-kitchen"><span class="kicker">Home &amp; Kitchen gift guide</span><h1>Top 10 Best Kitchen Knife Sets: Ninja NeverDull, Henckels Statement, Cuisinart &amp; Wüsthof</h1><p>Knife sets that cover everyday cooking, from block sets with built-in sharpeners to a compact chef&#x27;s set and a set of steak knives for the table. The Ninja NeverDull 14-piece system leads the list, followed by the Henckels Statement 15-piece block set, Cuisinart&#x27;s ColorCore 10-piece set with blade covers, the Cuisinart 15-piece triple-rivet block set and Farberware&#x27;s 15-piece set with a wood block. Rounding it out: the Wüsthof Gourmet 16-piece block set, McCook and Astercook 15-piece sets with built-in sharpeners, a Henckels 8-piece steak knife set and the Wüsthof Gourmet 4-piece chef&#x27;s knife set. Piece counts come from each Amazon listing. Check each listing on Amazon for current details.</p><p class="upd">Last checked: <time datetime="2026-11-15">November 15, 2026</time></p><span class="gi" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="12" width="28" height="12" rx="5" fill="#b8210f" /><rect x="18" y="22" width="64" height="64" rx="14" fill="#f3ebe2" /><rect x="28" y="36" width="44" height="28" rx="7" fill="#1b0e17" /><circle cx="36" cy="76" r="4" fill="#fc3a27"/><circle cx="50" cy="76" r="4" fill="#d9cbb8"/><circle cx="64" cy="76" r="4" fill="#d9cbb8"/></svg></span></header>
+
 <section class="cmp" aria-labelledby="h-cmp"><h2 id="h-cmp">Compare at a glance</h2><div class="tw"><table><thead><tr><th scope="col">Pick</th><th scope="col">Best for</th><th scope="col">Key feature</th></tr></thead><tbody><tr><td data-l="Pick"><a href="#pick-1">1. Ninja NeverDull 14-Piece Knife System with…</a></td><td data-l="Best for">Home cooks who never get around to sharpening</td><td data-l="Key feature">German stainless steel knives in a block with NeverDull sharpening built in: swipe the lever…</td></tr><tr><td data-l="Pick"><a href="#pick-2">2. Henckels Statement 15-Piece Knife Block Set</a></td><td data-l="Best for">Anyone replacing a mismatched knife drawer</td><td data-l="Key feature">A full-tang, triple-rivet set from the Zwilling-founded Henckels line: paring</td></tr><tr><td data-l="Pick"><a href="#pick-3">3. Cuisinart ColorCore 10-Piece Knife Set with…</a></td><td data-l="Best for">First apartments and small kitchens without counter space</td><td data-l="Key feature">Five color-coded stainless steel knives, each with its own blade guard</td></tr><tr><td data-l="Pick"><a href="#pick-4">4. Cuisinart 15-Piece Triple Rivet Block Knife…</a></td><td data-l="Best for">Cooks who want a full set with a bright white look</td><td data-l="Key feature">Forged full-tang high-carbon stainless steel with white triple-riveted handles: chef, slicing</td></tr><tr><td data-l="Pick"><a href="#pick-5">5. Farberware 15-Piece Kitchen Knife Set with…</a></td><td data-l="Best for">New homes, college apartments and registries</td><td data-l="Key feature">High-carbon stainless steel blades with satin-finish handles in a black pinewood block</td></tr><tr><td data-l="Pick"><a href="#pick-6">6. WÜSTHOF Gourmet 16-Piece Knife Block Set</a></td><td data-l="Best for">Anyone who wants German-made Solingen knives</td><td data-l="Key feature">Laser-cut high-carbon stainless steel from Solingen, Germany, with triple-riveted handles</td></tr><tr><td data-l="Pick"><a href="#pick-7">7. McCook 15-Piece Knife Block Set with…</a></td><td data-l="Best for">Anyone who wants a sharpener built into the block</td><td data-l="Key feature">Forged German stainless steel with stainless handles</td></tr><tr><td data-l="Pick"><a href="#pick-8">8. Astercook 15-Piece Knife Set with Block and…</a></td><td data-l="Best for">Kitchens with a black or modern look</td><td data-l="Key feature">Black-coated German stainless steel knives in a black hardwood block</td></tr><tr><td data-l="Pick"><a href="#pick-9">9. HENCKELS Razor-Sharp Steak Knife Set of 8</a></td><td data-l="Best for">Steak nights and hosts who need a full table set</td><td data-l="Key feature">Eight 4.5-inch serrated steak knives with triple-riveted handles</td></tr><tr><td data-l="Pick"><a href="#pick-10">10. WÜSTHOF Gourmet 4-Piece Chef&#x27;s Knife Set</a></td><td data-l="Best for">Cooks who only want the essentials</td><td data-l="Key feature">A compact starter set of the knives that get used most: an 8-inch chef&#x27;s knife</td></tr></tbody></table></div></section>
 
 

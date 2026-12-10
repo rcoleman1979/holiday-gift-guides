@@ -204,6 +204,30 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
 .sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
 .dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
 .dd-sub .sched{display:inline;margin:0 0 0 .5rem}
@@ -268,6 +292,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <div id="main"><main>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../category/kids/">Kids</a></li><li aria-current="page">Top 10 Family Game Night Gifts</li></ol></nav>
 <header class="ghead has-gi cc-kids"><span class="kicker">Kids gift guide</span><h1>Top 10 Family Game Night Gifts</h1><p>Board games, card games and party games that get everyone around the table. CATAN, Ticket to Ride Legacy, Scrabble Deluxe, Telestrations, Azul, Codenames, Hues and Cues, Sushi Go Party!, Incohearent and Monopoly Deal, with picks for strategy fans, little kids and laugh-out-loud party nights.</p><p class="upd">Last checked: <time datetime="2026-11-15">November 15, 2026</time></p><span class="gi" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span></header>
+
 <section class="cmp" aria-labelledby="h-cmp"><h2 id="h-cmp">Compare at a glance</h2><div class="tw"><table><thead><tr><th scope="col">Pick</th><th scope="col">Best for</th><th scope="col">Key feature</th></tr></thead><tbody><tr><td data-l="Pick"><a href="#pick-1">1. CATAN Board Game (6th Edition)</a></td><td data-l="Best for">Families and friends who like strategy games</td><td data-l="Key feature">The 6th edition of CATAN, the trade-build-settle classic that made modern board games a family…</td></tr><tr><td data-l="Pick"><a href="#pick-2">2. Ticket to Ride Legacy: Legends of the West</a></td><td data-l="Best for">Groups who want a game that changes over many nights</td><td data-l="Key feature">Ticket to Ride Legacy: Legends of the West turns the beloved train game into an evolving…</td></tr><tr><td data-l="Pick"><a href="#pick-3">3. Scrabble Deluxe Edition Board Game</a></td><td data-l="Best for">Word lovers and Scrabble families</td><td data-l="Key feature">Scrabble Deluxe Edition with a turntable board and raised grid that keeps tiles in place</td></tr><tr><td data-l="Pick"><a href="#pick-4">4. Telestrations 12-Player Party Game</a></td><td data-l="Best for">Big groups and party nights</td><td data-l="Key feature">Telestrations is the hilarious sketch-and-guess telephone game</td></tr><tr><td data-l="Pick"><a href="#pick-5">5. Azul Tile-Placement Board Game</a></td><td data-l="Best for">Families who like pretty, easy-to-learn games</td><td data-l="Key feature">Azul is a beautiful, easy-to-learn tile-drafting game where players design mosaic walls</td></tr><tr><td data-l="Pick"><a href="#pick-6">6. Codenames Board Game (2nd Edition)</a></td><td data-l="Best for">Groups who like team word games</td><td data-l="Key feature">The 2nd edition of Codenames, the team word-association game where spymasters give one-word…</td></tr><tr><td data-l="Pick"><a href="#pick-7">7. Hues and Cues Color Guessing Game</a></td><td data-l="Best for">Families who want a quick, creative game</td><td data-l="Key feature">Hues and Cues is a colorful guessing game where one-word clues lead players to a shade on a…</td></tr><tr><td data-l="Pick"><a href="#pick-8">8. Sushi Go Party! Card Game</a></td><td data-l="Best for">Families with kids and quick card game fans</td><td data-l="Key feature">Sushi Go Party!</td></tr><tr><td data-l="Pick"><a href="#pick-9">9. Incohearent Party Game</a></td><td data-l="Best for">Adults and teens who like silly party games</td><td data-l="Key feature">Incohearent challenges players to decode gibberish phrases out loud</td></tr><tr><td data-l="Pick"><a href="#pick-10">10. Monopoly Deal Card Game</a></td><td data-l="Best for">Monopoly fans who want a faster game</td><td data-l="Key feature">Monopoly Deal packs the property-trading fun of Monopoly into a fast 15-minute card game</td></tr></tbody></table></div></section>
 
 

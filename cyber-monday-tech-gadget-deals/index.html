@@ -204,6 +204,30 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
 .sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
 .dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
 .dd-sub .sched{display:inline;margin:0 0 0 .5rem}
@@ -268,6 +292,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <div id="main"><main>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../category/tech/">Tech</a></li><li aria-current="page">Top 10 Cyber Monday Tech &amp; Gadget Deals Worth Watching: Echo Show, Beats, Sony, Anker &amp; Ring</li></ol></nav>
 <header class="ghead has-gi cc-tech"><span class="kicker">Tech gift guide</span><h1>Top 10 Cyber Monday Tech &amp; Gadget Deals Worth Watching: Echo Show, Beats, Sony, Anker &amp; Ring</h1><p>Ten tech and gadget picks worth keeping on your Cyber Monday watch list, from earbuds and headphones to streaming, smart home and charging gear. The Amazon Echo Show 5 smart display leads the list, joined by Beats Studio Buds +, soundcore Liberty 4 NC earbuds from Anker (a brand I trust), Sony WH-CH720N noise cancelling headphones and the Google TV Streamer 4K, plus the Fire HD 10 tablet, an Anker 20,000mAh power bank with a built-in USB-C cable, the Ring Battery Doorbell 2K, a Blink Mini 2K+ indoor camera and a Kasa smart plug 4-pack. Easy upgrades for yourself and gifts everyone on your list will use.</p><p class="upd">Last checked: <time datetime="2026-11-15">November 15, 2026</time></p><span class="gi" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M22 56 C20 8 80 8 78 56 L69 56 C70 20 30 20 31 56 Z" fill="#f3ebe2"/><rect x="16" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="64" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="20" y="56" width="10" height="20" rx="5" fill="#5a3650" /><rect x="70" y="56" width="10" height="20" rx="5" fill="#5a3650" /><path d="M24 80 C24 92 40 92 48 88" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="88" r="5" fill="#fc3a27"/></svg></span></header>
+
 <section class="cmp" aria-labelledby="h-cmp"><h2 id="h-cmp">Compare at a glance</h2><div class="tw"><table><thead><tr><th scope="col">Pick</th><th scope="col">Best for</th><th scope="col">Key feature</th></tr></thead><tbody><tr><td data-l="Pick"><a href="#pick-1">1. Amazon Echo Show 5 Smart Display</a></td><td data-l="Best for">Anyone who wants a small smart display by the bed</td><td data-l="Key feature">The newest Echo Show 5 is a compact smart display for a nightstand</td></tr><tr><td data-l="Pick"><a href="#pick-2">2. Beats Studio Buds + Noise Cancelling Earbuds</a></td><td data-l="Best for">iPhone and Android users who want noise cancelling</td><td data-l="Key feature">Beats Studio Buds + are true wireless noise cancelling earbuds that work smoothly</td></tr><tr><td data-l="Pick"><a href="#pick-3">3. soundcore by Anker Liberty 4 NC Earbuds</a></td><td data-l="Best for">Anyone who wants noise cancelling on a budget</td><td data-l="Key feature">Anker&#x27;s soundcore Liberty 4 NC earbuds bring active noise cancelling</td></tr><tr><td data-l="Pick"><a href="#pick-4">4. Sony WH-CH720N Noise Cancelling Headphones</a></td><td data-l="Best for">Anyone who wants noise cancelling headphones on a budget</td><td data-l="Key feature">Sony&#x27;s WH-CH720N are lightweight wireless over-ear headphones with noise cancelling</td></tr><tr><td data-l="Pick"><a href="#pick-5">5. Google TV Streamer 4K</a></td><td data-l="Best for">Google TV fans who want a fast streamer</td><td data-l="Key feature">The Google TV Streamer 4K brings all your streaming apps together in one place</td></tr><tr><td data-l="Pick"><a href="#pick-6">6. Amazon Fire HD 10 Tablet</a></td><td data-l="Best for">Families who want a basic tablet for streaming</td><td data-l="Key feature">Amazon&#x27;s Fire HD 10 tablet has a 10.1-inch Full HD screen for movies, reading</td></tr><tr><td data-l="Pick"><a href="#pick-7">7. Anker 20</a></td><td data-l="Best for">Anyone who needs extra phone charges</td><td data-l="Key feature">Anker&#x27;s 20,000mAh power bank has its own built-in USB-C cable, so there&#x27;s no cord to forget</td></tr><tr><td data-l="Pick"><a href="#pick-8">8. Ring Battery Doorbell 2K</a></td><td data-l="Best for">Homeowners who want an easy doorbell camera</td><td data-l="Key feature">The newest Ring Battery Doorbell records sharp 2K video with a wide view of your porch</td></tr><tr><td data-l="Pick"><a href="#pick-9">9. Blink Mini 2K+ Indoor Security Camera</a></td><td data-l="Best for">Anyone who wants an indoor camera for pets or kids</td><td data-l="Key feature">Blink Mini 2K+ is a tiny plug-in indoor camera with 2K video, night vision and motion alerts</td></tr><tr><td data-l="Pick"><a href="#pick-10">10. Kasa Smart Plug 4-Pack</a></td><td data-l="Best for">Anyone starting a smart home</td><td data-l="Key feature">Kasa smart plugs turn ordinary lamps and gadgets into smart devices you can control by app or…</td></tr></tbody></table></div></section>
 
 

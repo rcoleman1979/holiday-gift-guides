@@ -204,6 +204,30 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
 .sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
 .dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
 .dd-sub .sched{display:inline;margin:0 0 0 .5rem}
@@ -268,6 +292,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <div id="main"><main>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../category/for-him/">For Him</a></li><li aria-current="page">Top 10 Home Gym Essentials: Kettlebell, Weight Bench, Massage Gun, Ab Machine &amp; More</li></ol></nav>
 <header class="ghead has-gi cc-for-him"><span class="kicker">For Him gift guide</span><h1>Top 10 Home Gym Essentials: Kettlebell, Weight Bench, Massage Gun, Ab Machine &amp; More</h1><p>The home gym gear I actually use, plus six more basics worth a spot in a garage or spare-room setup. The first four are from my own home gym: an Amazon Basics vinyl kettlebell leads the list, followed by the AERLANG massage gun, the NICEPEOPLE adjustable weight bench and the MERACH ab machine. Rounding it out: a BlenderBottle Classic V2 shaker, a Gaiam thick yoga mat with a carrying strap, an Amazon Basics 36-inch foam roller, Fit Simplify resistance loop bands, an Element 26 self-locking lifting belt and the RENPHO Elis 1, a smart scale that syncs to your phone. Check each listing on Amazon for current details.</p><p class="upd">Last checked: <time datetime="2026-11-15">November 15, 2026</time></p><span class="gi" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="8" y="36" width="12" height="28" rx="4" fill="#1b0e17" /><rect x="20" y="28" width="12" height="44" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="8" rx="0" fill="#f3ebe2" /><rect x="68" y="28" width="12" height="44" rx="4" fill="#1b0e17" /><rect x="80" y="36" width="12" height="28" rx="4" fill="#1b0e17" /></svg></span></header>
+
 <section class="cmp" aria-labelledby="h-cmp"><h2 id="h-cmp">Compare at a glance</h2><div class="tw"><table><thead><tr><th scope="col">Pick</th><th scope="col">Best for</th><th scope="col">Key feature</th></tr></thead><tbody><tr><td data-l="Pick"><a href="#pick-1">1. Amazon Basics Vinyl Kettlebell</a></td><td data-l="Best for">Beginners who want one simple weight for full-body workouts</td><td data-l="Key feature">Amazon Basics&#x27; vinyl-coated kettlebells are color-coded by weight</td></tr><tr><td data-l="Pick"><a href="#pick-2">2. AERLANG Massage Gun</a></td><td data-l="Best for">Anyone with sore muscles after workouts</td><td data-l="Key feature">AERLANG&#x27;s handheld massage gun has 20 speed settings, an LCD display and 6 massage heads</td></tr><tr><td data-l="Pick"><a href="#pick-3">3. NICEPEOPLE Adjustable Weight Bench</a></td><td data-l="Best for">Anyone building a home gym who wants to press and row</td><td data-l="Key feature">NICEPEOPLE&#x27;s adjustable weight bench has 8 backrest positions for flat</td></tr><tr><td data-l="Pick"><a href="#pick-4">4. MERACH Ab Machine</a></td><td data-l="Best for">Anyone who wants a simple way to work their core</td><td data-l="Key feature">MERACH&#x27;s ab machine is an adjustable ab trainer with 2 incline settings, 5 height adjustments</td></tr><tr><td data-l="Pick"><a href="#pick-5">5. BlenderBottle Classic V2 Shaker Bottle</a></td><td data-l="Best for">Anyone who drinks protein shakes</td><td data-l="Key feature">The BlenderBottle Classic V2 is the familiar shaker with a wire BlenderBall whisk inside</td></tr><tr><td data-l="Pick"><a href="#pick-6">6. Gaiam Thick Yoga Mat with Carrying Strap</a></td><td data-l="Best for">Anyone who stretches, does yoga or floor work</td><td data-l="Key feature">Gaiam&#x27;s thick yoga mat is 10mm foam for floor work and stretching</td></tr><tr><td data-l="Pick"><a href="#pick-7">7. Amazon Basics High-Density Foam Roller</a></td><td data-l="Best for">Anyone with tight muscles after workouts</td><td data-l="Key feature">Amazon Basics&#x27; 36-inch high-density foam roller is a firm</td></tr><tr><td data-l="Pick"><a href="#pick-8">8. Fit Simplify Resistance Loop Bands</a></td><td data-l="Best for">Beginners and travelers who want light resistance work</td><td data-l="Key feature">Fit Simplify&#x27;s set of 5 resistance loop bands comes in color-coded strengths</td></tr><tr><td data-l="Pick"><a href="#pick-9">9. Element 26 Self-Locking Weight Lifting Belt</a></td><td data-l="Best for">Lifters who squat or deadlift heavy</td><td data-l="Key feature">Element 26&#x27;s self-locking weight lifting belt uses a quick-release</td></tr><tr><td data-l="Pick"><a href="#pick-10">10. RENPHO Smart Scale Elis 1</a></td><td data-l="Best for">Anyone tracking weight loss progress</td><td data-l="Key feature">RENPHO&#x27;s Elis 1 is a smart scale that syncs to your phone through the RENPHO app</td></tr></tbody></table></div></section>
 
 

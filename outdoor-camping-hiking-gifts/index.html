@@ -204,6 +204,30 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
 .sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
 .dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
 .dd-sub .sched{display:inline;margin:0 0 0 .5rem}
@@ -268,6 +292,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <div id="main"><main>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../category/for-him/">For Him</a></li><li aria-current="page">Top 10 Outdoor Camping &amp; Hiking Gifts</li></ol></nav>
 <header class="ghead has-gi cc-for-him"><span class="kicker">For Him gift guide</span><h1>Top 10 Outdoor Camping &amp; Hiking Gifts</h1><p>Trail-ready and camp-night gear for hikers and weekend warriors. A Jetboil stove, Garmin inReach Mini 2, Osprey pack, LifeStraw filters, Coleman tent, Helinox chair, headlamp, Hydro Flask, Solo Stove Mesa and a YETI tumbler.</p><p class="upd">Last checked: <time datetime="2026-11-15">November 15, 2026</time></p><span class="gi" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><polygon points="8,86 50,14 92,86" fill="#f3ebe2"/><polygon points="50,86 50,48 70,86" fill="#1b0e17"/><rect x="4" y="84" width="92" height="5" rx="2" fill="#5a3650" /><polygon points="50,14 50,48 30,86 8,86" fill="#d9cbb8"/></svg></span></header>
+
 <section class="cmp" aria-labelledby="h-cmp"><h2 id="h-cmp">Compare at a glance</h2><div class="tw"><table><thead><tr><th scope="col">Pick</th><th scope="col">Best for</th><th scope="col">Key feature</th></tr></thead><tbody><tr><td data-l="Pick"><a href="#pick-1">1. Jetboil Flash Fast Boil Stove</a></td><td data-l="Best for">Backpackers and campers who want quick hot water</td><td data-l="Key feature">Jetboil&#x27;s fast-boil camping stove that heats a liter in minutes</td></tr><tr><td data-l="Pick"><a href="#pick-2">2. Garmin inReach Mini 2</a></td><td data-l="Best for">Hikers who go off-grid without cell service</td><td data-l="Key feature">A compact Garmin satellite communicator with SOS</td></tr><tr><td data-l="Pick"><a href="#pick-3">3. Osprey Daylite Expandable 26+6</a></td><td data-l="Best for">Day hikers who want a light, comfy pack</td><td data-l="Key feature">Osprey&#x27;s expandable Daylite travel pack that grows from daily bag to weekend carry</td></tr><tr><td data-l="Pick"><a href="#pick-4">4. LifeStraw Personal Filter (5 Pack)</a></td><td data-l="Best for">Hikers, campers and emergency kits</td><td data-l="Key feature">A five-pack of LifeStraw personal filters for hiking, travel and emergency kits</td></tr><tr><td data-l="Pick"><a href="#pick-5">5. Coleman Sundome Camping Tent</a></td><td data-l="Best for">Families heading out for weekend camping</td><td data-l="Key feature">Coleman&#x27;s classic Sundome tent that sets up fast and shelters family camping trips</td></tr><tr><td data-l="Pick"><a href="#pick-6">6. Helinox Chair One Camping Chair</a></td><td data-l="Best for">Campers and concertgoers who want a light chair</td><td data-l="Key feature">The iconic Helinox Chair One — ultralight, packable and surprisingly comfortable at camp</td></tr><tr><td data-l="Pick"><a href="#pick-7">7. Black Diamond Storm 500-R Headlamp</a></td><td data-l="Best for">Campers and night hikers</td><td data-l="Key feature">A rechargeable Black Diamond Storm headlamp</td></tr><tr><td data-l="Pick"><a href="#pick-8">8. Hydro Flask Trail Series 40 oz</a></td><td data-l="Best for">Hikers who want cold water all day</td><td data-l="Key feature">A lightweight Hydro Flask Trail Series bottle that keeps water cold on long summer hikes</td></tr><tr><td data-l="Pick"><a href="#pick-9">9. Solo Stove Mesa XL Tabletop Fire Pit</a></td><td data-l="Best for">Patio hangouts and backyard nights</td><td data-l="Key feature">Solo Stove&#x27;s Mesa XL tabletop fire pit for smokeless ambiance on the patio or picnic table</td></tr><tr><td data-l="Pick"><a href="#pick-10">10. YETI Rambler 20 oz Tumbler</a></td><td data-l="Best for">The guy who always has a drink in hand, at work or on the job site</td><td data-l="Key feature">YETI&#x27;s legendary Rambler tumbler with MagSlider lid</td></tr></tbody></table></div></section>
 
 

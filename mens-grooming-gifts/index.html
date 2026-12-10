@@ -204,6 +204,30 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
 .sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
 .dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
 .dd-sub .sched{display:inline;margin:0 0 0 .5rem}
@@ -268,6 +292,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <div id="main"><main>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../category/beauty/">Beauty</a></li><li aria-current="page">Top 10 Men&#x27;s Grooming Gifts</li></ol></nav>
 <header class="ghead has-gi cc-beauty"><span class="kicker">Beauty gift guide</span><h1>Top 10 Men&#x27;s Grooming Gifts</h1><p>Shavers, trimmers and grooming kits he&#x27;ll reach for every morning, from splurge-worthy upgrades to stocking-stuffer favorites. The Braun Series 9 PRO+, Panasonic ARC5, a Bevel beard trimmer, MANSCAPED Lawn Mower 5.0 Ultra, Philips Norelco All-in-One 9000 and OneBlade Pro 360, plus an Art of Shaving sandalwood kit, Every Man Jack beard kit, Dr. Squatch soap and a Harry&#x27;s shave set.</p><p class="upd">Last checked: <time datetime="2026-11-15">November 15, 2026</time></p><span class="gi" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span></header>
+
 <section class="cmp" aria-labelledby="h-cmp"><h2 id="h-cmp">Compare at a glance</h2><div class="tw"><table><thead><tr><th scope="col">Pick</th><th scope="col">Best for</th><th scope="col">Key feature</th></tr></thead><tbody><tr><td data-l="Pick"><a href="#pick-1">1. Braun Series 9 PRO+ Electric Shaver</a></td><td data-l="Best for">Men who shave every day and want the closest shave</td><td data-l="Key feature">Braun&#x27;s flagship Series 9 PRO+ foil shaver glides through days of stubble wet or dry</td></tr><tr><td data-l="Pick"><a href="#pick-2">2. Panasonic ARC5 5-Blade Electric Razor</a></td><td data-l="Best for">Men who want a fast, close electric shave</td><td data-l="Key feature">Panasonic&#x27;s ARC5 uses five ultra-sharp blades and a fast linear motor for a close</td></tr><tr><td data-l="Pick"><a href="#pick-3">3. Bevel Cordless Beard Trimmer</a></td><td data-l="Best for">Men with beards, especially coarse or curly hair</td><td data-l="Key feature">Bevel&#x27;s cordless trimmer was designed for coarse and curly hair</td></tr><tr><td data-l="Pick"><a href="#pick-4">4. MANSCAPED Lawn Mower 5.0 Ultra Trimmer</a></td><td data-l="Best for">Men who groom below the neck</td><td data-l="Key feature">MANSCAPED&#x27;s Lawn Mower 5.0 Ultra is a waterproof body trimmer</td></tr><tr><td data-l="Pick"><a href="#pick-5">5. Philips Norelco All-in-One 9000 Trimmer</a></td><td data-l="Best for">Men who want one trimmer for everything</td><td data-l="Key feature">Philips Norelco&#x27;s All-in-One 9000 handles beard, hair</td></tr><tr><td data-l="Pick"><a href="#pick-6">6. Philips Norelco OneBlade Pro 360</a></td><td data-l="Best for">Men who want stubble and quick trims</td><td data-l="Key feature">The OneBlade Pro 360 trims, edges and shaves any length</td></tr><tr><td data-l="Pick"><a href="#pick-7">7. The Art of Shaving Sandalwood 4-in-1 Kit</a></td><td data-l="Best for">Men who like a classic wet shave</td><td data-l="Key feature">The Art of Shaving&#x27;s Sandalwood kit pairs pre-shave oil, shaving cream</td></tr><tr><td data-l="Pick"><a href="#pick-8">8. Every Man Jack Beard Care Gift Set</a></td><td data-l="Best for">Men with beards who want them soft</td><td data-l="Key feature">Every Man Jack&#x27;s 5-piece Sandalwood Teak beard kit with beard wash, oil, butter and more</td></tr><tr><td data-l="Pick"><a href="#pick-9">9. Dr. Squatch Natural Bar Soap 5-Pack</a></td><td data-l="Best for">Men who like natural soaps</td><td data-l="Key feature">Dr</td></tr><tr><td data-l="Pick"><a href="#pick-10">10. Harry&#x27;s Original Shaving Kit</a></td><td data-l="Best for">Men who want a simple razor kit</td><td data-l="Key feature">Harry&#x27;s Original Shaving Kit with a weighted razor handle</td></tr></tbody></table></div></section>
 
 

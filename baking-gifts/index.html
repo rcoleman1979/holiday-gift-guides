@@ -204,6 +204,30 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
 .sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
 .dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
 .dd-sub .sched{display:inline;margin:0 0 0 .5rem}
@@ -268,6 +292,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <div id="main"><main>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../category/home-kitchen/">Home &amp; Kitchen</a></li><li aria-current="page">Top 10 Baking Gifts for Bakers</li></ol></nav>
 <header class="ghead has-gi cc-home-kitchen"><span class="kicker">Home &amp; Kitchen gift guide</span><h1>Top 10 Baking Gifts for Bakers</h1><p>Baking gifts for the home baker on your list, from a splurge-worthy stand mixer to the everyday tools they&#x27;ll reach for every weekend. A KitchenAid Classic Series stand mixer, a Lodge enameled cast iron Dutch oven for crusty loaves, a Kootek cake decorating kit, a KitchenAid hand mixer and the Nordic Ware Anniversary Bundt pan, plus a BAVIFY sourdough starter kit, a Nordic Ware half sheet pan, silicone baking mats, Spring Chef measuring cups and spoons and an Etekcity digital kitchen scale. Great gifts for cookie bakers, bread makers and cake decorators of every skill level.</p><p class="upd">Last checked: <time datetime="2026-11-15">November 15, 2026</time></p><span class="gi" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="12" width="28" height="12" rx="5" fill="#b8210f" /><rect x="18" y="22" width="64" height="64" rx="14" fill="#f3ebe2" /><rect x="28" y="36" width="44" height="28" rx="7" fill="#1b0e17" /><circle cx="36" cy="76" r="4" fill="#fc3a27"/><circle cx="50" cy="76" r="4" fill="#d9cbb8"/><circle cx="64" cy="76" r="4" fill="#d9cbb8"/></svg></span></header>
+
 <section class="cmp" aria-labelledby="h-cmp"><h2 id="h-cmp">Compare at a glance</h2><div class="tw"><table><thead><tr><th scope="col">Pick</th><th scope="col">Best for</th><th scope="col">Key feature</th></tr></thead><tbody><tr><td data-l="Pick"><a href="#pick-1">1. KitchenAid Classic 4.5-Qt Stand Mixer</a></td><td data-l="Best for">Home bakers who want a classic stand mixer</td><td data-l="Key feature">KitchenAid&#x27;s Classic Series 4.5-quart tilt-head stand mixer handles cookie dough</td></tr><tr><td data-l="Pick"><a href="#pick-2">2. Lodge 6-Qt Enameled Cast Iron Dutch Oven</a></td><td data-l="Best for">Bread bakers and soup makers</td><td data-l="Key feature">Lodge&#x27;s 6-quart enameled cast iron Dutch oven holds heat beautifully for crusty no-knead</td></tr><tr><td data-l="Pick"><a href="#pick-3">3. Kootek 180-Piece Cake Decorating Kit</a></td><td data-l="Best for">Beginner cake decorators</td><td data-l="Key feature">Kootek&#x27;s 180-piece cake decorating kit includes an aluminum turntable, piping tips and bags</td></tr><tr><td data-l="Pick"><a href="#pick-4">4. KitchenAid 5-Speed Hand Mixer</a></td><td data-l="Best for">Bakers who want a simple hand mixer</td><td data-l="Key feature">KitchenAid&#x27;s 5-speed Ultra Power hand mixer whips cream</td></tr><tr><td data-l="Pick"><a href="#pick-5">5. Nordic Ware Anniversary Bundt Pan</a></td><td data-l="Best for">Bakers who love a classic bundt cake</td><td data-l="Key feature">Nordic Ware&#x27;s Anniversary Bundt pan bakes a classic</td></tr><tr><td data-l="Pick"><a href="#pick-6">6. BAVIFY Sourdough Starter Kit</a></td><td data-l="Best for">Anyone who wants to start baking sourdough</td><td data-l="Key feature">BAVIFY&#x27;s sourdough starter kit bundles banneton proofing baskets</td></tr><tr><td data-l="Pick"><a href="#pick-7">7. Nordic Ware Naturals Half Sheet Pan</a></td><td data-l="Best for">Anyone who bakes cookies or roasts veggies</td><td data-l="Key feature">Nordic Ware&#x27;s Naturals half sheet is a commercial-quality aluminum baking sheet that heats…</td></tr><tr><td data-l="Pick"><a href="#pick-8">8. Silicone Baking Mat Set of 6</a></td><td data-l="Best for">Bakers who want easy cleanup</td><td data-l="Key feature">A set of six non-stick silicone baking mats in several sizes, including a large pastry mat</td></tr><tr><td data-l="Pick"><a href="#pick-9">9. Spring Chef Measuring Cups &amp; Spoons Set</a></td><td data-l="Best for">New bakers setting up a kitchen</td><td data-l="Key feature">Spring Chef&#x27;s 14-piece stainless steel measuring cups</td></tr><tr><td data-l="Pick"><a href="#pick-10">10. Etekcity Digital Kitchen Scale</a></td><td data-l="Best for">Bakers who measure by weight for better results</td><td data-l="Key feature">Etekcity&#x27;s digital kitchen scale weighs in grams and ounces with a tare button</td></tr></tbody></table></div></section>
 
 

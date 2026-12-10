@@ -204,6 +204,30 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
 .sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
 .dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
 .dd-sub .sched{display:inline;margin:0 0 0 .5rem}
@@ -268,6 +292,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <div id="main"><main>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../category/home-kitchen/">Home &amp; Kitchen</a></li><li aria-current="page">Cozy Winter Gift Ideas</li></ol></nav>
 <header class="ghead has-gi cc-home-kitchen"><span class="kicker">Home &amp; Kitchen gift guide</span><h1>Cozy Winter Gift Ideas</h1><p>Give the gift of cozy this year. Heated throws, plush slippers and candle warmers for anyone on your list who&#x27;s always cold.</p><p class="upd">Last checked: <time datetime="2026-11-15">November 15, 2026</time></p><span class="gi" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M62 42 H72 A13 13 0 0 1 72 70 H62 V63 H72 A6 6 0 0 0 72 49 H62 Z" fill="#f3ebe2"/><rect x="20" y="34" width="46" height="50" rx="9" fill="#f3ebe2" /><rect x="20" y="34" width="46" height="12" rx="6" fill="#d9cbb8" /><path d="M34 24 Q29 18 34 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M48 24 Q43 18 48 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span></header>
+
 <section class="cmp" aria-labelledby="h-cmp"><h2 id="h-cmp">Compare at a glance</h2><div class="tw"><table><thead><tr><th scope="col">Pick</th><th scope="col">Best for</th><th scope="col">Key feature</th></tr></thead><tbody><tr><td data-l="Pick"><a href="#pick-1">1. Sunbeam Royal Ultra Heated Throw Blanket</a></td><td data-l="Best for">Anyone who&#x27;s always cold on the couch</td><td data-l="Key feature">A plush heated throw with adjustable heat settings and auto shutoff</td></tr><tr><td data-l="Pick"><a href="#pick-2">2. Bedsure Heated Throw Blanket with Preheat</a></td><td data-l="Best for">Anyone who wants a warm throw that heats up fast</td><td data-l="Key feature">A soft flannel heated throw with a quick preheat and multiple heat levels</td></tr><tr><td data-l="Pick"><a href="#pick-3">3. GODONLIF Candle Warmer Lamp with Timer</a></td><td data-l="Best for">Candle lovers who want scent without an open flame</td><td data-l="Key feature">Melts candles from the top down for fragrance without an open flame, with a handy timer</td></tr><tr><td data-l="Pick"><a href="#pick-4">4. EverFoams Women&#x27;s Curly Memory Foam Slippers</a></td><td data-l="Best for">Women who want soft, supportive house slippers</td><td data-l="Key feature">Cushy memory foam slippers with a soft curly-fleece lining</td></tr><tr><td data-l="Pick"><a href="#pick-5">5. UGG Men&#x27;s Ascot Slipper</a></td><td data-l="Best for">Guys who want a classic slipper that lasts</td><td data-l="Key feature">Classic UGG slippers with a cozy wool-blend lining and a durable sole for quick trips outside</td></tr><tr><td data-l="Pick"><a href="#pick-6">6. Waitu Wearable Blanket Hoodie</a></td><td data-l="Best for">Anyone who&#x27;d live in a blanket if they could</td><td data-l="Key feature">An oversized sherpa hoodie that&#x27;s basically a wearable blanket</td></tr><tr><td data-l="Pick"><a href="#pick-7">7. Bedsure GentleSoft Sherpa Throw Blanket</a></td><td data-l="Best for">Anyone who wants a soft, simple throw for the couch</td><td data-l="Key feature">A super-soft reversible sherpa throw that looks great on the couch or bed</td></tr><tr><td data-l="Pick"><a href="#pick-8">8. Rechargeable Hand Warmers (2 Pack)</a></td><td data-l="Best for">Outdoor workers, hunters and anyone with cold hands</td><td data-l="Key feature">Rechargeable pocket warmers that heat up fast for cold commutes, games and walks</td></tr></tbody></table></div></section>
 
 

@@ -204,6 +204,30 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
 .sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
 .dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
 .dd-sub .sched{display:inline;margin:0 0 0 .5rem}
@@ -268,6 +292,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <div id="main"><main>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../category/tech/">Tech</a></li><li aria-current="page">Laptops, MacBooks &amp; Tablets to Gift</li></ol></nav>
 <header class="ghead has-gi cc-tech"><span class="kicker">Tech gift guide</span><h1>Laptops, MacBooks &amp; Tablets to Gift</h1><p>Give the gift of a serious upgrade. Premium laptops and tablets for college students, creators, remote workers and anyone still stuck on an old machine.</p><p class="upd">Last checked: <time datetime="2026-11-15">November 15, 2026</time></p><span class="gi" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="18" width="80" height="52" rx="6" fill="#1b0e17" /><rect x="16" y="24" width="68" height="40" rx="3" fill="#5a3650" /><circle cx="66" cy="38" r="7" fill="#fc3a27"/><path d="M16 64 L38 44 L52 56 L64 48 L84 64 Z" fill="#b8210f"/><rect x="42" y="70" width="16" height="8" rx="0" fill="#1b0e17" /><rect x="28" y="78" width="44" height="6" rx="3" fill="#1b0e17" /></svg></span></header>
+
 <section class="cmp" aria-labelledby="h-cmp"><h2 id="h-cmp">Compare at a glance</h2><div class="tw"><table><thead><tr><th scope="col">Pick</th><th scope="col">Best for</th><th scope="col">Key feature</th></tr></thead><tbody><tr><td data-l="Pick"><a href="#pick-1">1. Apple MacBook Air 13&quot; with M5 Chip</a></td><td data-l="Best for">Students and everyday users who want a light laptop</td><td data-l="Key feature">Light, fast and silent, the MacBook Air handles school</td></tr><tr><td data-l="Pick"><a href="#pick-2">2. Apple MacBook Air 15&quot; with M5 Chip</a></td><td data-l="Best for">Anyone who wants a bigger screen in a thin laptop</td><td data-l="Key feature">All the portability of the MacBook Air with a roomier 15-inch screen</td></tr><tr><td data-l="Pick"><a href="#pick-3">3. Apple MacBook Pro 14&quot; with M5 Chip</a></td><td data-l="Best for">Creators and pros who need more power</td><td data-l="Key feature">A pro-level laptop with a stunning display and serious performance for editing and coding</td></tr><tr><td data-l="Pick"><a href="#pick-4">4. Apple iPad Air 11&quot; (M4)</a></td><td data-l="Best for">Students and note-takers who want a capable tablet</td><td data-l="Key feature">A powerful, versatile iPad for notes, drawing, streaming and light work</td></tr><tr><td data-l="Pick"><a href="#pick-5">5. Apple iPad Pro 11&quot; (M5)</a></td><td data-l="Best for">Artists and power users who want the best iPad</td><td data-l="Key feature">Apple&#x27;s most capable tablet with an ultra-sharp display for artists, editors and pros</td></tr><tr><td data-l="Pick"><a href="#pick-6">6. Microsoft Surface Laptop (2026)</a></td><td data-l="Best for">Windows users who want a clean, light laptop</td><td data-l="Key feature">A sleek Windows laptop with a premium build and great battery life</td></tr><tr><td data-l="Pick"><a href="#pick-7">7. Samsung Galaxy Tab S11</a></td><td data-l="Best for">Android fans who want a big, premium tablet</td><td data-l="Key feature">Samsung&#x27;s flagship Android tablet with a beautiful screen and an included S Pen</td></tr></tbody></table></div></section>
 
 

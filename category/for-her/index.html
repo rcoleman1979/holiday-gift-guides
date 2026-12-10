@@ -204,6 +204,30 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
 .sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
 .dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
 .dd-sub .sched{display:inline;margin:0 0 0 .5rem}
@@ -266,8 +290,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <p class="disc">Pykkd earns commissions from qualifying purchases through various affiliate programs, including Best Buy Creator. As an Amazon Associate I earn from qualifying purchases.</p>
 <div id="main"><main class="wide cc-for-her">
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li aria-current="page">For Her</li></ol></nav>
-<h1>For Her Gift Ideas</h1>
-<p class="intro">Thoughtful gifts for moms, wives, sisters and best friends. 37 hand-picked guides, newest first.</p>
+<div class="cath"><div><h1>For Her Gift Ideas</h1><p class="intro">Thoughtful gifts for moms, wives, sisters and best friends. 37 hand-picked guides, newest first.</p></div><figure class="catimg"><img src="../../img/categories/for-her.webp" width="1200" height="1200" decoding="async" fetchpriority="high" alt="Floral silk scarf, perfume, gold jewelry, sunglasses and a pink handbag on a marble table"></figure></div>
 <ul class="grid">
 <li class="cc-beauty"><a href="../../skincare-devices/"><span class="art" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span><span>Top 10 Skincare Devices &amp; Beauty Tools: medicube Booster Pro X2, FOREO LUNA 4 go, Solawave, TheraFace &amp; FaceWare Pro<small>10 gift ideas</small></span></a></li>
 <li class="cc-home-kitchen"><a href="../../kitchen-gadgets-for-home-cooks/"><span class="art" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="12" width="28" height="12" rx="5" fill="#b8210f" /><rect x="18" y="22" width="64" height="64" rx="14" fill="#f3ebe2" /><rect x="28" y="36" width="44" height="28" rx="7" fill="#1b0e17" /><circle cx="36" cy="76" r="4" fill="#fc3a27"/><circle cx="50" cy="76" r="4" fill="#d9cbb8"/><circle cx="64" cy="76" r="4" fill="#d9cbb8"/></svg></span><span>Top 10 Kitchen Gadgets for Home Cooks: Ninja Crispi Pro, CREAMi Scoop &amp; Swirl, KitchenAid, Ninja Blast Max &amp; MEATER<small>10 gift ideas</small></span></a></li>
@@ -305,7 +328,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <li class="cc-for-her"><a href="../../travel-gifts/"><span class="art" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="12" width="28" height="14" rx="5" fill="#1b0e17" /><rect x="30" y="24" width="40" height="66" rx="12" fill="#f3ebe2" /><rect x="30" y="44" width="40" height="12" rx="0" fill="#fc3a27" /><rect x="40" y="62" width="20" height="3" rx="1" fill="#d9cbb8" /></svg></span><span>Travel Gifts for Frequent Flyers<small>8 gift ideas</small></span></a></li>
 <li class="cc-for-her"><a href="../../gifts-for-artists-creatives/"><span class="art" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="38" y="16" width="24" height="16" rx="5" fill="#fc3a27" /><rect x="44" y="30" width="12" height="12" rx="0" fill="#1b0e17" /><rect x="22" y="40" width="56" height="48" rx="12" fill="#f3ebe2" /><rect x="32" y="54" width="36" height="18" rx="4" fill="#5a3650" /><circle cx="50" cy="63" r="3.5" fill="#f0c46e"/></svg></span><span>Gifts for Artists &amp; Creatives<small>7 gift ideas</small></span></a></li>
 <li class="cc-home-kitchen"><a href="../../cozy-winter-gifts/"><span class="art" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M62 42 H72 A13 13 0 0 1 72 70 H62 V63 H72 A6 6 0 0 0 72 49 H62 Z" fill="#f3ebe2"/><rect x="20" y="34" width="46" height="50" rx="9" fill="#f3ebe2" /><rect x="20" y="34" width="46" height="12" rx="6" fill="#d9cbb8" /><path d="M34 24 Q29 18 34 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M48 24 Q43 18 48 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span><span>Cozy Winter Gift Ideas<small>8 gift ideas</small></span></a></li>
-<li class="cc-for-her"><a href="../../gifts-for-her-under-50/"><span class="art" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><polygon points="26,10 74,10 86,26 86,92 14,92 14,26" fill="#fc3a27"/><circle cx="50" cy="24" r="7" fill="#1b0e17"/><rect x="30" y="52" width="40" height="5" rx="2" fill="#f3ebe2" /><rect x="30" y="66" width="28" height="5" rx="2" fill="#f3ebe2" /></svg></span><span>Christmas Gifts for Her Under $50<small>7 gift ideas</small></span></a></li>
+<li class="cc-for-her"><a href="../../gifts-for-her-under-50/"><span class="art has-photo"><img src="../../img/guides/gifts-for-her-tile.webp" width="640" height="640" loading="lazy" decoding="async" alt="Silk scarf, jewelry box, perfume, pink and cream roses and a candle on marble"></span><span>Christmas Gifts for Her Under $50<small>7 gift ideas</small></span></a></li>
 </ul>
 <section class="sec"><h2>For Her articles</h2><ul class="posts"><li class="cc-for-her"><a href="../../blog/gifts-for-people-who-have-everything/"><img src="../../img/covers/gifts-for-people-who-have-everything.png" width="84" height="126" alt="" loading="lazy" decoding="async"><span><span class="tag">For Her</span><b>Gifts for People Who Have Everything</b><small>Stumped by the person who has everything? Here&#x27;s how to find a gift they&#x27;ll love: upgrades, consumable luxuries…</small></span></a></li></ul></section>
 <section class="sec"><h2>Other categories</h2><ul class="cats"><li class="cc-beauty"><a class="beauty" href="../beauty/"><b>Beauty</b><small>Skincare, hair tools and self-care gifts she&#x27;ll actually use.</small></a></li><li class="cc-tech"><a class="tech" href="../tech/"><b>Tech</b><small>Gadgets, TVs, headphones and smart-home gifts for every budget.</small></a></li><li class="cc-home-kitchen"><a class="home-kitchen" href="../home-kitchen/"><b>Home &amp; Kitchen</b><small>Cozy, useful gifts for cooks, coffee lovers and homebodies.</small></a></li><li class="cc-for-him"><a class="for-him" href="../for-him/"><b>For Him</b><small>Gift ideas for dads, husbands, brothers and the guy who wants nothing.</small></a></li><li class="cc-kids"><a class="kids" href="../kids/"><b>Kids</b><small>Toys, games and gifts for kids, teens and new parents.</small></a></li><li class="cc-budget"><a class="budget" href="../budget/"><b>Budget</b><small>Great gifts under $50, stocking stuffers and gift-exchange picks.</small></a></li><li class="cc-big-ticket"><a class="big-ticket" href="../big-ticket/"><b>Big-Ticket</b><small>Splurge-worthy gifts for the people who matter most.</small></a></li></ul></section>

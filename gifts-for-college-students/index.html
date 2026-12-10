@@ -204,6 +204,30 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
 .sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
 .dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
 .dd-sub .sched{display:inline;margin:0 0 0 .5rem}
@@ -268,6 +292,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <div id="main"><main>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../category/tech/">Tech</a></li><li aria-current="page">Top 10 Gifts for College Students</li></ol></nav>
 <header class="ghead has-gi cc-tech"><span class="kicker">Tech gift guide</span><h1>Top 10 Gifts for College Students</h1><p>Dorm-ready essentials that make campus life easier. AirPods 5, a high-watt power bank, a Stanley tumbler, MagSafe grip, mini fridge, reusable Rocketbook notebook, calculator, Twin XL sheets, desk lamp and Apple Pencil.</p><p class="upd">Last checked: <time datetime="2026-11-15">November 15, 2026</time></p><span class="gi" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M22 56 C20 8 80 8 78 56 L69 56 C70 20 30 20 31 56 Z" fill="#f3ebe2"/><rect x="16" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="64" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="20" y="56" width="10" height="20" rx="5" fill="#5a3650" /><rect x="70" y="56" width="10" height="20" rx="5" fill="#5a3650" /><path d="M24 80 C24 92 40 92 48 88" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="88" r="5" fill="#fc3a27"/></svg></span></header>
+
 <section class="cmp" aria-labelledby="h-cmp"><h2 id="h-cmp">Compare at a glance</h2><div class="tw"><table><thead><tr><th scope="col">Pick</th><th scope="col">Best for</th><th scope="col">Key feature</th></tr></thead><tbody><tr><td data-l="Pick"><a href="#pick-1">1. Apple AirPods 5 with ANC</a></td><td data-l="Best for">Students who want noise cancelling for study and commutes</td><td data-l="Key feature">Apple&#x27;s latest AirPods with active noise cancellation for lectures</td></tr><tr><td data-l="Pick"><a href="#pick-2">2. Anker 737 Power Bank (140W)</a></td><td data-l="Best for">Students who need to charge a laptop on the go</td><td data-l="Key feature">A 140W power bank that can charge a laptop and phone with a smart display</td></tr><tr><td data-l="Pick"><a href="#pick-3">3. Stanley Quencher H2.0 40 oz</a></td><td data-l="Best for">Students who carry water all day</td><td data-l="Key feature">The viral 40 oz Stanley Quencher that keeps drinks cold through back-to-back classes</td></tr><tr><td data-l="Pick"><a href="#pick-4">4. PopSockets MagSafe Phone Grip</a></td><td data-l="Best for">iPhone users who want a better grip and stand</td><td data-l="Key feature">A MagSafe PopSockets grip that snaps onto iPhone for one-handed scrolling</td></tr><tr><td data-l="Pick"><a href="#pick-5">5. Upstreman 3.2 Cu. Ft. Mini Fridge</a></td><td data-l="Best for">Dorm rooms and small apartments</td><td data-l="Key feature">A compact mini fridge with freezer for dorm snacks, leftovers and late-night study fuel</td></tr><tr><td data-l="Pick"><a href="#pick-6">6. Rocketbook Core Smart Notebook</a></td><td data-l="Best for">Students who take handwritten notes and want them digital</td><td data-l="Key feature">A reusable smart notebook that scans pages to the cloud and wipes clean</td></tr><tr><td data-l="Pick"><a href="#pick-7">7. Casio fx-991ES Plus 2 Calculator</a></td><td data-l="Best for">Math, science and engineering students</td><td data-l="Key feature">Casio&#x27;s advanced scientific calculator with hundreds of functions</td></tr><tr><td data-l="Pick"><a href="#pick-8">8. Amazon Basics Twin XL Sheet Set</a></td><td data-l="Best for">College students with Twin XL dorm beds</td><td data-l="Key feature">Soft, wrinkle-resistant Twin XL sheets sized for dorm beds</td></tr><tr><td data-l="Pick"><a href="#pick-9">9. LED Desk Lamp with USB Ports</a></td><td data-l="Best for">Students who study late at a desk</td><td data-l="Key feature">A dimmable LED desk lamp with USB ports for late-night studying</td></tr><tr><td data-l="Pick"><a href="#pick-10">10. Apple Pencil (USB-C)</a></td><td data-l="Best for">Students with a newer iPad who take notes</td><td data-l="Key feature">Apple&#x27;s USB-C Pencil for note-taking and sketching on compatible iPads</td></tr></tbody></table></div></section>
 
 

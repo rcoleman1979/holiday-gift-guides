@@ -204,6 +204,30 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
 .sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
 .dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
 .dd-sub .sched{display:inline;margin:0 0 0 .5rem}
@@ -268,6 +292,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <div id="main"><main>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../category/beauty/">Beauty</a></li><li aria-current="page">Top 10 Skincare Gift Sets</li></ol></nav>
 <header class="ghead has-gi cc-beauty"><span class="kicker">Beauty gift guide</span><h1>Top 10 Skincare Gift Sets</h1><p>Glowing-skin gifts for everyone on your list, from splurge sets to stocking-stuffer favorites. Estée Lauder Nighttime Experts, a RENPHO red light LED mask, Drunk Elephant Haute Hydration, a Tatcha Starter Ritual set and Glow Recipe Fruit Babies, plus a Kiehl&#x27;s body care set, Sol de Janeiro Jet Set, Summer Fridays Jet Lag minis, Clinique Hydration Heroes and a gentle Cetaphil winter set.</p><p class="upd">Last checked: <time datetime="2026-11-15">November 15, 2026</time></p><span class="gi" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span></header>
+
 <section class="cmp" aria-labelledby="h-cmp"><h2 id="h-cmp">Compare at a glance</h2><div class="tw"><table><thead><tr><th scope="col">Pick</th><th scope="col">Best for</th><th scope="col">Key feature</th></tr></thead><tbody><tr><td data-l="Pick"><a href="#pick-1">1. Estée Lauder Nighttime Experts Gift Set</a></td><td data-l="Best for">Skincare fans who want an overnight routine</td><td data-l="Key feature">Estée Lauder&#x27;s Nighttime Experts set pairs Advanced Night Repair serum</td></tr><tr><td data-l="Pick"><a href="#pick-2">2. RENPHO Red Light Therapy LED Face Mask</a></td><td data-l="Best for">Skincare fans curious about LED masks</td><td data-l="Key feature">RENPHO&#x27;s Rejuven mask brings FDA-cleared red light therapy home with 324 LEDs</td></tr><tr><td data-l="Pick"><a href="#pick-3">3. Drunk Elephant Haute Hydration Gift Set</a></td><td data-l="Best for">Anyone who wants a hydrating skincare set</td><td data-l="Key feature">Drunk Elephant&#x27;s Haute Hydration set bundles Lala Retro cream</td></tr><tr><td data-l="Pick"><a href="#pick-4">4. Tatcha Starter Ritual Set (Hydrating)</a></td><td data-l="Best for">Anyone curious about Tatcha who wants to try it first</td><td data-l="Key feature">Tatcha&#x27;s Starter Ritual set introduces the Japanese-inspired routine with The Rice Wash</td></tr><tr><td data-l="Pick"><a href="#pick-5">5. Glow Recipe Fruit Babies Skincare Kit</a></td><td data-l="Best for">Teens and skincare beginners</td><td data-l="Key feature">Glow Recipe&#x27;s Fruit Babies kit is a full mini routine with a cleanser, BHA toner</td></tr><tr><td data-l="Pick"><a href="#pick-6">6. Kiehl&#x27;s Body Care Routine Gift Set</a></td><td data-l="Best for">Anyone who wants an easy body care routine</td><td data-l="Key feature">A Kiehl&#x27;s trio of body lotion, hand salve and lip balm for soft, comfortable skin all winter</td></tr><tr><td data-l="Pick"><a href="#pick-7">7. Sol de Janeiro Jet Set Travel Shower Kit</a></td><td data-l="Best for">Travelers who love Sol de Janeiro scents</td><td data-l="Key feature">Sol de Janeiro&#x27;s Jet Set is a travel shower kit of the brand&#x27;s beloved body care</td></tr><tr><td data-l="Pick"><a href="#pick-8">8. Summer Fridays Jet Lag Essentials Set</a></td><td data-l="Best for">Travelers who want skincare in a small set</td><td data-l="Key feature">Summer Fridays&#x27; Jet Lag Essentials set includes the cult Jet Lag Mask, eye patches</td></tr><tr><td data-l="Pick"><a href="#pick-9">9. Clinique Hydration Heroes Gift Set</a></td><td data-l="Best for">Anyone with dry skin who likes Clinique</td><td data-l="Key feature">Clinique&#x27;s Hydration Heroes set with Moisture Surge 100H moisturizer</td></tr><tr><td data-l="Pick"><a href="#pick-10">10. Cetaphil Winter Skincare Gift Set</a></td><td data-l="Best for">Anyone with sensitive skin who needs winter help</td><td data-l="Key feature">A gentle Cetaphil winter set for sensitive skin with a daily facial cleanser</td></tr></tbody></table></div></section>
 
 

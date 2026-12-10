@@ -204,6 +204,30 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
 .sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
 .dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
 .dd-sub .sched{display:inline;margin:0 0 0 .5rem}
@@ -268,6 +292,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <div id="main"><main>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../category/for-him/">For Him</a></li><li aria-current="page">Top 10 Gifts for Golfers</li></ol></nav>
 <header class="ghead has-gi cc-for-him"><span class="kicker">For Him gift guide</span><h1>Top 10 Gifts for Golfers</h1><p>Golf gifts for the golfer on your list, from splurge-worthy course tech to the small essentials every golf bag needs. The Bushnell Tour V6 Shift laser rangefinder leads the list, joined by a Garmin Approach S44 golf GPS watch, the Garmin Approach R10 portable launch monitor and a box of Titleist Pro V1 golf balls, plus a PUTT-A-BOUT putting green, SKLZ golf swing trainer, FootJoy WeatherSof gloves, a Callaway telescopic ball retriever, Callaway 4-in-1 divot tool and PrideSports wood tees. Great golf gifts for dads, husbands, boyfriends and weekend golfers of every skill level.</p><p class="upd">Last checked: <time datetime="2026-11-15">November 15, 2026</time></p><span class="gi" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span></header>
+
 <section class="cmp" aria-labelledby="h-cmp"><h2 id="h-cmp">Compare at a glance</h2><div class="tw"><table><thead><tr><th scope="col">Pick</th><th scope="col">Best for</th><th scope="col">Key feature</th></tr></thead><tbody><tr><td data-l="Pick"><a href="#pick-1">1. Bushnell Tour V6 Shift Laser Rangefinder</a></td><td data-l="Best for">Golfers who want exact yardages</td><td data-l="Key feature">Bushnell&#x27;s Tour V6 Shift laser rangefinder locks onto the flag</td></tr><tr><td data-l="Pick"><a href="#pick-2">2. Garmin Approach S44 Golf GPS Watch</a></td><td data-l="Best for">Golfers who want course GPS on their wrist</td><td data-l="Key feature">Garmin&#x27;s Approach S44 golf GPS smartwatch shows front</td></tr><tr><td data-l="Pick"><a href="#pick-3">3. Garmin Approach R10 Launch Monitor</a></td><td data-l="Best for">Golfers who practice at home or the range</td><td data-l="Key feature">The Garmin Approach R10 is a portable launch monitor that measures club speed, ball speed</td></tr><tr><td data-l="Pick"><a href="#pick-4">4. Titleist Pro V1 Golf Balls</a></td><td data-l="Best for">Golfers who care about their ball</td><td data-l="Key feature">Titleist Pro V1 is the number-one ball in golf, with tour-level distance</td></tr><tr><td data-l="Pick"><a href="#pick-5">5. PUTT-A-BOUT Par Three Putting Green</a></td><td data-l="Best for">Golfers who want to practice putting at home</td><td data-l="Key feature">The PUTT-A-BOUT Par Three putting green rolls out a 3 x 9 foot practice surface</td></tr><tr><td data-l="Pick"><a href="#pick-6">6. SKLZ Golf Swing Trainer</a></td><td data-l="Best for">Golfers working on their swing</td><td data-l="Key feature">SKLZ&#x27;s Gold Flex golf swing trainer is a weighted, flexible warm-up club that builds tempo</td></tr><tr><td data-l="Pick"><a href="#pick-7">7. FootJoy WeatherSof Golf Glove 2-Pack</a></td><td data-l="Best for">Golfers who play in all weather</td><td data-l="Key feature">FootJoy&#x27;s WeatherSof gloves are the best-selling golf glove for a reason: soft</td></tr><tr><td data-l="Pick"><a href="#pick-8">8. Callaway Telescopic Golf Ball Retriever</a></td><td data-l="Best for">Golfers who lose balls in the water</td><td data-l="Key feature">Callaway&#x27;s telescopic golf ball retriever extends to fish balls out of water hazards</td></tr><tr><td data-l="Pick"><a href="#pick-9">9. Callaway 4-in-1 Divot Repair Tool</a></td><td data-l="Best for">Golfers who take care of the course</td><td data-l="Key feature">Callaway&#x27;s 4-in-1 divot repair tool fixes ball marks</td></tr><tr><td data-l="Pick"><a href="#pick-10">10. PrideSports PTS Wood Golf Tees</a></td><td data-l="Best for">Every golfer, it&#x27;s an easy stocking stuffer</td><td data-l="Key feature">PrideSports PTS wood golf tees are the classic tour tee in a big 135-count bag</td></tr></tbody></table></div></section>
 
 

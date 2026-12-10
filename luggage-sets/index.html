@@ -204,6 +204,30 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
 .sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
 .dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
 .dd-sub .sched{display:inline;margin:0 0 0 .5rem}
@@ -268,6 +292,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <div id="main"><main>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../category/for-her/">For Her</a></li><li aria-current="page">Top 10 Best Luggage Sets &amp; Carry-On Suitcases: Samsonite Omni, Freeform, Travelpro &amp; SwissGear</li></ol></nav>
 <header class="ghead has-gi cc-for-her"><span class="kicker">For Her gift guide</span><h1>Top 10 Best Luggage Sets &amp; Carry-On Suitcases: Samsonite Omni, Freeform, Travelpro &amp; SwissGear</h1><p>Luggage is a gift that gets used on every trip, from a weekend away to a long flight home. The Samsonite Omni 2 two-piece hardside set leads the list, followed by Samsonite&#x27;s Freeform two-piece set, the Omni PC two-piece set in black, the Travelpro Platinum Elite 21-inch carry-on and the SwissGear Sion softside carry-on. Rounding it out: a Travel Select Amsterdam four-piece softside set, the Travelers Club Chicago carry-on in hot pink, Samsonite&#x27;s Evolve SE two-piece set, the Travelers Club Skyline carry-on and a Wrangler Venture seven-piece family set. Sizes, wheels, locks and warranties come from each Amazon listing. Check each listing on Amazon for current details.</p><p class="upd">Last checked: <time datetime="2026-11-15">November 15, 2026</time></p><span class="gi" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="38" y="16" width="24" height="16" rx="5" fill="#fc3a27" /><rect x="44" y="30" width="12" height="12" rx="0" fill="#1b0e17" /><rect x="22" y="40" width="56" height="48" rx="12" fill="#f3ebe2" /><rect x="32" y="54" width="36" height="18" rx="4" fill="#5a3650" /><circle cx="50" cy="63" r="3.5" fill="#f0c46e"/></svg></span></header>
+
 <section class="cmp" aria-labelledby="h-cmp"><h2 id="h-cmp">Compare at a glance</h2><div class="tw"><table><thead><tr><th scope="col">Pick</th><th scope="col">Best for</th><th scope="col">Key feature</th></tr></thead><tbody><tr><td data-l="Pick"><a href="#pick-1">1. Samsonite Omni 2 Hardside 2-Piece Set…</a></td><td data-l="Best for">Couples or families who want a matching carry-on and checked bag</td><td data-l="Key feature">A two-piece hardside set: a Global Carry-On sized for domestic</td></tr><tr><td data-l="Pick"><a href="#pick-2">2. Samsonite Freeform 2-Piece Luggage Set…</a></td><td data-l="Best for">Travelers who want a hardshell carry-on and a big checked bag in one set</td><td data-l="Key feature">A scratch-resistant polypropylene hardshell carry-on and large spinner</td></tr><tr><td data-l="Pick"><a href="#pick-3">3. Samsonite Omni PC Hardside Expandable Luggage</a></td><td data-l="Best for">Anyone who wants classic black hardside luggage with TSA locks</td><td data-l="Key feature">A 20-inch carry-on and a 24-inch spinner with a micro-diamond polycarbonate texture that the…</td></tr><tr><td data-l="Pick"><a href="#pick-4">4. Travelpro Platinum Elite Carry-On Spinner</a></td><td data-l="Best for">Frequent flyers who live out of a carry-on</td><td data-l="Key feature">A softside carry-on with magnetic self-aligning 360° spinner wheels</td></tr><tr><td data-l="Pick"><a href="#pick-5">5. SwissGear Sion Softside Expandable Spinner…</a></td><td data-l="Best for">Anyone who likes front pockets and a softside carry-on that expands</td><td data-l="Key feature">A lightweight softside carry-on in polyester and ballistic polymer</td></tr><tr><td data-l="Pick"><a href="#pick-6">6. Travel Select Amsterdam Softside Expandable…</a></td><td data-l="Best for">Families who want a full softside set with room to expand</td><td data-l="Key feature">A four-piece softside set in two-tone 1200D polyester</td></tr><tr><td data-l="Pick"><a href="#pick-7">7. Travelers Club Chicago Hardside Expandable…</a></td><td data-l="Best for">Anyone who wants a carry-on that&#x27;s easy to spot at the gate</td><td data-l="Key feature">A bright hot pink ABS hardside carry-on that expands when you need extra room</td></tr><tr><td data-l="Pick"><a href="#pick-8">8. Samsonite Evolve SE Hardside Expandable…</a></td><td data-l="Best for">Travelers who want a carry-on and medium spinner with extra packing room</td><td data-l="Key feature">A 20-inch carry-on and a 24-inch spinner with extra expandable capacity in both sizes</td></tr><tr><td data-l="Pick"><a href="#pick-9">9. Travelers Club Skyline 22&quot; Carry-On Spinner…</a></td><td data-l="Best for">Weekend travelers who want a simple hardside carry-on</td><td data-l="Key feature">A scratch-resistant ABS carry-on with a 360° four-wheel system</td></tr><tr><td data-l="Pick"><a href="#pick-10">10. Wrangler Venture Luggage and Travel Set</a></td><td data-l="Best for">Families who want every size plus packing bags in one box</td><td data-l="Key feature">A full family set: a 28-inch and a 24-inch check-in suitcase</td></tr></tbody></table></div></section>
 
 

@@ -204,6 +204,30 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
 .sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
 .dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
 .dd-sub .sched{display:inline;margin:0 0 0 .5rem}
@@ -268,6 +292,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <div id="main"><main>
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../">Home</a></li><li><a href="../category/budget/">Budget</a></li><li aria-current="page">White Elephant Gifts Under $25</li></ol></nav>
 <header class="ghead has-gi cc-budget"><span class="kicker">Budget gift guide</span><h1>White Elephant Gifts Under $25</h1><p>Win the gift exchange. These funny, crowd-pleasing picks get stolen every time at office parties, family swaps and Yankee swaps.</p><p class="upd">Last checked: <time datetime="2026-11-15">November 15, 2026</time></p><span class="gi" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="16" y="40" width="68" height="14" rx="4" fill="#d9cbb8" /><rect x="20" y="52" width="60" height="34" rx="4" fill="#f3ebe2" /><rect x="46" y="40" width="8" height="46" rx="0" fill="#fc3a27" /><path d="M50 40 C34 40 28 22 40 24 C48 25 50 34 50 40 Z" fill="#fc3a27"/><path d="M50 40 C66 40 72 22 60 24 C52 25 50 34 50 40 Z" fill="#b8210f"/><circle cx="50" cy="40" r="5" fill="#fc3a27"/></svg></span></header>
+<figure class="gphoto cc-budget"><img src="../img/guides/under-25.webp" width="1200" height="1200" decoding="async" fetchpriority="high" alt="Beige and gold background with the words Under $25"></figure>
 <section class="cmp" aria-labelledby="h-cmp"><h2 id="h-cmp">Compare at a glance</h2><div class="tw"><table><thead><tr><th scope="col">Pick</th><th scope="col">Best for</th><th scope="col">Key feature</th></tr></thead><tbody><tr><td data-l="Pick"><a href="#pick-1">1. Exploding Kittens Original Edition Card Game</a></td><td data-l="Best for">Game nights with friends who like silly chaos</td><td data-l="Key feature">The hilarious strategic card game that&#x27;s a guaranteed hit at parties</td></tr><tr><td data-l="Pick"><a href="#pick-2">2. Throw Throw Burrito Dodgeball Card Game</a></td><td data-l="Best for">Groups who don&#x27;t mind getting a little rowdy</td><td data-l="Key feature">A card game with squishy burritos you get to throw at each other</td></tr><tr><td data-l="Pick"><a href="#pick-3">3. Taco Cat Goat Cheese Pizza Card Game</a></td><td data-l="Best for">Families and friends who want a fast, loud game</td><td data-l="Key feature">A fast, silly slap-style card game that&#x27;s easy for all ages</td></tr><tr><td data-l="Pick"><a href="#pick-4">4. Chia Pet Bob Ross with Seed Pack</a></td><td data-l="Best for">Bob Ross fans and gag-gift exchanges</td><td data-l="Key feature">Grow a happy little Bob Ross afro with this Chia Pet</td></tr><tr><td data-l="Pick"><a href="#pick-5">5. Potty Putter Toilet Golf Game</a></td><td data-l="Best for">Gag-gift swaps and anyone with a goofy sense of humor</td><td data-l="Key feature">A mini putting green that fits around the toilet</td></tr></tbody></table></div></section>
 
 
@@ -313,7 +338,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <p class="note">Tap any button to see today's price and reviews on Amazon. Filed under: <a href="../category/budget/">Budget</a></p>
 <section class="more"><h2>Related gift guides</h2><ul class="grid">
-<li class="cc-budget"><a href="../stocking-stuffer-ideas/"><span class="art" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="16" y="40" width="68" height="14" rx="4" fill="#d9cbb8" /><rect x="20" y="52" width="60" height="34" rx="4" fill="#f3ebe2" /><rect x="46" y="40" width="8" height="46" rx="0" fill="#fc3a27" /><path d="M50 40 C34 40 28 22 40 24 C48 25 50 34 50 40 Z" fill="#fc3a27"/><path d="M50 40 C66 40 72 22 60 24 C52 25 50 34 50 40 Z" fill="#b8210f"/><circle cx="50" cy="40" r="5" fill="#fc3a27"/></svg></span><span>Top 10 Stocking Stuffer Ideas for Adults: AirTag, Anker MagGo, Milwaukee &amp; More<small>10 gift ideas</small></span></a></li>
+<li class="cc-budget"><a href="../stocking-stuffer-ideas/"><span class="art has-photo"><img src="../img/guides/stocking-stuffers-tile.webp" width="640" height="640" loading="lazy" decoding="async" alt="Christmas flat lay of patterned socks, small wrapped gifts, chocolates, candles and pine sprigs"></span><span>Top 10 Stocking Stuffer Ideas for Adults: AirTag, Anker MagGo, Milwaukee &amp; More<small>10 gift ideas</small></span></a></li>
 <li class="cc-budget"><a href="../secret-santa-gifts-under-30/"><span class="art" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="16" y="40" width="68" height="14" rx="4" fill="#d9cbb8" /><rect x="20" y="52" width="60" height="34" rx="4" fill="#f3ebe2" /><rect x="46" y="40" width="8" height="46" rx="0" fill="#fc3a27" /><path d="M50 40 C34 40 28 22 40 24 C48 25 50 34 50 40 Z" fill="#fc3a27"/><path d="M50 40 C66 40 72 22 60 24 C52 25 50 34 50 40 Z" fill="#b8210f"/><circle cx="50" cy="40" r="5" fill="#fc3a27"/></svg></span><span>Top 10 Secret Santa Gifts Under $30<small>10 gift ideas</small></span></a></li>
 <li class="cc-budget"><a href="../stocking-stuffers-under-15/"><span class="art" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="16" y="40" width="68" height="14" rx="4" fill="#d9cbb8" /><rect x="20" y="52" width="60" height="34" rx="4" fill="#f3ebe2" /><rect x="46" y="40" width="8" height="46" rx="0" fill="#fc3a27" /><path d="M50 40 C34 40 28 22 40 24 C48 25 50 34 50 40 Z" fill="#fc3a27"/><path d="M50 40 C66 40 72 22 60 24 C52 25 50 34 50 40 Z" fill="#b8210f"/><circle cx="50" cy="40" r="5" fill="#fc3a27"/></svg></span><span>Stocking Stuffers Under $15<small>7 gift ideas</small></span></a></li>
 <li class="cc-kids"><a href="../stocking-stuffers-for-kids/"><span class="art" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="16" y="40" width="68" height="14" rx="4" fill="#d9cbb8" /><rect x="20" y="52" width="60" height="34" rx="4" fill="#f3ebe2" /><rect x="46" y="40" width="8" height="46" rx="0" fill="#fc3a27" /><path d="M50 40 C34 40 28 22 40 24 C48 25 50 34 50 40 Z" fill="#fc3a27"/><path d="M50 40 C66 40 72 22 60 24 C52 25 50 34 50 40 Z" fill="#b8210f"/><circle cx="50" cy="40" r="5" fill="#fc3a27"/></svg></span><span>Top 10 Stocking Stuffers for Kids: Squishmallows, Tamagotchi, LEGO, UNO &amp; JBL<small>10 gift ideas</small></span></a></li>
