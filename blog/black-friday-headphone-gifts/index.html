@@ -204,6 +204,11 @@ main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
  .cmp td:first-child{font-size:1rem}
  .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 }
+.sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
+.dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
+.dd-sub .sched{display:inline;margin:0 0 0 .5rem}
+.dd-sub .sched:before{content:"\00B7 ";}
+.when .rel{display:block}
 .card.has-photo>.ic{grid-row:2 / span 2}
 </style>
 <style>
@@ -314,7 +319,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 <p>&copy; 2026 Pykkd</p>
 </footer>
 <script src="../../search.js" defer></script>
-<div class="pk-pop" id="pk-pop" hidden role="dialog" aria-modal="true" aria-labelledby="pk-pop-h"><div class="pk-pop-bd" data-close></div>
+<script>(function(){var els=document.querySelectorAll('[data-updated]');if(!els.length)return;function dayKey(d){try{return new Intl.DateTimeFormat('en-CA',{timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'}).format(d)}catch(e){return d.toISOString().slice(0,10)}}var now=new Date(),today=dayKey(now),yday=dayKey(new Date(now.getTime()-864e5));for(var i=0;i<els.length;i++){var t=Date.parse(els[i].getAttribute('data-updated'));if(isNaN(t))continue;var then=new Date(t),k=dayKey(then),h=Math.floor((now-then)/36e5),txt;if(k===today){txt=h>=1?'Refreshed '+h+'h ago':'Updated today'}else if(k===yday){txt='Updated yesterday'}else{continue}var pre=/^Last checked/.test(els[i].textContent);if(pre){txt='Last checked '+txt.replace(/^(Refreshed|Updated) /,'')}els[i].textContent=txt+(pre?'.':'')}})();</script><div class="pk-pop" id="pk-pop" hidden role="dialog" aria-modal="true" aria-labelledby="pk-pop-h"><div class="pk-pop-bd" data-close></div>
 <div class="pk-pop-box"><button type="button" class="pk-pop-x" aria-label="Close" data-close>&times;</button>
 <span class="pk-pop-k">The Pykkd weekly</span><h2 id="pk-pop-h">Get our best finds in your inbox</h2>
 <p>One short email a week with the picks worth your time. You can also get a daily deal-of-the-day email. No spam, unsubscribe anytime.</p>
