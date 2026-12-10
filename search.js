@@ -1,5 +1,5 @@
 (function(){
-var root=document.documentElement.getAttribute('data-root')||'';var idx=null;var ICONS={};function svg(k){return ICONS[k]?'<span class="sic"><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICONS[k]+'</svg></span>':''}
+var root=document.documentElement.getAttribute('data-root')||'';var idx=null;var ICONS={};function svg(k){return ''}
 function norm(w){w=w.toLowerCase();if(w.length>3&&/ies$/.test(w))return w.slice(0,-3)+'y';if(w.length>3&&/(ches|shes|sses|xes)$/.test(w))return w.slice(0,-2);if(w.length>2&&/s$/.test(w)&&!/ss$/.test(w))return w.slice(0,-1);return w;}
 function toks(s){return (s||'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').split(/[^a-z0-9]+/).filter(Boolean).map(norm);}
 function load(cb){if(idx)return cb(idx);fetch(root+'search-index.json').then(function(r){return r.json()}).then(function(D){ICONS=D.icons;var d=D.items;d.forEach(function(x){x._t=toks([x.name,x.brand,x.category,x.title,x.desc].join(' '))});idx=d;cb(d)});}

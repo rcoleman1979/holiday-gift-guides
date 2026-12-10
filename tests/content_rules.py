@@ -91,16 +91,16 @@ for p in sorted(root.rglob("*.html")):
         if f"/{slug}/" in sitemap:
             errors.append(f"{slug} still in sitemap")
         continue
-    if 'class="ghead"' in html:  # guide page
+    if 'class="ghead' in html:  # guide page
         guides += 1
-        cards = len(re.findall(r'<li class="card" id="pick-', html))
+        cards = len(re.findall(r'<li class="card[^"]*" id="pick-', html))
         whos = html.count('<p class="who">')
         for need in ('class="upd"', 'class="sumbox"', 'class="cmp"', 'class="trust"', "Why trust Pykkd"):
             if need not in html:
                 errors.append(f"{rel}: missing {need}")
         if cards == 0 or whos != cards:
             errors.append(f"{rel}: {whos} who-it's-for lines for {cards} picks")
-        if "Updated" not in vis:
+        if "Updated" not in vis and "Last checked" not in vis:
             errors.append(f"{rel}: no Updated date")
 
 idx = json.loads((root / "search-index.json").read_text())
