@@ -5,8 +5,18 @@
     <link>https://pykkd.com/daily-deals/</link>
     <description>Today's featured deal of the day from a few deal sites. Two picks each morning, with a link to see them all.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 03:45:22 -0600</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:50:45 -0600</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Today's deals, Dec 10</title>
+      <link>https://pykkd.com/daily-deals/</link>
+      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 05:50:32 -0600</pubDate>
+      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-10/morningsave.webp" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>2-Pack: Star Patrol Rechargeable Flashlight Platinum Edition</strong><br>MorningSave · 2 for $24.99</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-10/thatdailydeal.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Unmute video to hear audio - (Folks, we can</strong><br>That Daily Deal · $29.99</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
+      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-10/morningsave.webp" length="96906" type="image/webp" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-10/morningsave.webp" medium="image" type="image/webp" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-10/thatdailydeal.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>Today's deals, Dec 9</title>
       <link>https://pykkd.com/daily-deals/</link>
@@ -66,16 +76,6 @@
       <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-04/13deals.jpg" length="36642" type="image/jpeg" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-04/13deals.jpg" medium="image" type="image/jpeg" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-04/tanga.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Today's deals, Dec 3</title>
-      <link>https://pykkd.com/daily-deals/</link>
-      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 05:51:17 -0600</pubDate>
-      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-03/thatdailydeal.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Portable Hand Warmer Pouch with Included 10000mAh Power Bank - SHIPS FREE!</strong><br>That Daily Deal · $14.99</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-03/13deals.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Force1 Orbiter Extreme Light Up Drone</strong><br>13 Deals · $29.99</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
-      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-03/thatdailydeal.jpg" length="61556" type="image/jpeg" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-03/thatdailydeal.jpg" medium="image" type="image/jpeg" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-03/13deals.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
