@@ -212,5 +212,5 @@
 <rect x="1773" y="110" width="8" height="14" fill="#3a1f30"/>
 <ellipse cx="1777" cy="140" rx="13" ry="18" fill="#f0c46e"/>
 <line x1="1380" y1="0" x2="1380" y2="150" stroke="#d9cbb8" stroke-width="4"/>
-<g transform="rotate(8 1380 160)"><polygon points="1340,200 1380,160 1420,200 1420,330 1340,330" fill="#fc3a27"/><circle cx="1380" cy="196" r="10" fill="#1b0e17"/><text x="1380" y="290" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="26" fill="#f3ebe2">picked</text></g>
+<g transform="rotate(8 1380 160)"><polygon points="1340,200 1380,160 1420,200 1420,330 1340,330" fill="#fc3a27"/><circle cx="1380" cy="196" r="10" fill="#1b0e17"/><text x="1380" y="290" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="26" fill="#f3ebe2">pykkd</text></g>
 </svg>
