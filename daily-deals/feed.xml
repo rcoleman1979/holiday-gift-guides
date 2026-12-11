@@ -5,8 +5,18 @@
     <link>https://pykkd.com/daily-deals/</link>
     <description>Today's featured deal of the day from a few deal sites. Two picks each morning, with a link to see them all.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 23:01:45 -0600</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:51:02 -0600</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Today's deals, Dec 11</title>
+      <link>https://pykkd.com/daily-deals/</link>
+      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 05:50:44 -0600</pubDate>
+      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-11/tanga.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Star Wars TIE Reaper Attack Lander 9&quot; Vehicle and Figure</strong><br>Tanga · $19.99</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-11/morningsave.webp" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>3-Pack: Thalia Sodi Women&#x27;s Long Sleeve Notch Collar Sleepshirts</strong><br>MorningSave · 3 for $20.00</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
+      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-11/tanga.jpg" length="55996" type="image/jpeg" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-11/tanga.jpg" medium="image" type="image/jpeg" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-11/morningsave.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Today's deals, Dec 10</title>
       <link>https://pykkd.com/daily-deals/</link>
@@ -66,16 +76,6 @@
       <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-05/meh.png" length="119018" type="image/png" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-05/meh.png" medium="image" type="image/png" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-05/sidedeal.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Today's deals, Dec 4</title>
-      <link>https://pykkd.com/daily-deals/</link>
-      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 05:50:21 -0600</pubDate>
-      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-04/13deals.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Set of 2 Grinch Hand Towels - 25 x 19 in - SHIPS FREE!</strong><br>13 Deals · $14.99</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-04/tanga.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Women&#x27;s Imogen Slide Slippers - dluxe</strong><br>Tanga · $15.99</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
-      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-04/13deals.jpg" length="36642" type="image/jpeg" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-04/13deals.jpg" medium="image" type="image/jpeg" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-04/tanga.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
