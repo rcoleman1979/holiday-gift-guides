@@ -1,6 +1,7 @@
 """Idempotent privacy pass for all generated pages. Run after every site build."""
 from pathlib import Path
 import re
+import json
 import shutil
 
 # Official GoatCounter tag plus a DNT/GPC skip. Same snippet as build_site.GC_TAG.
@@ -9,6 +10,9 @@ GC_TAG = (
     "{no_onload:(navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true)});</script>\n"
     '<script data-goatcounter="https://pykkd.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n'
 )
+
+from build_site import SITE_GRAPH_LD as _SITE_GRAPH_LD
+SITE_GRAPH_TAG = '<script type="application/ld+json">' + json.dumps(_SITE_GRAPH_LD, ensure_ascii=False).replace('</', '<\\/') + '</script>'
 
 GSC_TAG = '<meta name="google-site-verification" content="j10a8RQAEEGiklV-BChue3CjUwvU1DCNEzhaOia3wDs" />'
 
@@ -31,7 +35,7 @@ def apply_privacy(out, assets=None):
     signup = (assets / 'signup.html').read_text()
     newsletter = out / 'newsletter' / 'index.html'
     newsletter.parent.mkdir(exist_ok=True)
-    newsletter.write_text('<!doctype html><html lang="en"><head><meta charset="utf-8">' + GSC_TAG + '<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Newsletter | Pykkd</title></head><body><main><h1>Get our best finds in your inbox</h1><p>One short email a week with the picks worth your time. You can also get a daily deal-of-the-day email. No spam, unsubscribe anytime.</p>' + signup + '</main><footer><nav aria-label="Footer"><a href="/">Home</a> <a href="/disclosure/">Disclosure &amp; Privacy</a></nav><p>Pykkd earns commissions from qualifying purchases through various affiliate programs, including Best Buy Creator. As an Amazon Associate I earn from qualifying purchases.</p></footer></body></html>')
+    newsletter.write_text('<!doctype html><html lang="en"><head><meta charset="utf-8">' + SITE_GRAPH_TAG + GSC_TAG + '<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Newsletter | Pykkd</title></head><body><main><h1>Get our best finds in your inbox</h1><p>One short email a week with the picks worth your time. You can also get a daily deal-of-the-day email. No spam, unsubscribe anytime.</p>' + signup + '</main><footer><nav aria-label="Footer"><a href="/">Home</a> <a href="/disclosure/">Disclosure &amp; Privacy</a></nav><p>Pykkd earns commissions from qualifying purchases through various affiliate programs, including Best Buy Creator. As an Amazon Associate I earn from qualifying purchases.</p></footer></body></html>')
     pages = [p for p in out.rglob('*.html') if p.parent != out / 'privacy']
     for path in pages:
         text = ensure_gsc_tag(path.read_text())
