@@ -5,8 +5,18 @@
     <link>https://pykkd.com/daily-deals/</link>
     <description>Today's featured deal of the day from a few deal sites. Two picks each morning, with a link to see them all.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:40:47 -0600</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:51:09 -0600</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Today's deals, Dec 16</title>
+      <link>https://pykkd.com/daily-deals/</link>
+      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 05:50:51 -0600</pubDate>
+      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-16/thatdailydeal.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>($33 at Walmart</strong><br>That Daily Deal · $14.99</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-16/tanga.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>2-Pack Hemp Fruity Fun Calming Butterfly Gummies</strong><br>Tanga · $19.99</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
+      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-16/thatdailydeal.jpg" length="74279" type="image/jpeg" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-16/thatdailydeal.jpg" medium="image" type="image/jpeg" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-16/tanga.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>Today's deals, Dec 15</title>
       <link>https://pykkd.com/daily-deals/</link>
@@ -66,16 +76,6 @@
       <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-10/morningsave.webp" length="96906" type="image/webp" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-10/morningsave.webp" medium="image" type="image/webp" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-10/thatdailydeal.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Today's deals, Dec 9</title>
-      <link>https://pykkd.com/daily-deals/</link>
-      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 05:53:58 -0600</pubDate>
-      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-09/13deals.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Transforming Remote Control Cars - It&#x27;s a car, it&#x27;s a robot... it&#x27;s BOTH!</strong><br>13 Deals · $14.99</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-09/tanga.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Vera Bradley Poppy Meadow East West Tote Bag</strong><br>Tanga · $18.99</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
-      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-09/13deals.jpg" length="90011" type="image/jpeg" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-09/13deals.jpg" medium="image" type="image/jpeg" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-09/tanga.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
