@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,66 +501,66 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> DIYers who want a reliable cordless drill</p>
 <p>A compact, powerful cordless drill/driver kit with two batteries and a charger. The workhorse every home toolbox needs.</p>
 <p class="catch"><b>The catch:</b> Strong and compact, but it&#x27;s a drill only, no impact driver included.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B00ET5VMTU?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View DEWALT 20V MAX XR Drill/Driver Kit on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/oN9dYo" rel="nofollow sponsored noopener" target="_blank" aria-label="View DEWALT 20V MAX XR Drill/Driver Kit on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B00ET5VMTU?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: DEWALT 20V MAX XR Drill/Driver Kit (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/oN9dYo" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: DEWALT 20V MAX XR Drill/Driver Kit (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-for-him" id="pick-2"><span class="pk-a" id="pick-B0014VVVCK" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>LEATHERMAN Surge 21-in-1 Multi-Tool</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants a full-size multi-tool</p>
 <p>A heavy-duty 21-in-1 multi-tool with pliers, blades, a saw, scissors and screwdrivers. Built to last a lifetime of projects.</p>
 <p class="catch"><b>The catch:</b> Built tough, but it&#x27;s heavy for everyday pocket carry.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0014VVVCK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEATHERMAN Surge 21-in-1 Multi-Tool on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/B5ML7B" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEATHERMAN Surge 21-in-1 Multi-Tool on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0014VVVCK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LEATHERMAN Surge 21-in-1 Multi-Tool (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/B5ML7B" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: LEATHERMAN Surge 21-in-1 Multi-Tool (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-for-him" id="pick-3"><span class="pk-a" id="pick-B07NNSLGQH" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>Milwaukee 9-in-1 Ratcheting Driver</h2>
 <p class="who"><b>Who it's for:</b> Homeowners and Milwaukee fans</p>
 <p>A ratcheting multi-bit driver with nine bits stored in the handle. It speeds up everyday screw jobs without needing a power tool.</p>
-<a class="btn" href="https://www.amazon.com/dp/B07NNSLGQH?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Milwaukee 9-in-1 Ratcheting Driver on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B07NNSLGQH?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Milwaukee 9-in-1 Ratcheting Driver (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-4"><span class="pk-a" id="pick-B0015SBILG" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>Klein Tools 11-in-1 Screwdriver</h2>
 <p class="who"><b>Who it's for:</b> Electricians and anyone who wants one do-it-all screwdriver</p>
 <p>Klein&#x27;s classic 11-in-1 screwdriver and nut driver replaces a whole drawer of tools. A small, mighty gift for any DIYer.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0015SBILG?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Klein Tools 11-in-1 Screwdriver on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0015SBILG?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Klein Tools 11-in-1 Screwdriver (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-5"><span class="pk-a" id="pick-B076C3TB8P" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>Bosch Blaze Pro 165 ft Laser Measure</h2>
 <p class="who"><b>Who it's for:</b> DIYers, contractors and anyone measuring rooms</p>
 <p>Measure rooms up to 165 feet with the press of a button, no helper needed. A must-have for remodels, decorating and real estate pros.</p>
 <p class="catch"><b>The catch:</b> Accurate laser readings, but bright sunlight makes the dot hard to see outdoors.</p>
-<a class="btn" href="https://www.amazon.com/dp/B076C3TB8P?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Bosch Blaze Pro 165 ft Laser Measure on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B076C3TB8P?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Bosch Blaze Pro 165 ft Laser Measure (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-6"><span class="pk-a" id="pick-B08F3FFR1C" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>Magnetic Wristband for Screws &amp; Nails</h2>
 <p class="who"><b>Who it's for:</b> DIYers who are always losing screws</p>
 <p>A wristband with strong magnets that holds screws, nails and bits while they work. A clever, inexpensive stocking stuffer for handymen.</p>
 <p class="catch"><b>The catch:</b> Keeps screws handy, but only magnetic hardware sticks.</p>
-<a class="btn" href="https://www.amazon.com/dp/B08F3FFR1C?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Magnetic Wristband for Screws &amp; Nails on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B08F3FFR1C?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Magnetic Wristband for Screws &amp; Nails (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-7"><span class="pk-a" id="pick-B0C141QZVL" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>Fanttik S1 Pro Electric Screwdriver</h2>
 <p class="who"><b>Who it's for:</b> Anyone who assembles furniture or fixes small stuff</p>
 <p>A rechargeable electric screwdriver with interchangeable bits for furniture assembly and quick fixes. Small enough for a kitchen drawer.</p>
 <p class="catch"><b>The catch:</b> Sleek and handy, but it&#x27;s for light jobs, not heavy drilling.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0C141QZVL?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Fanttik S1 Pro Electric Screwdriver on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0C141QZVL?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Fanttik S1 Pro Electric Screwdriver (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-8"><span class="pk-a" id="pick-B0917VXLDK" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>Franklin ProSensor M210 Stud Finder</h2>
 <p class="who"><b>Who it's for:</b> Anyone who hangs TVs, shelves or pictures</p>
 <p>A 13-sensor stud finder that shows the full width of studs and warns about live wires. It makes hanging TVs and shelves stress-free.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0917VXLDK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Franklin ProSensor M210 Stud Finder on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0917VXLDK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Franklin ProSensor M210 Stud Finder (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-9"><span class="pk-a" id="pick-B09NQK87MN" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="38" r="26" fill="#f0c46e"/><rect x="40" y="58" width="20" height="14" rx="4" fill="#f3ebe2" /><rect x="43" y="72" width="14" height="10" rx="3" fill="#1b0e17" /><path d="M42 22 Q50 14 58 22" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Black Diamond Spot 400-R Headlamp</h2>
 <p class="who"><b>Who it's for:</b> Campers, hikers and anyone working in the dark</p>
 <p>A bright, rechargeable headlamp that keeps both hands free under the sink, in the attic or on the trail. A gift that gets used constantly.</p>
 <p class="catch"><b>The catch:</b> Bright and rechargeable, but the buttons take some learning.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09NQK87MN?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Black Diamond Spot 400-R Headlamp on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09NQK87MN?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Black Diamond Spot 400-R Headlamp (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-10"><span class="pk-a" id="pick-B08P2553RP" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>GEARWRENCH 20-Pc Ratcheting Wrenches</h2>
 <p class="who"><b>Who it's for:</b> Mechanics and DIYers who work on cars</p>
 <p>A 20-piece SAE and metric ratcheting wrench set that works in tight spaces where a socket won&#x27;t fit. A garage upgrade mechanics love.</p>
-<a class="btn" href="https://www.amazon.com/dp/B08P2553RP?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View GEARWRENCH 20-Pc Ratcheting Wrenches on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B08P2553RP?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: GEARWRENCH 20-Pc Ratcheting Wrenches (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

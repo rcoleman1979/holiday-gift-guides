@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,47 +501,47 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Anyone building a home gym in a small space</p>
 <p>Adjustable dumbbells that replace a whole rack and switch weights with a quick dial. A space-saving home gym essential.</p>
 <p class="catch"><b>The catch:</b> Replaces a rack of weights, but the dials can be bulky for some moves.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FRNG2N5H?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View BowFlex SelectTech Adjustable Dumbbells on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/1GNAvD" rel="nofollow sponsored noopener" target="_blank" aria-label="View BowFlex SelectTech Adjustable Dumbbells on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FRNG2N5H?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: BowFlex SelectTech Adjustable Dumbbells (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/1GNAvD" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: BowFlex SelectTech Adjustable Dumbbells (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-for-him" id="pick-2"><span class="pk-a" id="pick-B0DD1YS393" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="24" width="30" height="26" rx="8" fill="#1b0e17" /><circle cx="16" cy="37" r="11" fill="#fc3a27"/><rect x="36" y="26" width="44" height="22" rx="9" fill="#f3ebe2" /><rect x="56" y="44" width="18" height="44" rx="8" fill="#d9cbb8" /><circle cx="66" cy="37" r="3.5" fill="#fc3a27"/></svg></span>
 <h2>Theragun Prime Plus Heated Massage Gun</h2>
 <p class="who"><b>Who it's for:</b> Lifters and runners who want a premium massage gun</p>
 <p>A heated percussive massage gun that eases sore muscles after workouts. It&#x27;s a recovery gift athletes and desk workers both love.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DD1YS393?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Theragun Prime Plus Heated Massage Gun on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/rEPvoG" rel="nofollow sponsored noopener" target="_blank" aria-label="View Theragun Prime Plus Heated Massage Gun on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DD1YS393?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Theragun Prime Plus Heated Massage Gun (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/rEPvoG" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Theragun Prime Plus Heated Massage Gun (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-for-him" id="pick-3"><span class="pk-a" id="pick-B0D9WWB3WX" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>Oura Ring 4 Smart Ring</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants sleep and recovery tracking without a watch</p>
 <p>A sleek smart ring that tracks sleep, readiness and activity without a bulky watch. Check the sizing options so it fits just right.</p>
 <p class="catch"><b>The catch:</b> Great sleep tracking, but the full features need a monthly membership.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0D9WWB3WX?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Oura Ring 4 Smart Ring on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/VO5XM6" rel="nofollow sponsored noopener" target="_blank" aria-label="View Oura Ring 4 Smart Ring on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0D9WWB3WX?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Oura Ring 4 Smart Ring (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/VO5XM6" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Oura Ring 4 Smart Ring (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-for-him" id="pick-4"><span class="pk-a" id="pick-B0FQG8X3RH" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="6" width="28" height="88" rx="8" fill="#1b0e17" /><circle cx="50" cy="50" r="25" fill="#f3ebe2"/><circle cx="50" cy="50" r="18" fill="#1b0e17"/><path d="M50 50 L50 38" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><path d="M50 50 L59 55" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><rect x="72" y="44" width="5" height="10" rx="2" fill="#d9cbb8" /></svg></span>
 <h2>Apple Watch Ultra 3 (GPS + Cellular)</h2>
 <p class="who"><b>Who it's for:</b> Hikers, runners and outdoor athletes with an iPhone</p>
 <p>Apple&#x27;s toughest smartwatch with a bright display, precise GPS and multi-day battery. Built for runners, hikers and serious training.</p>
 <p class="catch"><b>The catch:</b> Rugged and long-lasting, but it&#x27;s big on smaller wrists and iPhone only.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FQG8X3RH?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Apple Watch Ultra 3 (GPS + Cellular) on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/oN9dko" rel="nofollow sponsored noopener" target="_blank" aria-label="View Apple Watch Ultra 3 (GPS + Cellular) on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FQG8X3RH?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Apple Watch Ultra 3 (GPS + Cellular) (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/oN9dko" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Apple Watch Ultra 3 (GPS + Cellular) (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-for-him" id="pick-5"><span class="pk-a" id="pick-B0DY2SWV16" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="6" width="28" height="88" rx="8" fill="#1b0e17" /><circle cx="50" cy="50" r="25" fill="#f3ebe2"/><circle cx="50" cy="50" r="18" fill="#1b0e17"/><path d="M50 50 L50 38" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><path d="M50 50 L59 55" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><rect x="72" y="44" width="5" height="10" rx="2" fill="#d9cbb8" /></svg></span>
 <h2>WHOOP 5.0 Tracker + 12-Month Membership</h2>
 <p class="who"><b>Who it's for:</b> Athletes who want daily recovery and strain data</p>
 <p>A screen-free wearable with a 12-month membership that coaches sleep, strain and recovery. Ideal for anyone who loves data-driven training.</p>
 <p class="catch"><b>The catch:</b> No screen to distract you, but it only works with a paid membership.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DY2SWV16?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View WHOOP 5.0 Tracker + 12-Month Membership on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/WOkoMJ" rel="nofollow sponsored noopener" target="_blank" aria-label="View WHOOP 5.0 Tracker + 12-Month Membership on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DY2SWV16?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: WHOOP 5.0 Tracker + 12-Month Membership (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/WOkoMJ" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: WHOOP 5.0 Tracker + 12-Month Membership (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-for-him" id="pick-6"><span class="pk-a" id="pick-B00NH9WEUA" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="8" y="36" width="12" height="28" rx="4" fill="#1b0e17" /><rect x="20" y="28" width="12" height="44" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="8" rx="0" fill="#f3ebe2" /><rect x="68" y="28" width="12" height="44" rx="4" fill="#1b0e17" /><rect x="80" y="36" width="12" height="28" rx="4" fill="#1b0e17" /></svg></span>
 <h2>Concept2 RowErg Indoor Rowing Machine</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants a full-body cardio workout at home</p>
 <p>The rowing machine trusted by gyms and athletes, with a smooth air-resistance flywheel and PM5 monitor. A full-body workout that lasts for years.</p>
 <p class="catch"><b>The catch:</b> Gym-quality rowing, but it needs a long strip of floor space.</p>
-<a class="btn" href="https://www.amazon.com/dp/B00NH9WEUA?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Concept2 RowErg Indoor Rowing Machine on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B00NH9WEUA?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Concept2 RowErg Indoor Rowing Machine (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-7"><span class="pk-a" id="pick-B0B72QBWHC" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="24" width="30" height="26" rx="8" fill="#1b0e17" /><circle cx="16" cy="37" r="11" fill="#fc3a27"/><rect x="36" y="26" width="44" height="22" rx="9" fill="#f3ebe2" /><rect x="56" y="44" width="18" height="44" rx="8" fill="#d9cbb8" /><circle cx="66" cy="37" r="3.5" fill="#fc3a27"/></svg></span>
 <h2>Hyperice Normatec 3 Compression Boots</h2>
 <p class="who"><b>Who it's for:</b> Runners and athletes who want serious recovery gear</p>
 <p>Pro-level compression boots that help legs recover after long runs and hard sessions. A luxury recovery gift for dedicated athletes.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0B72QBWHC?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Hyperice Normatec 3 Compression Boots on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0B72QBWHC?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Hyperice Normatec 3 Compression Boots (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

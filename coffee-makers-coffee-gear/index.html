@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,64 +501,64 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Home baristas who want espresso, drip and cold brew from one machine</p>
 <p>The Ninja Luxe Café Premier is a 3-in-1 espresso, drip coffee and cold brew machine with a built-in conical burr grinder (25 settings). Barista Assist Technology guides you through grinding, weight-based dosing and assisted tamping, and a dual froth system handles milk hands-free.</p>
 <p class="catch"><b>The catch:</b> Very guided, but it&#x27;s big and takes up a lot of counter space.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0F452YBW1?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Ninja Luxe Café Premier 3-in-1 Espresso Machine, Drip Coffee &amp; Cold Brew on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0F452YBW1?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Ninja Luxe Café Premier 3-in-1 Espresso Machine, Drip Coffee &amp; Cold Brew (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-2"><span class="pk-a" id="pick-B0DVD67F76" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M62 42 H72 A13 13 0 0 1 72 70 H62 V63 H72 A6 6 0 0 0 72 49 H62 Z" fill="#f3ebe2"/><rect x="20" y="34" width="46" height="50" rx="9" fill="#f3ebe2" /><rect x="20" y="34" width="46" height="12" rx="6" fill="#d9cbb8" /><path d="M34 24 Q29 18 34 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M48 24 Q43 18 48 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Nespresso Vertuo Pop+ Coffee and Espresso Machine by De&#x27;Longhi, Black</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants one-touch coffee and espresso in a small footprint</p>
 <p>Coffee and espresso at the touch of a button in a small, colorful machine. Simple mornings.</p>
 <p class="catch"><b>The catch:</b> Easy pods, but it only takes Vertuo capsules.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0DVD67F76?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Nespresso Vertuo Pop+ Coffee and Espresso Machine by De&#x27;Longhi, Black on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0DVD67F76?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Nespresso Vertuo Pop+ Coffee and Espresso Machine by De&#x27;Longhi, Black (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-3"><span class="pk-a" id="pick-B078NN17K3" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M62 42 H72 A13 13 0 0 1 72 70 H62 V63 H72 A6 6 0 0 0 72 49 H62 Z" fill="#f3ebe2"/><rect x="20" y="34" width="46" height="50" rx="9" fill="#f3ebe2" /><rect x="20" y="34" width="46" height="12" rx="6" fill="#d9cbb8" /><path d="M34 24 Q29 18 34 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M48 24 Q43 18 48 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Keurig K-Elite Single Serve K-Cup Pod Coffee Maker, Brushed Slate</h2>
 <p class="who"><b>Who it's for:</b> Pod-coffee fans who want multiple cup sizes and an iced setting</p>
 <p>The Keurig K-Elite brews 4, 6, 8, 10 or 12 oz cups from K-Cup pods, with a strong brew setting, an iced setting that brews hot over ice and a hot water button for soup or oatmeal. A water filter handle and filter come in the box.</p>
-<a class="btn" href="https://www.amazon.com/dp/B078NN17K3?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Keurig K-Elite Single Serve K-Cup Pod Coffee Maker, Brushed Slate on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B078NN17K3?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Keurig K-Elite Single Serve K-Cup Pod Coffee Maker, Brushed Slate (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-4"><span class="pk-a" id="pick-B0DQWC47JN" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M62 42 H72 A13 13 0 0 1 72 70 H62 V63 H72 A6 6 0 0 0 72 49 H62 Z" fill="#f3ebe2"/><rect x="20" y="34" width="46" height="50" rx="9" fill="#f3ebe2" /><rect x="20" y="34" width="46" height="12" rx="6" fill="#d9cbb8" /><path d="M34 24 Q29 18 34 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M48 24 Q43 18 48 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>De&#x27;Longhi Classic Signature Espresso Machine with Adjustable Milk Frother</h2>
 <p class="who"><b>Who it's for:</b> Latte and cappuccino fans starting their espresso setup</p>
 <p>De&#x27;Longhi&#x27;s Classic Signature has a 15-bar Italian pump, fast Thermoblock heat-up and one-touch single and double espresso presets you can customize. A dual mode frother handles dairy or plant-based milk, and a chrome pressure gauge shows extraction in real time.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0DQWC47JN?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View De&#x27;Longhi Classic Signature Espresso Machine with Adjustable Milk Frother on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0DQWC47JN?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: De&#x27;Longhi Classic Signature Espresso Machine with Adjustable Milk Frother (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-5"><span class="pk-a" id="pick-B07CSKGLMM" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M62 42 H72 A13 13 0 0 1 72 70 H62 V63 H72 A6 6 0 0 0 72 49 H62 Z" fill="#f3ebe2"/><rect x="20" y="34" width="46" height="50" rx="9" fill="#f3ebe2" /><rect x="20" y="34" width="46" height="12" rx="6" fill="#d9cbb8" /><path d="M34 24 Q29 18 34 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M48 24 Q43 18 48 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>OXO Brew Conical Burr Coffee Grinder, Silver</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants fresher coffee ground from whole beans</p>
 <p>OXO&#x27;s Brew grinder uses 40 mm stainless steel conical burrs with 15 grind settings plus 43 micro-adjustments, from fine for espresso to coarse for French press and cold brew. A one-touch start remembers your last setting, and the UV-blocking hopper holds up to 12 oz of beans.</p>
-<a class="btn" href="https://www.amazon.com/dp/B07CSKGLMM?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View OXO Brew Conical Burr Coffee Grinder, Silver on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B07CSKGLMM?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: OXO Brew Conical Burr Coffee Grinder, Silver (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-6"><span class="pk-a" id="pick-B07S98411N" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M62 42 H72 A13 13 0 0 1 72 70 H62 V63 H72 A6 6 0 0 0 72 49 H62 Z" fill="#f3ebe2"/><rect x="20" y="34" width="46" height="50" rx="9" fill="#f3ebe2" /><rect x="20" y="34" width="46" height="12" rx="6" fill="#d9cbb8" /><path d="M34 24 Q29 18 34 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M48 24 Q43 18 48 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Ninja Fresh Brew 12-Cup Programmable Coffee Maker, Stainless Steel (CE251)</h2>
 <p class="who"><b>Who it's for:</b> Households that go through a full pot every morning</p>
 <p>Ninja&#x27;s Fresh Brew makes a 12-cup carafe with Classic or Rich brew styles, plus a small batch function for 1-4 cups. A 24-hour programmable delay brew lets you set it up the night before, and an adjustable warming plate keeps coffee hot for up to 4 hours.</p>
-<a class="btn" href="https://www.amazon.com/dp/B07S98411N?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Ninja Fresh Brew 12-Cup Programmable Coffee Maker, Stainless Steel (CE251) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B07S98411N?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Ninja Fresh Brew 12-Cup Programmable Coffee Maker, Stainless Steel (CE251) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-7"><span class="pk-a" id="pick-B0047BIWSK" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M62 42 H72 A13 13 0 0 1 72 70 H62 V63 H72 A6 6 0 0 0 72 49 H62 Z" fill="#f3ebe2"/><rect x="20" y="34" width="46" height="50" rx="9" fill="#f3ebe2" /><rect x="20" y="34" width="46" height="12" rx="6" fill="#d9cbb8" /><path d="M34 24 Q29 18 34 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M48 24 Q43 18 48 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>AeroPress Original Coffee Press</h2>
 <p class="who"><b>Who it's for:</b> Travelers, campers and anyone who wants a quick single cup</p>
 <p>The AeroPress Original is a compact, portable brewer that combines French press, pour-over and espresso-style methods, using air pressure and micro-filtration for a smooth cup in about two minutes. It includes 50 paper micro-filters.</p>
 <p class="catch"><b>The catch:</b> Smooth coffee, but it makes one or two cups at a time.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0047BIWSK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View AeroPress Original Coffee Press on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0047BIWSK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: AeroPress Original Coffee Press (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-8"><span class="pk-a" id="pick-B06XHWQJKN" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M62 42 H72 A13 13 0 0 1 72 70 H62 V63 H72 A6 6 0 0 0 72 49 H62 Z" fill="#f3ebe2"/><rect x="20" y="34" width="46" height="50" rx="9" fill="#f3ebe2" /><rect x="20" y="34" width="46" height="12" rx="6" fill="#d9cbb8" /><path d="M34 24 Q29 18 34 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M48 24 Q43 18 48 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Nespresso Aeroccino 3 Milk Frother, Black</h2>
 <p class="who"><b>Who it's for:</b> Anyone who likes frothy milk in their coffee</p>
 <p>The Nespresso Aeroccino 3 makes hot milk foam, hot milk or cold froth with one-touch operation. It has a non-stick interior for easy cleaning, shuts off automatically and froths up to 4.1 oz (hot milk up to 8.1 oz).</p>
-<a class="btn" href="https://www.amazon.com/dp/B06XHWQJKN?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Nespresso Aeroccino 3 Milk Frother, Black on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B06XHWQJKN?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Nespresso Aeroccino 3 Milk Frother, Black (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-9"><span class="pk-a" id="pick-B00JVSVM36" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M62 42 H72 A13 13 0 0 1 72 70 H62 V63 H72 A6 6 0 0 0 72 49 H62 Z" fill="#f3ebe2"/><rect x="20" y="34" width="46" height="50" rx="9" fill="#f3ebe2" /><rect x="20" y="34" width="46" height="12" rx="6" fill="#d9cbb8" /><path d="M34 24 Q29 18 34 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M48 24 Q43 18 48 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>OXO Good Grips Cold Brew Coffee Maker, 32 oz</h2>
 <p class="who"><b>Who it's for:</b> Iced coffee fans who like to brew a batch ahead</p>
 <p>OXO&#x27;s cold brew maker steeps coarse grounds overnight with a Rainmaker top for even saturation, then releases low-acid concentrate into a 32 oz borosilicate glass carafe, enough for up to 14 drinks. The reusable mesh filter means no paper filters.</p>
 <p class="catch"><b>The catch:</b> Easy cold brew, but it takes 12 to 24 hours.</p>
-<a class="btn" href="https://www.amazon.com/dp/B00JVSVM36?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View OXO Good Grips Cold Brew Coffee Maker, 32 oz on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B00JVSVM36?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: OXO Good Grips Cold Brew Coffee Maker, 32 oz (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-10"><span class="pk-a" id="pick-B0BF7DXLBF" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="12" width="28" height="12" rx="5" fill="#b8210f" /><rect x="18" y="22" width="64" height="64" rx="14" fill="#f3ebe2" /><rect x="28" y="36" width="44" height="28" rx="7" fill="#1b0e17" /><circle cx="36" cy="76" r="4" fill="#fc3a27"/><circle cx="50" cy="76" r="4" fill="#d9cbb8"/><circle cx="64" cy="76" r="4" fill="#d9cbb8"/></svg></span>
 <h2>Fellow Stagg EKG Pro Gooseneck Electric Kettle, 0.9 Liter, Matte Black</h2>
 <p class="who"><b>Who it's for:</b> Pour-over fans who want exact water temperature</p>
 <p>Fellow&#x27;s Stagg EKG Pro is a gooseneck kettle built for pour-over, with a precision spout for a steady pour, to-the-degree temperature control and a high-resolution LCD screen with a brew timer.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0BF7DXLBF?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Fellow Stagg EKG Pro Gooseneck Electric Kettle, 0.9 Liter, Matte Black on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0BF7DXLBF?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Fellow Stagg EKG Pro Gooseneck Electric Kettle, 0.9 Liter, Matte Black (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

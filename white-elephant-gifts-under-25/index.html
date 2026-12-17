@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,35 +501,35 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Game nights with friends who like silly chaos</p>
 <p>The hilarious strategic card game that&#x27;s a guaranteed hit at parties. It&#x27;s quick to learn and gets everyone laughing.</p>
 <p class="catch"><b>The catch:</b> Quick and silly, but some players find the luck-heavy rounds repetitive.</p>
-<a class="btn" href="https://www.amazon.com/dp/B010TQY7A8?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Exploding Kittens Original Edition Card Game on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B010TQY7A8?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Exploding Kittens Original Edition Card Game (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-budget" id="pick-2"><span class="pk-a" id="pick-B07TS96J7Q" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="46" width="80" height="40" rx="5" fill="#fc3a27" /><rect x="18" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="42" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="66" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="10" y="76" width="80" height="10" rx="4" fill="#b8210f" /></svg></span>
 <h2>Throw Throw Burrito Dodgeball Card Game</h2>
 <p class="who"><b>Who it's for:</b> Groups who don&#x27;t mind getting a little rowdy</p>
 <p>A card game with squishy burritos you get to throw at each other. It&#x27;s chaotic fun that steals the show at any gift swap.</p>
 <p class="catch"><b>The catch:</b> Hilarious chaos, but squishy burritos flying indoors isn&#x27;t for every living room.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B07TS96J7Q?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Throw Throw Burrito Dodgeball Card Game on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/3kN1Qy" rel="nofollow sponsored noopener" target="_blank" aria-label="View Throw Throw Burrito Dodgeball Card Game on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B07TS96J7Q?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Throw Throw Burrito Dodgeball Card Game (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/3kN1Qy" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Throw Throw Burrito Dodgeball Card Game (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-budget" id="pick-3"><span class="pk-a" id="pick-B077Z1R28P" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="46" width="80" height="40" rx="5" fill="#fc3a27" /><rect x="18" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="42" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="66" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="10" y="76" width="80" height="10" rx="4" fill="#b8210f" /></svg></span>
 <h2>Taco Cat Goat Cheese Pizza Card Game</h2>
 <p class="who"><b>Who it's for:</b> Families and friends who want a fast, loud game</p>
 <p>A fast, silly slap-style card game that&#x27;s easy for all ages. It&#x27;s a crowd-pleaser that fits right in a stocking.</p>
 <p class="catch"><b>The catch:</b> Fast and funny, but slapping hands gets rowdy for gentle players.</p>
-<a class="btn" href="https://www.amazon.com/dp/B077Z1R28P?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Taco Cat Goat Cheese Pizza Card Game on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B077Z1R28P?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Taco Cat Goat Cheese Pizza Card Game (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-budget" id="pick-4"><span class="pk-a" id="pick-B073C95WTN" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>Chia Pet Bob Ross with Seed Pack</h2>
 <p class="who"><b>Who it's for:</b> Bob Ross fans and gag-gift exchanges</p>
 <p>Grow a happy little Bob Ross afro with this Chia Pet. It&#x27;s the funny, nostalgic gift everyone will try to steal.</p>
 <p class="catch"><b>The catch:</b> Big laughs, but the sprouts take a couple weeks and need regular watering.</p>
-<a class="btn" href="https://www.amazon.com/dp/B073C95WTN?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Chia Pet Bob Ross with Seed Pack on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B073C95WTN?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Chia Pet Bob Ross with Seed Pack (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-budget" id="pick-5"><span class="pk-a" id="pick-B000LC65QA" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="46" width="80" height="40" rx="5" fill="#fc3a27" /><rect x="18" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="42" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="66" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="10" y="76" width="80" height="10" rx="4" fill="#b8210f" /></svg></span>
 <h2>Potty Putter Toilet Golf Game</h2>
 <p class="who"><b>Who it's for:</b> Gag-gift swaps and anyone with a goofy sense of humor</p>
 <p>A mini putting green that fits around the toilet. It&#x27;s a gag gift that&#x27;s guaranteed to get the biggest laugh of the night.</p>
 <p class="catch"><b>The catch:</b> A guaranteed laugh, but it&#x27;s a novelty that may get used once or twice.</p>
-<a class="btn" href="https://www.amazon.com/dp/B000LC65QA?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Potty Putter Toilet Golf Game on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B000LC65QA?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Potty Putter Toilet Golf Game (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

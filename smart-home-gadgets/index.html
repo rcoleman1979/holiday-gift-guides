@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,66 +501,66 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Renters and homeowners who want an easy plug-in indoor camera</p>
 <p>Ring&#x27;s plug-in Indoor Cam (2nd Gen) shows 1080p HD Live View with Color Night Vision and sends real-time motion alerts, and the manual Privacy Cover swivels to turn off the camera and mic. It sits on a shelf or mounts up high on the flexible swivel mount.</p>
 <p class="catch"><b>The catch:</b> Easy indoor monitoring, but video history needs a Ring plan.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0B6GJBKRK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Ring Indoor Cam (2nd Gen), Black on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0B6GJBKRK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Ring Indoor Cam (2nd Gen), Black (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-2"><span class="pk-a" id="pick-B09H5VSKTZ" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M22 56 C20 8 80 8 78 56 L69 56 C70 20 30 20 31 56 Z" fill="#f3ebe2"/><rect x="16" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="64" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="20" y="56" width="10" height="20" rx="5" fill="#5a3650" /><rect x="70" y="56" width="10" height="20" rx="5" fill="#5a3650" /><path d="M24 80 C24 92 40 92 48 88" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="88" r="5" fill="#fc3a27"/></svg></span>
 <h2>Govee Glide Wall Lights (H610A, 6 segments)</h2>
 <p class="who"><b>Who it's for:</b> Gamers and anyone who wants color-changing light behind a desk or TV</p>
 <p>Govee&#x27;s Glide wall lights are rigid RGBIC light bars (6 segments of about 14.8 inches) that stick up with the included velcro and adhesive and show several colors at once. Music modes, 64+ scene modes and Alexa or Google Assistant control make them a fun upgrade behind a desk, TV or gaming setup.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09H5VSKTZ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Govee Glide Wall Lights (H610A, 6 segments) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09H5VSKTZ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Govee Glide Wall Lights (H610A, 6 segments) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-3"><span class="pk-a" id="pick-B0D14WP9TB" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M22 56 C20 8 80 8 78 56 L69 56 C70 20 30 20 31 56 Z" fill="#f3ebe2"/><rect x="16" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="64" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="20" y="56" width="10" height="20" rx="5" fill="#5a3650" /><rect x="70" y="56" width="10" height="20" rx="5" fill="#5a3650" /><path d="M24 80 C24 92 40 92 48 88" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="88" r="5" fill="#fc3a27"/></svg></span>
 <h2>Govee Permanent Outdoor Lights 2, 100 ft</h2>
 <p class="who"><b>Who it's for:</b> Homeowners who want roofline lights they don&#x27;t have to hang every year</p>
 <p>Govee Permanent Outdoor Lights 2 install once along a roofline and stay up year-round, with 16 million colors, 100 scene modes and app or Alexa / Google Assistant control. The lights are IP67 waterproof; Govee says to plug the control box into a covered GFCI outlet in a weatherproof enclosure.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0D14WP9TB?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Govee Permanent Outdoor Lights 2, 100 ft on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0D14WP9TB?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Govee Permanent Outdoor Lights 2, 100 ft (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-4"><span class="pk-a" id="pick-B0BFC7WQ6R" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="26" y="10" width="48" height="80" rx="11" fill="#f3ebe2" /><circle cx="50" cy="64" r="18" fill="#1b0e17"/><circle cx="50" cy="64" r="8" fill="#fc3a27"/><circle cx="50" cy="30" r="7" fill="#1b0e17"/></svg></span>
 <h2>Amazon Echo Spot, Black</h2>
 <p class="who"><b>Who it's for:</b> Grandparents who want a simple bedside clock and Alexa</p>
 <p>The Echo Spot is a compact smart alarm clock with Alexa: it shows the time, weather and song titles at a glance, plays music with surprisingly big sound and can control compatible smart home devices. A natural fit for a nightstand, desk or kitchen counter.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0BFC7WQ6R?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Echo Spot, Black on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/KBN5De" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Echo Spot, Black on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0BFC7WQ6R?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Amazon Echo Spot, Black (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/KBN5De" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Amazon Echo Spot, Black (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-5"><span class="pk-a" id="pick-B0F3BC8661" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="20" width="22" height="14" rx="4" fill="#1b0e17" /><rect x="10" y="30" width="80" height="52" rx="10" fill="#1b0e17" /><circle cx="50" cy="56" r="20" fill="#f3ebe2"/><circle cx="50" cy="56" r="12" fill="#5a3650"/><circle cx="50" cy="56" r="5" fill="#fc3a27"/><circle cx="78" cy="40" r="3.5" fill="#fc3a27"/></svg></span>
 <h2>Blink Mini 2K+ Indoor Camera, White</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants an indoor camera for pets or kids</p>
 <p>Blink&#x27;s third-generation Mini 2K+ is a small plug-in indoor camera with 2K video, up to 4x zoom, night vision and two-way talk with noise cancellation. It can also act as a plug-in chime for a Blink Video Doorbell (sold separately).</p>
 <p class="catch"><b>The catch:</b> Small and simple, but recordings need a Blink plan.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0F3BC8661?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Blink Mini 2K+ Indoor Camera, White on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0F3BC8661?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Blink Mini 2K+ Indoor Camera, White (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-6"><span class="pk-a" id="pick-B0DC8ZMR1P" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="18" width="80" height="52" rx="6" fill="#1b0e17" /><rect x="16" y="24" width="68" height="40" rx="3" fill="#5a3650" /><circle cx="66" cy="38" r="7" fill="#fc3a27"/><path d="M16 64 L38 44 L52 56 L64 48 L84 64 Z" fill="#b8210f"/><rect x="42" y="70" width="16" height="8" rx="0" fill="#1b0e17" /><rect x="28" y="78" width="44" height="6" rx="3" fill="#1b0e17" /></svg></span>
 <h2>Amazon Echo Show 8 (newest model), Graphite</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants a smart display for the kitchen</p>
 <p>The newest Echo Show 8 has an 8.7-inch HD touchscreen, spatial audio and a built-in smart home hub, so it can show camera feeds and control lights and thermostats from one screen. Video calls use a centered, auto-framing camera.</p>
 <p class="catch"><b>The catch:</b> Good screen and sound, but expect Amazon suggestions on the display.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DC8ZMR1P?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Echo Show 8 (newest model), Graphite on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/E0NDMW" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Echo Show 8 (newest model), Graphite on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DC8ZMR1P?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Amazon Echo Show 8 (newest model), Graphite (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/E0NDMW" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Amazon Echo Show 8 (newest model), Graphite (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-7"><span class="pk-a" id="pick-B09B8V1LZ3" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="26" y="10" width="48" height="80" rx="11" fill="#f3ebe2" /><circle cx="50" cy="64" r="18" fill="#1b0e17"/><circle cx="50" cy="64" r="8" fill="#fc3a27"/><circle cx="50" cy="30" r="7" fill="#1b0e17"/></svg></span>
 <h2>Amazon Echo Dot (newest model), Charcoal</h2>
 <p class="who"><b>Who it's for:</b> Anyone starting a smart home or wanting a small speaker</p>
 <p>The Echo Dot is Amazon&#x27;s compact Alexa speaker for music, timers, alarms and smart home control, with built-in motion and temperature sensors for routines and a mic off button for privacy.</p>
 <p class="catch"><b>The catch:</b> Great for voice commands, but music sounds small for big rooms.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B09B8V1LZ3?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Echo Dot (newest model), Charcoal on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/E0ND7W" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Echo Dot (newest model), Charcoal on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B09B8V1LZ3?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Amazon Echo Dot (newest model), Charcoal (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/E0ND7W" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Amazon Echo Dot (newest model), Charcoal (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-8"><span class="pk-a" id="pick-B091FXLMS8" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="8" width="44" height="84" rx="10" fill="#f3ebe2" /><polygon points="56,20 38,54 49,54 44,80 64,44 52,44" fill="#fc3a27"/></svg></span>
 <h2>Kasa Smart Plug Ultra Mini 15A, 4-Pack (EP10P4)</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants to put lamps and fans on a schedule or voice control</p>
 <p>A 4-pack of compact Kasa smart plugs that turn lamps, fans and other plug-in electronics into app- and voice-controlled devices, with schedules and timers. Works with Alexa and Google Assistant over 2.4GHz Wi-Fi; no hub needed.</p>
 <p class="catch"><b>The catch:</b> Tiny plugs, but they need a 2.4 GHz Wi-Fi connection.</p>
-<a class="btn" href="https://www.amazon.com/dp/B091FXLMS8?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Kasa Smart Plug Ultra Mini 15A, 4-Pack (EP10P4) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B091FXLMS8?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Kasa Smart Plug Ultra Mini 15A, 4-Pack (EP10P4) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-9"><span class="pk-a" id="pick-B08J4C8871" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M22 56 C20 8 80 8 78 56 L69 56 C70 20 30 20 31 56 Z" fill="#f3ebe2"/><rect x="16" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="64" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="20" y="56" width="10" height="20" rx="5" fill="#5a3650" /><rect x="70" y="56" width="10" height="20" rx="5" fill="#5a3650" /><path d="M24 80 C24 92 40 92 48 88" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="88" r="5" fill="#fc3a27"/></svg></span>
 <h2>Amazon Smart Thermostat (C-wire required)</h2>
 <p class="who"><b>Who it's for:</b> Alexa homes with a C-wire who want app and voice thermostat control</p>
 <p>Amazon&#x27;s Smart Thermostat is a simple swap for a traditional thermostat that you can adjust from the Alexa app or by voice, and Alexa can switch between home, away and sleep temperatures. Note: a C-wire is required, so check your wiring first.</p>
 <p class="catch"><b>The catch:</b> Easy savings, but it needs a C-wire.</p>
-<a class="btn" href="https://www.amazon.com/dp/B08J4C8871?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Smart Thermostat (C-wire required) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B08J4C8871?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Amazon Smart Thermostat (C-wire required) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-10"><span class="pk-a" id="pick-B0CG5VDC8P" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M22 56 C20 8 80 8 78 56 L69 56 C70 20 30 20 31 56 Z" fill="#f3ebe2"/><rect x="16" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="64" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="20" y="56" width="10" height="20" rx="5" fill="#5a3650" /><rect x="70" y="56" width="10" height="20" rx="5" fill="#5a3650" /><path d="M24 80 C24 92 40 92 48 88" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="88" r="5" fill="#fc3a27"/></svg></span>
 <h2>Amazon Basics Smart A19 Color LED Bulb</h2>
 <p class="who"><b>Who it's for:</b> Alexa users who want an easy first smart light</p>
 <p>An easy first smart light: screw in this color-changing Amazon Basics A19 bulb and set it up in the Alexa app with no hub. It works with Alexa only and is rated for damp spots like bathrooms.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0CG5VDC8P?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Basics Smart A19 Color LED Bulb on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0CG5VDC8P?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Amazon Basics Smart A19 Color LED Bulb (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

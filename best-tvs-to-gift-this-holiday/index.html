@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,45 +501,45 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Movie fans who want deep blacks and great picture</p>
 <p>LG&#x27;s C-series OLED delivers perfect blacks and rich color, plus excellent gaming features. It&#x27;s a favorite all-rounder for movies and sports.</p>
 <p class="catch"><b>The catch:</b> Stunning picture, but OLED isn&#x27;t as bright as some LED TVs in sunny rooms.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DYQM4BDB?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LG 65&quot; C5 OLED evo 4K Smart TV on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/4aNV9L" rel="nofollow sponsored noopener" target="_blank" aria-label="View LG 65&quot; C5 OLED evo 4K Smart TV on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DYQM4BDB?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LG 65&quot; C5 OLED evo 4K Smart TV (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/4aNV9L" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: LG 65&quot; C5 OLED evo 4K Smart TV (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-big-ticket" id="pick-2"><span class="pk-a" id="pick-B0DXMJGQWC" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="18" width="80" height="52" rx="6" fill="#1b0e17" /><rect x="16" y="24" width="68" height="40" rx="3" fill="#5a3650" /><circle cx="66" cy="38" r="7" fill="#fc3a27"/><path d="M16 64 L38 44 L52 56 L64 48 L84 64 Z" fill="#b8210f"/><rect x="42" y="70" width="16" height="8" rx="0" fill="#1b0e17" /><rect x="28" y="78" width="44" height="6" rx="3" fill="#1b0e17" /></svg></span>
 <h2>Samsung 65&quot; S90F OLED 4K Smart TV</h2>
 <p class="who"><b>Who it's for:</b> Samsung fans who want a bright, sharp OLED</p>
 <p>A gorgeous OLED with deep contrast and smooth motion for fast action. It&#x27;s a big-screen upgrade the whole family will enjoy.</p>
 <p class="catch"><b>The catch:</b> Gorgeous contrast, but no Dolby Vision support for that format&#x27;s fans.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0DXMJGQWC?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Samsung 65&quot; S90F OLED 4K Smart TV on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0DXMJGQWC?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Samsung 65&quot; S90F OLED 4K Smart TV (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-big-ticket" id="pick-3"><span class="pk-a" id="pick-B0DYK7Y2YB" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="18" width="80" height="52" rx="6" fill="#1b0e17" /><rect x="16" y="24" width="68" height="40" rx="3" fill="#5a3650" /><circle cx="66" cy="38" r="7" fill="#fc3a27"/><path d="M16 64 L38 44 L52 56 L64 48 L84 64 Z" fill="#b8210f"/><rect x="42" y="70" width="16" height="8" rx="0" fill="#1b0e17" /><rect x="28" y="78" width="44" height="6" rx="3" fill="#1b0e17" /></svg></span>
 <h2>Sony 65&quot; BRAVIA 8 II QD-OLED TV</h2>
 <p class="who"><b>Who it's for:</b> Movie lovers who want Sony&#x27;s picture quality</p>
 <p>Sony&#x27;s QD-OLED pairs vivid, accurate color with standout picture processing. It&#x27;s a home cinema showpiece for true movie buffs.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0DYK7Y2YB?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Sony 65&quot; BRAVIA 8 II QD-OLED TV on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0DYK7Y2YB?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Sony 65&quot; BRAVIA 8 II QD-OLED TV (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-big-ticket" id="pick-4"><span class="pk-a" id="pick-B0F1DV217B" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="18" width="80" height="52" rx="6" fill="#1b0e17" /><rect x="16" y="24" width="68" height="40" rx="3" fill="#5a3650" /><circle cx="66" cy="38" r="7" fill="#fc3a27"/><path d="M16 64 L38 44 L52 56 L64 48 L84 64 Z" fill="#b8210f"/><rect x="42" y="70" width="16" height="8" rx="0" fill="#1b0e17" /><rect x="28" y="78" width="44" height="6" rx="3" fill="#1b0e17" /></svg></span>
 <h2>Hisense 65&quot; U8 Mini-LED 4K TV</h2>
 <p class="who"><b>Who it's for:</b> Families who want a bright TV for a sunny living room</p>
 <p>A bright Mini-LED TV that stays punchy even in sunny living rooms. It&#x27;s a great choice for game days and HDR movies.</p>
 <p class="catch"><b>The catch:</b> Very bright, but viewing angles and blooming aren&#x27;t as clean as OLED.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0F1DV217B?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Hisense 65&quot; U8 Mini-LED 4K TV on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/dyzdB3" rel="nofollow sponsored noopener" target="_blank" aria-label="View Hisense 65&quot; U8 Mini-LED 4K TV on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0F1DV217B?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Hisense 65&quot; U8 Mini-LED 4K TV (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/dyzdB3" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Hisense 65&quot; U8 Mini-LED 4K TV (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-big-ticket" id="pick-5"><span class="pk-a" id="pick-B0GPT7DGDR" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="18" width="80" height="52" rx="6" fill="#1b0e17" /><rect x="16" y="24" width="68" height="40" rx="3" fill="#5a3650" /><circle cx="66" cy="38" r="7" fill="#fc3a27"/><path d="M16 64 L38 44 L52 56 L64 48 L84 64 Z" fill="#b8210f"/><rect x="42" y="70" width="16" height="8" rx="0" fill="#1b0e17" /><rect x="28" y="78" width="44" height="6" rx="3" fill="#1b0e17" /></svg></span>
 <h2>TCL 65&quot; QM7L QD-Mini LED 4K TV</h2>
 <p class="who"><b>Who it's for:</b> Shoppers who want big-screen picture without going all-out</p>
 <p>QD-Mini LED brightness and color at a friendlier cost than OLED. It&#x27;s a strong value pick for a big-screen gift.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0GPT7DGDR?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View TCL 65&quot; QM7L QD-Mini LED 4K TV on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0GPT7DGDR?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: TCL 65&quot; QM7L QD-Mini LED 4K TV (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-big-ticket" id="pick-6"><span class="pk-a" id="pick-B0DXN42NXS" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="18" width="80" height="52" rx="6" fill="#1b0e17" /><rect x="16" y="24" width="68" height="40" rx="3" fill="#5a3650" /><circle cx="66" cy="38" r="7" fill="#fc3a27"/><path d="M16 64 L38 44 L52 56 L64 48 L84 64 Z" fill="#b8210f"/><rect x="42" y="70" width="16" height="8" rx="0" fill="#1b0e17" /><rect x="28" y="78" width="44" height="6" rx="3" fill="#1b0e17" /></svg></span>
 <h2>Samsung 65&quot; QN70F Neo QLED 4K TV</h2>
 <p class="who"><b>Who it's for:</b> Samsung fans who want a solid everyday 4K TV</p>
 <p>A Neo QLED with bright, crisp 4K and a fast refresh rate for sports and gaming. A solid mid-range upgrade from Samsung.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0DXN42NXS?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Samsung 65&quot; QN70F Neo QLED 4K TV on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0DXN42NXS?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Samsung 65&quot; QN70F Neo QLED 4K TV (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-big-ticket" id="pick-7"><span class="pk-a" id="pick-B0DSRSTJ54" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="18" width="80" height="52" rx="6" fill="#1b0e17" /><rect x="16" y="24" width="68" height="40" rx="3" fill="#5a3650" /><circle cx="66" cy="38" r="7" fill="#fc3a27"/><path d="M16 64 L38 44 L52 56 L64 48 L84 64 Z" fill="#b8210f"/><rect x="42" y="70" width="16" height="8" rx="0" fill="#1b0e17" /><rect x="28" y="78" width="44" height="6" rx="3" fill="#1b0e17" /></svg></span>
 <h2>TCL 65&quot; QM6K QLED Mini LED TV</h2>
 <p class="who"><b>Who it's for:</b> Sports fans and gamers who want a bright, fast TV</p>
 <p>A budget-friendly QLED Mini LED that punches above its class on brightness and contrast. It&#x27;s ideal for a bedroom, dorm or first big TV.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DSRSTJ54?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View TCL 65&quot; QM6K QLED Mini LED TV on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/NGqaLP" rel="nofollow sponsored noopener" target="_blank" aria-label="View TCL 65&quot; QM6K QLED Mini LED TV on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DSRSTJ54?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: TCL 65&quot; QM6K QLED Mini LED TV (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/NGqaLP" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: TCL 65&quot; QM6K QLED Mini LED TV (opens in new tab)">View on Best Buy</a></div>
 </li>
 </ol>
 

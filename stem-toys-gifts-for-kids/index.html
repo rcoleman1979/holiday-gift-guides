@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,62 +501,62 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Kids who like taking things apart and figuring out how they work</p>
 <p>Snap Circuits Classic SC-300 lets kids build 300+ working electronic projects, from a doorbell to an FM radio, by snapping color-coded parts onto a grid. No soldering, no tools, just a real feel for how circuits work, and nearly thirty thousand ratings behind it.</p>
 <p class="catch"><b>The catch:</b> Teaches real circuits, but small parts and batteries are needed.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0000683A4?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Snap Circuits Classic SC-300 Electronics Kit on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0000683A4?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Snap Circuits Classic SC-300 Electronics Kit (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-kids" id="pick-2"><span class="pk-a" id="pick-B00SKURVKY" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>Wonder Workshop Dash Coding Robot</h2>
 <p class="who"><b>Who it's for:</b> Kids starting to learn coding</p>
 <p>Wonder Workshop&#x27;s Dash is a zippy, friendly robot that kids program from a tablet with puzzle-style coding apps, sending it rolling, talking and lighting up. A splurge-worthy first robot for ages 6 and up.</p>
 <p class="catch"><b>The catch:</b> Fun coding, but it needs a tablet for apps.</p>
-<a class="btn" href="https://www.amazon.com/dp/B00SKURVKY?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Wonder Workshop Dash Coding Robot on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B00SKURVKY?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Wonder Workshop Dash Coding Robot (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-kids" id="pick-3"><span class="pk-a" id="pick-B0919F9CKS" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>Makeblock mBot2 Coding Robot</h2>
 <p class="who"><b>Who it's for:</b> Older kids ready for real coding</p>
 <p>Makeblock&#x27;s mBot2 is a build-it-yourself coding robot with sensors, a color screen and motors, programmable with Scratch-style blocks and then Python as kids grow. A great step up for older kids who want a real robotics kit.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0919F9CKS?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Makeblock mBot2 Coding Robot on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0919F9CKS?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Makeblock mBot2 Coding Robot (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-kids" id="pick-4"><span class="pk-a" id="pick-B081RJ8DW1" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>Gskyer 70mm Telescope for Kids</h2>
 <p class="who"><b>Who it's for:</b> Kids who love the moon and stars</p>
 <p>Gskyer&#x27;s 70mm refracting telescope is an easy beginner scope with a tripod, two eyepieces and a phone adapter for snapping moon shots. Perfect for backyard stargazing nights with the whole family.</p>
-<a class="btn" href="https://www.amazon.com/dp/B081RJ8DW1?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Gskyer 70mm Telescope for Kids on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B081RJ8DW1?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Gskyer 70mm Telescope for Kids (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-kids" id="pick-5"><span class="pk-a" id="pick-B077MRB975" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>Botley the Coding Robot Activity Set</h2>
 <p class="who"><b>Who it's for:</b> Young kids learning to code, screen-free</p>
 <p>Botley the Coding Robot teaches young kids screen-free coding: they press arrow buttons on the remote to plan Botley&#x27;s route through a maze of included tiles, cones and blocks. A smart pick for ages 5 and up.</p>
-<a class="btn" href="https://www.amazon.com/dp/B077MRB975?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Botley the Coding Robot Activity Set on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B077MRB975?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Botley the Coding Robot Activity Set (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-kids" id="pick-6"><span class="pk-a" id="pick-B0FMS8BW3K" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="46" width="80" height="40" rx="5" fill="#fc3a27" /><rect x="18" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="42" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="66" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="10" y="76" width="80" height="10" rx="4" fill="#b8210f" /></svg></span>
 <h2>LEGO Technic NASA Artemis Rocket</h2>
 <p class="who"><b>Who it's for:</b> Space fans who love LEGO Technic</p>
 <p>The LEGO Technic NASA Artemis Space Launch System rocket is a detailed build of the real moon rocket with moving parts that show how the boosters and stages separate. A must for space-obsessed kids.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FMS8BW3K?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Technic NASA Artemis Rocket on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/VO5Xna" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Technic NASA Artemis Rocket on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FMS8BW3K?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LEGO Technic NASA Artemis Rocket (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/VO5Xna" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: LEGO Technic NASA Artemis Rocket (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-kids" id="pick-7"><span class="pk-a" id="pick-B00AU56C5W" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>PicassoTiles 100-Piece Magnetic Tiles</h2>
 <p class="who"><b>Who it's for:</b> Young kids who love to build</p>
 <p>PicassoTiles&#x27; 100-piece clear magnetic tiles snap together into towers, castles and 3D shapes, with tens of thousands of ratings from happy families. An open-ended building toy that grows with kids from age 3.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B00AU56C5W?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View PicassoTiles 100-Piece Magnetic Tiles on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/ZVAW2Q" rel="nofollow sponsored noopener" target="_blank" aria-label="View PicassoTiles 100-Piece Magnetic Tiles on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B00AU56C5W?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: PicassoTiles 100-Piece Magnetic Tiles (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/ZVAW2Q" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: PicassoTiles 100-Piece Magnetic Tiles (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-kids" id="pick-8"><span class="pk-a" id="pick-B093CPZYR8" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="38" y="16" width="24" height="16" rx="5" fill="#fc3a27" /><rect x="44" y="30" width="12" height="12" rx="0" fill="#1b0e17" /><rect x="22" y="40" width="56" height="48" rx="12" fill="#f3ebe2" /><rect x="32" y="54" width="36" height="18" rx="4" fill="#5a3650" /><circle cx="50" cy="63" r="3.5" fill="#f0c46e"/></svg></span>
 <h2>National Geographic Chemistry Set</h2>
 <p class="who"><b>Who it's for:</b> Curious kids who love experiments</p>
 <p>National Geographic&#x27;s Amazing Chemistry Set packs 100+ experiments, from color-changing reactions to bubbling potions, with the tools and a guide to run them at the kitchen table. Science night, sorted.</p>
-<a class="btn" href="https://www.amazon.com/dp/B093CPZYR8?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View National Geographic Chemistry Set on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B093CPZYR8?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: National Geographic Chemistry Set (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-kids" id="pick-9"><span class="pk-a" id="pick-B09ZDRP5DM" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>National Geographic Kids Microscope</h2>
 <p class="who"><b>Who it's for:</b> Kids who want to see things up close</p>
 <p>National Geographic&#x27;s kids microscope magnifies up to 400x and comes with prepared slides and tools for looking at leaves, salt and anything else kids collect. A fun first real microscope for young scientists.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B09ZDRP5DM?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View National Geographic Kids Microscope on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/PzDLZq" rel="nofollow sponsored noopener" target="_blank" aria-label="View National Geographic Kids Microscope on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B09ZDRP5DM?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: National Geographic Kids Microscope (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/PzDLZq" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: National Geographic Kids Microscope (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-kids" id="pick-10"><span class="pk-a" id="pick-B00IUAAK2A" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="46" width="80" height="40" rx="5" fill="#fc3a27" /><rect x="18" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="42" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="66" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="10" y="76" width="80" height="10" rx="4" fill="#b8210f" /></svg></span>
 <h2>ThinkFun Gravity Maze Logic Game</h2>
 <p class="who"><b>Who it's for:</b> Kids who love puzzles and logic</p>
 <p>ThinkFun Gravity Maze is a marble-run logic puzzle: kids use the challenge cards to build towers that send a marble to the target. A wallet-friendly brain teaser with nearly forty thousand ratings.</p>
-<a class="btn" href="https://www.amazon.com/dp/B00IUAAK2A?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View ThinkFun Gravity Maze Logic Game on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B00IUAAK2A?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: ThinkFun Gravity Maze Logic Game (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

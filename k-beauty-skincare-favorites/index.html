@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -496,102 +500,102 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <h2>medicube PDRN Pink Peptide Serum <span class="own">I use this</span></h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants an easy, glowy serum</p>
 <p>medicube&#x27;s PDRN Pink Peptide Serum pairs salmon-derived PDRN with peptides in a lightweight pink serum made for firmer-looking, more even-looking skin. It&#x27;s one of the medicube products I actually use, and it leads this list.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0DBF65JYY?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View medicube PDRN Pink Peptide Serum on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0DBF65JYY?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: medicube PDRN Pink Peptide Serum (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-2"><span class="pk-a" id="pick-B00PBX3L7K" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>COSRX Snail Mucin 96% Power Repairing Essence <span class="own">I use this</span></h2>
 <p class="who"><b>Who it's for:</b> Anyone with dry or irritated skin, a K-beauty classic</p>
 <p>COSRX&#x27;s Advanced Snail 96 Mucin Power Essence is the cult K-beauty essence with a slippery, lightweight texture that layers easily under moisturizer for a hydrated, smoother-looking finish. It&#x27;s one of the products I actually use, and an easy everyday staple for almost every skin type.</p>
 <p class="catch"><b>The catch:</b> Cult hydrating essence, but the slimy texture isn&#x27;t for everyone.</p>
-<a class="btn" href="https://www.amazon.com/dp/B00PBX3L7K?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View COSRX Snail Mucin 96% Power Repairing Essence on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B00PBX3L7K?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: COSRX Snail Mucin 96% Power Repairing Essence (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-3"><span class="pk-a" id="pick-B0D137TMRB" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span>
 <h2>medicube Exosome Shot Zero 7,500 PPM Serum <span class="own">I use this</span></h2>
 <p class="who"><b>Who it's for:</b> medicube fans who want a strong glow serum</p>
 <p>medicube&#x27;s Exosome Shot Zero 7,500 PPM is a spicule serum made for pore and sebum care, with a light tingle as it goes on. It&#x27;s the serum I keep reordering. Tip: if Amazon shows no featured offer, check All Buying Options for medicube&#x27;s official store (Medicube &amp; Aprilskin).</p>
-<a class="btn" href="https://www.amazon.com/dp/B0D137TMRB?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View medicube Exosome Shot Zero 7,500 PPM Serum on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0D137TMRB?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: medicube Exosome Shot Zero 7,500 PPM Serum (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-4"><span class="pk-a" id="pick-B09V7Z4TJG" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span>
 <h2>medicube Zero Pore Pad 2.0 <span class="own">I use this</span></h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants smoother skin with easy pads</p>
 <p>medicube&#x27;s Zero Pore Pad 2.0 is a double-sided toner pad: a textured side for gentle exfoliation and a smooth side for soothing, so pore care is one swipe. I use these pads myself; start a few times a week and wear sunscreen during the day.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09V7Z4TJG?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View medicube Zero Pore Pad 2.0 on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09V7Z4TJG?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: medicube Zero Pore Pad 2.0 (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-5"><span class="pk-a" id="pick-B0C2TT4XP6" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>VT Cosmetics CICA Reedle Shot 300 <span class="own">I use this</span></h2>
 <p class="who"><b>Who it's for:</b> Skincare fans who want a tingly booster serum</p>
 <p>VT Cosmetics&#x27; CICA Reedle Shot 300 is the viral K-beauty microneedle-style spicule serum with centella, hyaluronic acid and propolis for a smoother-feeling, glowy finish. I use it myself; the 300 strength is a popular step up once your skin is used to the 100, so start slowly and patch test first.</p>
 <p class="catch"><b>The catch:</b> Popular cica serum, but the micro-needle tingle surprises first-timers.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0C2TT4XP6?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View VT Cosmetics CICA Reedle Shot 300 on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0C2TT4XP6?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: VT Cosmetics CICA Reedle Shot 300 (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-6"><span class="pk-a" id="pick-B0DG1DQ2S7" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span>
 <h2>Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum <span class="own">I use this</span></h2>
 <p class="who"><b>Who it's for:</b> Anyone with redness or bumps who wants a gentle serum</p>
 <p>Anua&#x27;s Azelaic Acid 10 Hyaluron serum pairs azelaic acid with hyaluronic acid in a lightweight, comfortable formula for a calmer-looking, more even complexion. Another one from my own routine, from a cult K-beauty brand.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0DG1DQ2S7?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0DG1DQ2S7?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-7"><span class="pk-a" id="pick-B08CMS8P67" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span>
 <h2>Anua Heartleaf 77 Soothing Toner</h2>
 <p class="who"><b>Who it's for:</b> Anyone with sensitive or easily red skin</p>
 <p>Anua&#x27;s Heartleaf 77 Soothing Toner calms redness and refreshes skin with heartleaf extract in a gentle, watery formula. An easy, everyday toner for sensitive and breakout-prone skin.</p>
-<a class="btn" href="https://www.amazon.com/dp/B08CMS8P67?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Anua Heartleaf 77 Soothing Toner on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B08CMS8P67?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Anua Heartleaf 77 Soothing Toner (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-8"><span class="pk-a" id="pick-B0B2RM68G2" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>BIODANCE Bio-Collagen Real Deep Mask</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants a spa-style overnight sheet mask</p>
 <p>Biodance&#x27;s Bio-Collagen Real Deep Mask is the overnight hydrogel mask that turns clear as it melts in, leaving skin bouncy and glowing by morning. A self-care night in a pouch.</p>
 <p class="catch"><b>The catch:</b> Glowy overnight mask, but it takes hours to turn clear.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0B2RM68G2?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View BIODANCE Bio-Collagen Real Deep Mask on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0B2RM68G2?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: BIODANCE Bio-Collagen Real Deep Mask (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-9"><span class="pk-a" id="pick-B07WZ2YTDP" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span>
 <h2>Torriden DIVE-IN Hyaluronic Acid Serum</h2>
 <p class="who"><b>Who it's for:</b> Anyone with dehydrated skin who wants a light serum</p>
 <p>Torriden&#x27;s DIVE-IN serum packs multiple molecular weights of hyaluronic acid into a watery, fast-absorbing formula for plump, glowy skin. A favorite for dehydrated and sensitive skin.</p>
-<a class="btn" href="https://www.amazon.com/dp/B07WZ2YTDP?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Torriden DIVE-IN Hyaluronic Acid Serum on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B07WZ2YTDP?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Torriden DIVE-IN Hyaluronic Acid Serum (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-10"><span class="pk-a" id="pick-B0B9HPYZJH" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>LANEIGE Lip Sleeping Mask</h2>
 <p class="who"><b>Who it's for:</b> Anyone with dry lips</p>
 <p>LANEIGE&#x27;s Lip Sleeping Mask is the overnight lip treatment that leaves dry, flaky lips feeling soft by morning. A small, easy K-beauty gift that tucks into a stocking or a self-care bundle.</p>
 <p class="catch"><b>The catch:</b> Works overnight, but the tiny spatula that comes with the jar is easy to lose.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0B9HPYZJH?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LANEIGE Lip Sleeping Mask on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0B9HPYZJH?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LANEIGE Lip Sleeping Mask (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 <section class="sec more-picks"><h2>More K-beauty picks</h2><p class="note">These were on my separate Korean skincare list. I merged the two lists so everything is in one place.</p><ol class="list" style="counter-reset:n 10"><li class="card cc-beauty" id="pick-11"><span class="pk-a" id="pick-B0CM2PPNMW" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span>
 <h2>medicube Collagen Jelly Cream</h2>
 <p class="who"><b>Who it's for:</b> Anyone with dry skin who likes a bouncy gel cream</p>
 <p>Medicube&#x27;s viral Collagen Jelly Cream is a bouncy, jelly-textured moisturizer that leaves skin plump, dewy and glassy without feeling heavy. The K-beauty cream with tens of thousands of glowing reviews.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0CM2PPNMW?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View medicube Collagen Jelly Cream on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0CM2PPNMW?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: medicube Collagen Jelly Cream (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-12"><span class="pk-a" id="pick-B09VCQN5V3" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span>
 <h2>Sulwhasoo Concentrated Ginseng Cream</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants a rich, premium face cream</p>
 <p>Sulwhasoo&#x27;s Concentrated Ginseng Rejuvenating Cream pairs Korean ginseng with peptides in a rich, silky moisturizer for firmer, more radiant-looking skin. The luxe splurge of the list.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09VCQN5V3?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Sulwhasoo Concentrated Ginseng Cream on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09VCQN5V3?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Sulwhasoo Concentrated Ginseng Cream (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-13"><span class="pk-a" id="pick-B09P54X2NS" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span>
 <h2>LANEIGE Cream Skin Milky Toner</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants a gentle, hydrating toner</p>
 <p>LANEIGE&#x27;s Cream Skin is a milky toner and moisturizer in one, giving a quick drink of hydration and a soft, cushiony finish. Perfect for simplifying a routine.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09P54X2NS?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LANEIGE Cream Skin Milky Toner on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09P54X2NS?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LANEIGE Cream Skin Milky Toner (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-14"><span class="pk-a" id="pick-B09CQHJB4M" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span>
 <h2>innisfree Green Tea Seed Serum</h2>
 <p class="who"><b>Who it's for:</b> Anyone with dry skin who wants a light serum</p>
 <p>innisfree&#x27;s Green Tea Seed Hydrating Serum layers green tea, hyaluronic acid and niacinamide to give skin a lasting boost of moisture. A fresh, lightweight first step after cleansing.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09CQHJB4M?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View innisfree Green Tea Seed Serum on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09CQHJB4M?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: innisfree Green Tea Seed Serum (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-15"><span class="pk-a" id="pick-B06Y15D1LH" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>SKIN1004 Centella Ampoule</h2>
 <p class="who"><b>Who it's for:</b> Anyone with sensitive skin who wants a calming ampoule</p>
 <p>SKIN1004&#x27;s Madagascar Centella Ampoule is a simple, soothing serum with centella asiatica to calm and hydrate stressed skin. A gentle K-beauty favorite at a friendly price.</p>
-<a class="btn" href="https://www.amazon.com/dp/B06Y15D1LH?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View SKIN1004 Centella Ampoule on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B06Y15D1LH?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: SKIN1004 Centella Ampoule (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-16"><span class="pk-a" id="pick-B0F8LBX37X" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span>
 <h2>Beauty of Joseon Glow Serum</h2>
 <p class="who"><b>Who it's for:</b> K-beauty fans who want an easy glow serum</p>
 <p>Beauty of Joseon&#x27;s Glow Serum blends propolis and niacinamide to soothe and help even out skin tone for a healthy glow. A budget-friendly cult pick for glass skin fans.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0F8LBX37X?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Beauty of Joseon Glow Serum on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0F8LBX37X?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Beauty of Joseon Glow Serum (opens in new tab)">View on Amazon</a>
 </li></ol></section>
 <p class="note">Tap any button to see today's price and reviews on Amazon. Filed under: <a href="../category/beauty/">Beauty</a> · <a href="../category/for-her/">For Her</a></p>
 <section class="more"><h2>Related gift guides</h2><ul class="grid">

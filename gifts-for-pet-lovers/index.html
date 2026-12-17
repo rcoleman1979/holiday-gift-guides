@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,63 +501,63 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Dog owners worried about a runaway pup</p>
 <p>A lightweight GPS tracker with live location, virtual fences and activity and health monitoring. Peace of mind for every dog parent.</p>
 <p class="catch"><b>The catch:</b> Live GPS tracking, but it needs a subscription plan.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0D6Z74WJY?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Tractive Smart GPS Dog Tracker on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/xJGd1y" rel="nofollow sponsored noopener" target="_blank" aria-label="View Tractive Smart GPS Dog Tracker on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0D6Z74WJY?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Tractive Smart GPS Dog Tracker (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/xJGd1y" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Tractive Smart GPS Dog Tracker (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-home-kitchen" id="pick-2"><span class="pk-a" id="pick-B09GDQZLD1" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="20" width="22" height="14" rx="4" fill="#1b0e17" /><rect x="10" y="30" width="80" height="52" rx="10" fill="#1b0e17" /><circle cx="50" cy="56" r="20" fill="#f3ebe2"/><circle cx="50" cy="56" r="12" fill="#5a3650"/><circle cx="50" cy="56" r="5" fill="#fc3a27"/><circle cx="78" cy="40" r="3.5" fill="#fc3a27"/></svg></span>
 <h2>Furbo 360° Dog Camera</h2>
 <p class="who"><b>Who it's for:</b> Pet owners who want to check in while away</p>
 <p>A rotating dog camera with two-way audio, night vision and a treat tosser they control from their phone. Check in and spoil the pup from anywhere.</p>
 <p class="catch"><b>The catch:</b> See and talk to your dog, but premium features need a subscription.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09GDQZLD1?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Furbo 360° Dog Camera on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09GDQZLD1?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Furbo 360° Dog Camera (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-3"><span class="pk-a" id="pick-B0HJ43BQGW" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>Fi Series 3+ Smart GPS Dog Collar</h2>
 <p class="who"><b>Who it's for:</b> Dog owners who want GPS tracking in the collar</p>
 <p>A smart GPS collar that tracks location, steps and sleep with long battery life. Ideal for escape artists and active dogs.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0HJ43BQGW?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Fi Series 3+ Smart GPS Dog Collar on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0HJ43BQGW?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Fi Series 3+ Smart GPS Dog Collar (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-4"><span class="pk-a" id="pick-B0BH6MD3DJ" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>Whisker Litter-Robot 4 Litter Box</h2>
 <p class="who"><b>Who it's for:</b> Cat owners who hate scooping litter</p>
 <p>The self-cleaning litter box cat owners rave about, with smart sensors and app alerts. Say goodbye to daily scooping.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0BH6MD3DJ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Whisker Litter-Robot 4 Litter Box on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/DWNx4b" rel="nofollow sponsored noopener" target="_blank" aria-label="View Whisker Litter-Robot 4 Litter Box on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0BH6MD3DJ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Whisker Litter-Robot 4 Litter Box (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/DWNx4b" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Whisker Litter-Robot 4 Litter Box (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-home-kitchen" id="pick-5"><span class="pk-a" id="pick-B0DFYF2D7D" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>PETKIT PuraMax 2 Self-Cleaning Litter Box</h2>
 <p class="who"><b>Who it's for:</b> Cat owners who want a self-cleaning box</p>
 <p>An odor-fighting automatic litter box with app monitoring and multi-cat support. A big quality-of-life upgrade for cat households.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DFYF2D7D?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View PETKIT PuraMax 2 Self-Cleaning Litter Box on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/QYQ1k6" rel="nofollow sponsored noopener" target="_blank" aria-label="View PETKIT PuraMax 2 Self-Cleaning Litter Box on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DFYF2D7D?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: PETKIT PuraMax 2 Self-Cleaning Litter Box (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/QYQ1k6" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: PETKIT PuraMax 2 Self-Cleaning Litter Box (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-home-kitchen" id="pick-6"><span class="pk-a" id="pick-B09S8WMJY9" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>PETLIBRO 5G WiFi Automatic Pet Feeder</h2>
 <p class="who"><b>Who it's for:</b> Pet owners with busy schedules</p>
 <p>A Wi-Fi automatic feeder that serves scheduled meals from an app. Perfect for busy schedules and late workdays.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B09S8WMJY9?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View PETLIBRO 5G WiFi Automatic Pet Feeder on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/WOkj33" rel="nofollow sponsored noopener" target="_blank" aria-label="View PETLIBRO 5G WiFi Automatic Pet Feeder on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B09S8WMJY9?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: PETLIBRO 5G WiFi Automatic Pet Feeder (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/WOkj33" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: PETLIBRO 5G WiFi Automatic Pet Feeder (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-home-kitchen" id="pick-7"><span class="pk-a" id="pick-B0FDKQGRCK" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>PETLIBRO Dockstream 2 Cat Fountain</h2>
 <p class="who"><b>Who it's for:</b> Cat owners who want their cat to drink more</p>
 <p>A quiet, filtered water fountain with a stainless steel tray that encourages cats to drink more. Fresh water all day long.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FDKQGRCK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View PETLIBRO Dockstream 2 Cat Fountain on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/rEPd5D" rel="nofollow sponsored noopener" target="_blank" aria-label="View PETLIBRO Dockstream 2 Cat Fountain on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FDKQGRCK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: PETLIBRO Dockstream 2 Cat Fountain (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/rEPd5D" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: PETLIBRO Dockstream 2 Cat Fountain (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-home-kitchen" id="pick-8"><span class="pk-a" id="pick-B01EINBA76" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>Embark Breed &amp; Health Dog DNA Test</h2>
 <p class="who"><b>Who it's for:</b> Dog owners curious about breed and health</p>
 <p>A cheek-swab DNA test that reveals breed ancestry and screens for health risks. A fascinating gift for curious dog owners.</p>
 <p class="catch"><b>The catch:</b> Detailed results, but it takes a few weeks to get them back.</p>
-<a class="btn" href="https://www.amazon.com/dp/B01EINBA76?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Embark Breed &amp; Health Dog DNA Test on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B01EINBA76?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Embark Breed &amp; Health Dog DNA Test (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-9"><span class="pk-a" id="pick-B00006IX59" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>Chuckit! Classic Ball Launcher</h2>
 <p class="who"><b>Who it's for:</b> Dog owners whose dog loves fetch</p>
 <p>The classic ball launcher that throws farther with no slobbery hands. A fetch-time favorite for high-energy dogs.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B00006IX59?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Chuckit! Classic Ball Launcher on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/E0NnvX" rel="nofollow sponsored noopener" target="_blank" aria-label="View Chuckit! Classic Ball Launcher on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B00006IX59?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Chuckit! Classic Ball Launcher (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/E0NnvX" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Chuckit! Classic Ball Launcher (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-home-kitchen" id="pick-10"><span class="pk-a" id="pick-B0002AR0I8" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>KONG Classic Dog Toy (Large)</h2>
 <p class="who"><b>Who it's for:</b> Dogs that chew everything</p>
 <p>The near-indestructible rubber chew toy you can stuff with treats. A vet-favorite boredom buster for big chewers.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0002AR0I8?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View KONG Classic Dog Toy (Large) on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/jRLdqZ" rel="nofollow sponsored noopener" target="_blank" aria-label="View KONG Classic Dog Toy (Large) on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0002AR0I8?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: KONG Classic Dog Toy (Large) (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/jRLdqZ" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: KONG Classic Dog Toy (Large) (opens in new tab)">View on Best Buy</a></div>
 </li>
 </ol>
 

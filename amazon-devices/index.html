@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,66 +501,66 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Homeowners who want an easy doorbell camera</p>
 <p>The Ring Battery Doorbell 2K shows who&#x27;s at the door in crisp Retinal 2K video with up to 6x Enhanced Zoom, real-time motion alerts and Two-Way Talk. The built-in battery recharges over USB-C, so it&#x27;s an easy install for renters and homeowners alike.</p>
 <p class="catch"><b>The catch:</b> Easy install, but video history needs a Ring plan.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0G2D1R15Q?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Ring Battery Doorbell 2K (newest model) on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/7XNg4r" rel="nofollow sponsored noopener" target="_blank" aria-label="View Ring Battery Doorbell 2K (newest model) on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0G2D1R15Q?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Ring Battery Doorbell 2K (newest model) (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/7XNg4r" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Ring Battery Doorbell 2K (newest model) (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-2"><span class="pk-a" id="pick-B0F7Z4QZTT" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M22 56 C20 8 80 8 78 56 L69 56 C70 20 30 20 31 56 Z" fill="#f3ebe2"/><rect x="16" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="64" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="20" y="56" width="10" height="20" rx="5" fill="#5a3650" /><rect x="70" y="56" width="10" height="20" rx="5" fill="#5a3650" /><path d="M24 80 C24 92 40 92 48 88" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="88" r="5" fill="#fc3a27"/></svg></span>
 <h2>Amazon Fire TV Stick 4K Plus</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants smooth 4K streaming</p>
 <p>Amazon&#x27;s Fire TV Stick 4K Plus streams in 4K with Wi-Fi 6 and an Alexa Voice Remote, and AI-powered search helps you find something to watch faster. It plugs into any HDMI TV and turns it into a smart TV in minutes.</p>
 <p class="catch"><b>The catch:</b> Simple 4K streaming, but expect ads on the home screen.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0F7Z4QZTT?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Fire TV Stick 4K Plus on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/3kN15k" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Fire TV Stick 4K Plus on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0F7Z4QZTT?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Amazon Fire TV Stick 4K Plus (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/3kN15k" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Amazon Fire TV Stick 4K Plus (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-3"><span class="pk-a" id="pick-B0D6SX8VLQ" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="26" y="10" width="48" height="80" rx="11" fill="#f3ebe2" /><circle cx="50" cy="64" r="18" fill="#1b0e17"/><circle cx="50" cy="64" r="8" fill="#fc3a27"/><circle cx="50" cy="30" r="7" fill="#1b0e17"/></svg></span>
 <h2>Amazon Echo Dot Max (newest model)</h2>
 <p class="who"><b>Who it's for:</b> Alexa users who want better sound in a small speaker</p>
 <p>The Echo Dot Max is Amazon&#x27;s room-filling Alexa speaker, with nearly twice the bass of the Echo Dot and sound that adapts to the room. It also has a built-in smart home hub for lights, locks and other Alexa-compatible devices.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0D6SX8VLQ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Echo Dot Max (newest model) on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/1GNA6a" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Echo Dot Max (newest model) on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0D6SX8VLQ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Amazon Echo Dot Max (newest model) (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/1GNA6a" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Amazon Echo Dot Max (newest model) (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-4"><span class="pk-a" id="pick-B0FXJ8VZ39" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="6" width="44" height="88" rx="9" fill="#1b0e17" /><rect x="33" y="14" width="34" height="66" rx="4" fill="#5a3650" /><circle cx="50" cy="87" r="3" fill="#f3ebe2"/><circle cx="50" cy="38" r="8" fill="#fc3a27"/><rect x="40" y="54" width="20" height="3" rx="1" fill="#f3ebe2" /></svg></span>
 <h2>Amazon Kindle 16GB (newest model)</h2>
 <p class="who"><b>Who it's for:</b> Readers who want a simple, light Kindle</p>
 <p>The redesigned Kindle is thinner, lighter and faster, with a 6-inch glare-free display that reads well in bright sun or at night and battery life measured in weeks. No notifications or social feeds, just books.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FXJ8VZ39?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Kindle 16GB (newest model) on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/VO5XJa" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Kindle 16GB (newest model) on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FXJ8VZ39?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Amazon Kindle 16GB (newest model) (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/VO5XJa" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Amazon Kindle 16GB (newest model) (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-5"><span class="pk-a" id="pick-B0GM3LG2LC" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="20" width="22" height="14" rx="4" fill="#1b0e17" /><rect x="10" y="30" width="80" height="52" rx="10" fill="#1b0e17" /><circle cx="50" cy="56" r="20" fill="#f3ebe2"/><circle cx="50" cy="56" r="12" fill="#5a3650"/><circle cx="50" cy="56" r="5" fill="#fc3a27"/><circle cx="78" cy="40" r="3.5" fill="#fc3a27"/></svg></span>
 <h2>Blink Outdoor 2K+ Floodlight Camera (newest model)</h2>
 <p class="who"><b>Who it's for:</b> Homeowners who want a light and camera in one</p>
 <p>Blink&#x27;s Outdoor 2K+ Floodlight Camera pairs 2K video with 700 lumens of motion-triggered LED light and two-way audio. It&#x27;s wire-free with up to two years of battery life, and the Sync Module and batteries are included.</p>
 <p class="catch"><b>The catch:</b> Bright floodlight, but recordings need a Blink plan.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0GM3LG2LC?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Blink Outdoor 2K+ Floodlight Camera (newest model) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0GM3LG2LC?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Blink Outdoor 2K+ Floodlight Camera (newest model) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-6"><span class="pk-a" id="pick-B09BZZ3MM7" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="18" width="80" height="52" rx="6" fill="#1b0e17" /><rect x="16" y="24" width="68" height="40" rx="3" fill="#5a3650" /><circle cx="66" cy="38" r="7" fill="#fc3a27"/><path d="M16 64 L38 44 L52 56 L64 48 L84 64 Z" fill="#b8210f"/><rect x="42" y="70" width="16" height="8" rx="0" fill="#1b0e17" /><rect x="28" y="78" width="44" height="6" rx="3" fill="#1b0e17" /></svg></span>
 <h2>Amazon Fire TV Cube</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants hands-free TV control with Alexa</p>
 <p>The Fire TV Cube is Amazon&#x27;s fastest streaming player, with hands-free Alexa built in, Wi-Fi 6E and 4K Ultra HD. It can also control a compatible TV, soundbar and cable box by voice, which makes it a great living-room upgrade.</p>
 <p class="catch"><b>The catch:</b> Fast and hands-free, but the home screen pushes ads.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09BZZ3MM7?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Fire TV Cube on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09BZZ3MM7?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Amazon Fire TV Cube (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-7"><span class="pk-a" id="pick-B09B2SBHQK" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="18" width="80" height="52" rx="6" fill="#1b0e17" /><rect x="16" y="24" width="68" height="40" rx="3" fill="#5a3650" /><circle cx="66" cy="38" r="7" fill="#fc3a27"/><path d="M16 64 L38 44 L52 56 L64 48 L84 64 Z" fill="#b8210f"/><rect x="42" y="70" width="16" height="8" rx="0" fill="#1b0e17" /><rect x="28" y="78" width="44" height="6" rx="3" fill="#1b0e17" /></svg></span>
 <h2>Amazon Echo Show 5 (newest model)</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants a small smart display by the bed</p>
 <p>The newest Echo Show 5 is a compact smart display for a nightstand, desk or kitchen counter: check the weather, set alarms and timers, play music and see your smart home cameras at a glance with Alexa. Tens of thousands of ratings back it up.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B09B2SBHQK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Echo Show 5 (newest model) on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/vDadXO" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Echo Show 5 (newest model) on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B09B2SBHQK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Amazon Echo Show 5 (newest model) (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/vDadXO" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Amazon Echo Show 5 (newest model) (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-8"><span class="pk-a" id="pick-B0FWDSZ6Q2" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="20" width="22" height="14" rx="4" fill="#1b0e17" /><rect x="10" y="30" width="80" height="52" rx="10" fill="#1b0e17" /><circle cx="50" cy="56" r="20" fill="#f3ebe2"/><circle cx="50" cy="56" r="12" fill="#5a3650"/><circle cx="50" cy="56" r="5" fill="#fc3a27"/><circle cx="78" cy="40" r="3.5" fill="#fc3a27"/></svg></span>
 <h2>Ring Outdoor Cam 2K (newest model), Battery</h2>
 <p class="who"><b>Who it's for:</b> Homeowners who want a wire-free outdoor camera</p>
 <p>The Ring Outdoor Cam 2K is a battery-powered, weather-resistant security camera with Retinal 2K video, 6x Enhanced Zoom, color Night Vision, Two-Way Talk and a built-in siren you can trigger from the Ring app.</p>
 <p class="catch"><b>The catch:</b> Wire-free setup, but video history needs a Ring plan.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0FWDSZ6Q2?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Ring Outdoor Cam 2K (newest model), Battery on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0FWDSZ6Q2?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Ring Outdoor Cam 2K (newest model), Battery (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-9"><span class="pk-a" id="pick-B0DSYMDC8Y" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="18" width="80" height="52" rx="6" fill="#1b0e17" /><rect x="16" y="24" width="68" height="40" rx="3" fill="#5a3650" /><circle cx="66" cy="38" r="7" fill="#fc3a27"/><path d="M16 64 L38 44 L52 56 L64 48 L84 64 Z" fill="#b8210f"/><rect x="42" y="70" width="16" height="8" rx="0" fill="#1b0e17" /><rect x="28" y="78" width="44" height="6" rx="3" fill="#1b0e17" /></svg></span>
 <h2>Amazon Ember 40&quot; 2-Series with Fire TV</h2>
 <p class="who"><b>Who it's for:</b> Bedrooms, dorms and small spaces</p>
 <p>The Amazon Ember 40-inch 2-Series is a Full HD smart TV with Fire TV built in, Wi-Fi 6, Dolby Audio and an Alexa Voice Remote. Just the right size for a bedroom, dorm room or kitchen.</p>
 <p class="catch"><b>The catch:</b> Good small-room TV, but it&#x27;s Full HD, not 4K.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0DSYMDC8Y?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Ember 40&quot; 2-Series with Fire TV on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0DSYMDC8Y?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Amazon Ember 40&quot; 2-Series with Fire TV (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-10"><span class="pk-a" id="pick-B0D38FT41H" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="6" width="44" height="88" rx="9" fill="#1b0e17" /><rect x="33" y="14" width="34" height="66" rx="4" fill="#5a3650" /><circle cx="50" cy="87" r="3" fill="#f3ebe2"/><circle cx="50" cy="38" r="8" fill="#fc3a27"/><rect x="40" y="54" width="20" height="3" rx="1" fill="#f3ebe2" /></svg></span>
 <h2>Amazon Fire HD 8 Kids Tablet (ages 3-7)</h2>
 <p class="who"><b>Who it's for:</b> Young kids, ages 3 to 7</p>
 <p>The Fire HD 8 Kids tablet is a full tablet (not a toy) for ages 3 to 7, with a kid-proof case, a 2-year worry-free guarantee, parental controls and a year of Amazon Kids+ included. Long battery life covers road trips and rainy days.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0D38FT41H?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Fire HD 8 Kids Tablet (ages 3-7) on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/ZVAWoQ" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Fire HD 8 Kids Tablet (ages 3-7) on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0D38FT41H?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Amazon Fire HD 8 Kids Tablet (ages 3-7) (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/ZVAWoQ" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Amazon Fire HD 8 Kids Tablet (ages 3-7) (opens in new tab)">View on Best Buy</a></div>
 </li>
 </ol>
 

@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -496,44 +500,44 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <h2>Apple MacBook Air 13&quot; with M5 Chip</h2>
 <p class="who"><b>Who it's for:</b> Students and everyday users who want a light laptop</p>
 <p>Light, fast and silent, the MacBook Air handles school, work and creative projects with all-day battery. It&#x27;s the go-to laptop gift.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0GR1JTFP8?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Apple MacBook Air 13&quot; with M5 Chip on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0GR1JTFP8?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Apple MacBook Air 13&quot; with M5 Chip (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-2"><span class="pk-a" id="pick-B0GR114BV7" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="18" width="80" height="52" rx="6" fill="#1b0e17" /><rect x="16" y="24" width="68" height="40" rx="3" fill="#5a3650" /><circle cx="66" cy="38" r="7" fill="#fc3a27"/><path d="M16 64 L38 44 L52 56 L64 48 L84 64 Z" fill="#b8210f"/><rect x="42" y="70" width="16" height="8" rx="0" fill="#1b0e17" /><rect x="28" y="78" width="44" height="6" rx="3" fill="#1b0e17" /></svg></span>
 <h2>Apple MacBook Air 15&quot; with M5 Chip</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants a bigger screen in a thin laptop</p>
 <p>All the portability of the MacBook Air with a roomier 15-inch screen. Great for multitasking, spreadsheets and streaming.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0GR114BV7?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Apple MacBook Air 15&quot; with M5 Chip on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/7XNgPV" rel="nofollow sponsored noopener" target="_blank" aria-label="View Apple MacBook Air 15&quot; with M5 Chip on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0GR114BV7?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Apple MacBook Air 15&quot; with M5 Chip (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/7XNgPV" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Apple MacBook Air 15&quot; with M5 Chip (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-3"><span class="pk-a" id="pick-B0FWD623D1" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="18" width="80" height="52" rx="6" fill="#1b0e17" /><rect x="16" y="24" width="68" height="40" rx="3" fill="#5a3650" /><circle cx="66" cy="38" r="7" fill="#fc3a27"/><path d="M16 64 L38 44 L52 56 L64 48 L84 64 Z" fill="#b8210f"/><rect x="42" y="70" width="16" height="8" rx="0" fill="#1b0e17" /><rect x="28" y="78" width="44" height="6" rx="3" fill="#1b0e17" /></svg></span>
 <h2>Apple MacBook Pro 14&quot; with M5 Chip</h2>
 <p class="who"><b>Who it's for:</b> Creators and pros who need more power</p>
 <p>A pro-level laptop with a stunning display and serious performance for editing and coding. Perfect for creators and power users.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FWD623D1?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Apple MacBook Pro 14&quot; with M5 Chip on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/xJGdM3" rel="nofollow sponsored noopener" target="_blank" aria-label="View Apple MacBook Pro 14&quot; with M5 Chip on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FWD623D1?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Apple MacBook Pro 14&quot; with M5 Chip (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/xJGdM3" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Apple MacBook Pro 14&quot; with M5 Chip (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-4"><span class="pk-a" id="pick-B0GQVPX1PJ" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="6" width="44" height="88" rx="9" fill="#1b0e17" /><rect x="33" y="14" width="34" height="66" rx="4" fill="#5a3650" /><circle cx="50" cy="87" r="3" fill="#f3ebe2"/><circle cx="50" cy="38" r="8" fill="#fc3a27"/><rect x="40" y="54" width="20" height="3" rx="1" fill="#f3ebe2" /></svg></span>
 <h2>Apple iPad Air 11&quot; (M4)</h2>
 <p class="who"><b>Who it's for:</b> Students and note-takers who want a capable tablet</p>
 <p>A powerful, versatile iPad for notes, drawing, streaming and light work. It&#x27;s a great gift for students and creatives.</p>
 <p class="catch"><b>The catch:</b> Fast and slim, but keyboards and pencils are sold separately.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0GQVPX1PJ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Apple iPad Air 11&quot; (M4) on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/QYQq3Y" rel="nofollow sponsored noopener" target="_blank" aria-label="View Apple iPad Air 11&quot; (M4) on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0GQVPX1PJ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Apple iPad Air 11&quot; (M4) (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/QYQq3Y" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Apple iPad Air 11&quot; (M4) (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-5"><span class="pk-a" id="pick-B0FWCXJVHN" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="6" width="44" height="88" rx="9" fill="#1b0e17" /><rect x="33" y="14" width="34" height="66" rx="4" fill="#5a3650" /><circle cx="50" cy="87" r="3" fill="#f3ebe2"/><circle cx="50" cy="38" r="8" fill="#fc3a27"/><rect x="40" y="54" width="20" height="3" rx="1" fill="#f3ebe2" /></svg></span>
 <h2>Apple iPad Pro 11&quot; (M5)</h2>
 <p class="who"><b>Who it's for:</b> Artists and power users who want the best iPad</p>
 <p>Apple&#x27;s most capable tablet with an ultra-sharp display for artists, editors and pros. A true laptop alternative.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FWCXJVHN?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Apple iPad Pro 11&quot; (M5) on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/9VY1ae" rel="nofollow sponsored noopener" target="_blank" aria-label="View Apple iPad Pro 11&quot; (M5) on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FWCXJVHN?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Apple iPad Pro 11&quot; (M5) (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/9VY1ae" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Apple iPad Pro 11&quot; (M5) (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-6"><span class="pk-a" id="pick-B0GWFGCMHH" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="18" width="80" height="52" rx="6" fill="#1b0e17" /><rect x="16" y="24" width="68" height="40" rx="3" fill="#5a3650" /><circle cx="66" cy="38" r="7" fill="#fc3a27"/><path d="M16 64 L38 44 L52 56 L64 48 L84 64 Z" fill="#b8210f"/><rect x="42" y="70" width="16" height="8" rx="0" fill="#1b0e17" /><rect x="28" y="78" width="44" height="6" rx="3" fill="#1b0e17" /></svg></span>
 <h2>Microsoft Surface Laptop (2026)</h2>
 <p class="who"><b>Who it's for:</b> Windows users who want a clean, light laptop</p>
 <p>A sleek Windows laptop with a premium build and great battery life. Ideal for remote workers and students on Windows.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0GWFGCMHH?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Microsoft Surface Laptop (2026) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0GWFGCMHH?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Microsoft Surface Laptop (2026) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-7"><span class="pk-a" id="pick-B0FGKTLFGD" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="6" width="44" height="88" rx="9" fill="#1b0e17" /><rect x="33" y="14" width="34" height="66" rx="4" fill="#5a3650" /><circle cx="50" cy="87" r="3" fill="#f3ebe2"/><circle cx="50" cy="38" r="8" fill="#fc3a27"/><rect x="40" y="54" width="20" height="3" rx="1" fill="#f3ebe2" /></svg></span>
 <h2>Samsung Galaxy Tab S11</h2>
 <p class="who"><b>Who it's for:</b> Android fans who want a big, premium tablet</p>
 <p>Samsung&#x27;s flagship Android tablet with a beautiful screen and an included S Pen. Great for notes, sketching and entertainment.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FGKTLFGD?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Samsung Galaxy Tab S11 on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/DWNxoG" rel="nofollow sponsored noopener" target="_blank" aria-label="View Samsung Galaxy Tab S11 on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FGKTLFGD?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Samsung Galaxy Tab S11 (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/DWNxoG" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Samsung Galaxy Tab S11 (opens in new tab)">View on Best Buy</a></div>
 </li>
 </ol>
 

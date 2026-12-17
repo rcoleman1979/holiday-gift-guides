@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,47 +501,47 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Readers and note-takers who want color and a pen</p>
 <p>A color E Ink Kindle you can read and write on, great for books, notes and journaling. A thoughtful splurge for readers.</p>
 <p class="catch"><b>The catch:</b> Writes and reads in color, but colors look muted compared with a tablet.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FC1WNVMX?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Kindle Scribe Colorsoft (64GB) on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/L0Nk6V" rel="nofollow sponsored noopener" target="_blank" aria-label="View Kindle Scribe Colorsoft (64GB) on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FC1WNVMX?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Kindle Scribe Colorsoft (64GB) (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/L0Nk6V" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Kindle Scribe Colorsoft (64GB) (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-big-ticket" id="pick-2"><span class="pk-a" id="pick-B0HJ9ZXCSD" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="6" width="28" height="88" rx="8" fill="#1b0e17" /><circle cx="50" cy="50" r="25" fill="#f3ebe2"/><circle cx="50" cy="50" r="18" fill="#1b0e17"/><path d="M50 50 L50 38" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><path d="M50 50 L59 55" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><rect x="72" y="44" width="5" height="10" rx="2" fill="#d9cbb8" /></svg></span>
 <h2>Apple Watch Series 12 (GPS, 42mm)</h2>
 <p class="who"><b>Who it's for:</b> iPhone users who want health and fitness tracking</p>
 <p>Apple&#x27;s latest smartwatch for fitness, health tracking and notifications at a glance. A gift they&#x27;ll wear every day.</p>
 <p class="catch"><b>The catch:</b> Feature-packed, but it only works with iPhone and needs daily charging.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HJ9ZXCSD?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Apple Watch Series 12 (GPS, 42mm) on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/qWjdMb" rel="nofollow sponsored noopener" target="_blank" aria-label="View Apple Watch Series 12 (GPS, 42mm) on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HJ9ZXCSD?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Apple Watch Series 12 (GPS, 42mm) (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/qWjdMb" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Apple Watch Series 12 (GPS, 42mm) (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-big-ticket" id="pick-3"><span class="pk-a" id="pick-B0CD1JTBSC" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><polygon points="30,16 70,16 90,40 50,88 10,40" fill="#f3ebe2"/><polygon points="30,16 50,40 10,40" fill="#d9cbb8"/><polygon points="70,16 90,40 50,40" fill="#d9cbb8"/><polygon points="50,40 50,88 10,40" fill="#5a3650"/><polygon points="50,40 50,88 90,40" fill="#b8210f"/></svg></span>
 <h2>Meta Quest 3 512GB VR Headset</h2>
 <p class="who"><b>Who it's for:</b> Gamers and fitness fans curious about VR</p>
 <p>A standalone mixed-reality headset for games, workouts and immersive apps. No PC or console required.</p>
 <p class="catch"><b>The catch:</b> Great mixed reality, but it gets heavy on your face during long sessions.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0CD1JTBSC?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Meta Quest 3 512GB VR Headset on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0CD1JTBSC?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Meta Quest 3 512GB VR Headset (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-big-ticket" id="pick-4"><span class="pk-a" id="pick-B0F3GWXLTS" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="8" y="32" width="84" height="36" rx="18" fill="#f3ebe2" /><rect x="8" y="46" width="28" height="42" rx="14" fill="#f3ebe2" /><rect x="64" y="46" width="28" height="42" rx="14" fill="#f3ebe2" /><rect x="20" y="44" width="18" height="5" rx="0" fill="#1b0e17" /><rect x="26.5" y="37.5" width="5" height="18" rx="0" fill="#1b0e17" /><circle cx="68" cy="40" r="4" fill="#fc3a27"/><circle cx="78" cy="48" r="4" fill="#f0c46e"/><circle cx="58" cy="58" r="6" fill="#1b0e17"/><circle cx="74" cy="60" r="6" fill="#1b0e17"/></svg></span>
 <h2>Nintendo Switch 2 System</h2>
 <p class="who"><b>Who it's for:</b> Families and Nintendo fans</p>
 <p>Nintendo&#x27;s newest console plays at home on the TV or on the go. The must-have gaming gift of the season.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0F3GWXLTS?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Nintendo Switch 2 System on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/QYQ1Da" rel="nofollow sponsored noopener" target="_blank" aria-label="View Nintendo Switch 2 System on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0F3GWXLTS?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Nintendo Switch 2 System (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/QYQ1Da" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Nintendo Switch 2 System (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-big-ticket" id="pick-5"><span class="pk-a" id="pick-B0FRGMYJMG" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="8" y="32" width="84" height="36" rx="18" fill="#f3ebe2" /><rect x="8" y="46" width="28" height="42" rx="14" fill="#f3ebe2" /><rect x="64" y="46" width="28" height="42" rx="14" fill="#f3ebe2" /><rect x="20" y="44" width="18" height="5" rx="0" fill="#1b0e17" /><rect x="26.5" y="37.5" width="5" height="18" rx="0" fill="#1b0e17" /><circle cx="68" cy="40" r="4" fill="#fc3a27"/><circle cx="78" cy="48" r="4" fill="#f0c46e"/><circle cx="58" cy="58" r="6" fill="#1b0e17"/><circle cx="74" cy="60" r="6" fill="#1b0e17"/></svg></span>
 <h2>PlayStation 5 Digital Edition (825GB)</h2>
 <p class="who"><b>Who it's for:</b> Gamers who buy games digitally</p>
 <p>Sony&#x27;s PS5 Digital Edition with fast loading and stunning exclusive games. A big win for any gamer.</p>
 <p class="catch"><b>The catch:</b> Sleek and fast, but no disc drive unless you add one, and storage fills fast.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FRGMYJMG?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View PlayStation 5 Digital Edition (825GB) on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/9VYok4" rel="nofollow sponsored noopener" target="_blank" aria-label="View PlayStation 5 Digital Edition (825GB) on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FRGMYJMG?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: PlayStation 5 Digital Edition (825GB) (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/9VYok4" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: PlayStation 5 Digital Edition (825GB) (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-big-ticket" id="pick-6"><span class="pk-a" id="pick-B0DWX69JVG" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="52" r="40" fill="#1b0e17"/><circle cx="50" cy="52" r="16" fill="#5a3650"/><circle cx="50" cy="52" r="6" fill="#fc3a27"/><path d="M18 34 A38 38 0 0 1 40 18" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>roborock Q7 M5+ Robot Vacuum &amp; Mop</h2>
 <p class="who"><b>Who it's for:</b> Busy homes that want floors cleaned on autopilot</p>
 <p>A robot vacuum and mop with a self-emptying dock that keeps floors clean hands-free. A splurge that saves hours of chores.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0DWX69JVG?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View roborock Q7 M5+ Robot Vacuum &amp; Mop on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0DWX69JVG?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: roborock Q7 M5+ Robot Vacuum &amp; Mop (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-big-ticket" id="pick-7"><span class="pk-a" id="pick-B0GXX8KQY7" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="52" r="40" fill="#1b0e17"/><circle cx="50" cy="52" r="16" fill="#5a3650"/><circle cx="50" cy="52" r="6" fill="#fc3a27"/><path d="M18 34 A38 38 0 0 1 40 18" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Dyson V15 Detect Cordless Vacuum</h2>
 <p class="who"><b>Who it's for:</b> Anyone serious about a clean house, pets and all</p>
 <p>Dyson&#x27;s powerful cordless vacuum with a laser that reveals hidden dust. A premium cleaning upgrade they&#x27;ll actually love.</p>
 <p class="catch"><b>The catch:</b> Shows hidden dust, but runtime drops a lot on the strongest setting.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0GXX8KQY7?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Dyson V15 Detect Cordless Vacuum on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/5kNJvb" rel="nofollow sponsored noopener" target="_blank" aria-label="View Dyson V15 Detect Cordless Vacuum on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0GXX8KQY7?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Dyson V15 Detect Cordless Vacuum (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/5kNJvb" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Dyson V15 Detect Cordless Vacuum (opens in new tab)">View on Best Buy</a></div>
 </li>
 </ol>
 

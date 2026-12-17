@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -496,68 +500,68 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <h2>Apple AirPods 5 with ANC</h2>
 <p class="who"><b>Who it's for:</b> Students who want noise cancelling for study and commutes</p>
 <p>Apple&#x27;s latest AirPods with active noise cancellation for lectures, libraries and loud dorm halls.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HJB69GJL?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Apple AirPods 5 with ANC on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/enW76Q" rel="nofollow sponsored noopener" target="_blank" aria-label="View Apple AirPods 5 with ANC on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HJB69GJL?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Apple AirPods 5 with ANC (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/enW76Q" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Apple AirPods 5 with ANC (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-2"><span class="pk-a" id="pick-B09VPHVT2Z" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="8" width="44" height="84" rx="10" fill="#f3ebe2" /><polygon points="56,20 38,54 49,54 44,80 64,44 52,44" fill="#fc3a27"/></svg></span>
 <h2>Anker 737 Power Bank (140W)</h2>
 <p class="who"><b>Who it's for:</b> Students who need to charge a laptop on the go</p>
 <p>A 140W power bank that can charge a laptop and phone with a smart display. A travel and all-day campus essential.</p>
 <p class="catch"><b>The catch:</b> Charges laptops fast, but it&#x27;s heavy for a pocket power bank.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B09VPHVT2Z?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Anker 737 Power Bank (140W) on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/6kNa5N" rel="nofollow sponsored noopener" target="_blank" aria-label="View Anker 737 Power Bank (140W) on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B09VPHVT2Z?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Anker 737 Power Bank (140W) (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/6kNa5N" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Anker 737 Power Bank (140W) (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-3"><span class="pk-a" id="pick-B0CP9Z1S51" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="12" width="28" height="14" rx="5" fill="#1b0e17" /><rect x="30" y="24" width="40" height="66" rx="12" fill="#f3ebe2" /><rect x="30" y="44" width="40" height="12" rx="0" fill="#fc3a27" /><rect x="40" y="62" width="20" height="3" rx="1" fill="#d9cbb8" /></svg></span>
 <h2>Stanley Quencher H2.0 40 oz</h2>
 <p class="who"><b>Who it's for:</b> Students who carry water all day</p>
 <p>The viral 40 oz Stanley Quencher that keeps drinks cold through back-to-back classes and fits most cup holders.</p>
 <p class="catch"><b>The catch:</b> Huge capacity, but it&#x27;s heavy when full and the straw lid leaks if tipped.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0CP9Z1S51?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Stanley Quencher H2.0 40 oz on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/1GNAmz" rel="nofollow sponsored noopener" target="_blank" aria-label="View Stanley Quencher H2.0 40 oz on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0CP9Z1S51?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Stanley Quencher H2.0 40 oz (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/1GNAmz" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Stanley Quencher H2.0 40 oz (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-4"><span class="pk-a" id="pick-B0CDF5M6TW" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="6" width="44" height="88" rx="9" fill="#1b0e17" /><rect x="33" y="14" width="34" height="66" rx="4" fill="#5a3650" /><circle cx="50" cy="87" r="3" fill="#f3ebe2"/><circle cx="50" cy="38" r="8" fill="#fc3a27"/><rect x="40" y="54" width="20" height="3" rx="1" fill="#f3ebe2" /></svg></span>
 <h2>PopSockets MagSafe Phone Grip</h2>
 <p class="who"><b>Who it's for:</b> iPhone users who want a better grip and stand</p>
 <p>A MagSafe PopSockets grip that snaps onto iPhone for one-handed scrolling, selfies and safer drops.</p>
 <p class="catch"><b>The catch:</b> Snaps on easily, but it only sticks to MagSafe phones or cases.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0CDF5M6TW?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View PopSockets MagSafe Phone Grip on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/JkNPxv" rel="nofollow sponsored noopener" target="_blank" aria-label="View PopSockets MagSafe Phone Grip on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0CDF5M6TW?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: PopSockets MagSafe Phone Grip (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/JkNPxv" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: PopSockets MagSafe Phone Grip (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-5"><span class="pk-a" id="pick-B09RWFZTWW" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="12" width="28" height="12" rx="5" fill="#b8210f" /><rect x="18" y="22" width="64" height="64" rx="14" fill="#f3ebe2" /><rect x="28" y="36" width="44" height="28" rx="7" fill="#1b0e17" /><circle cx="36" cy="76" r="4" fill="#fc3a27"/><circle cx="50" cy="76" r="4" fill="#d9cbb8"/><circle cx="64" cy="76" r="4" fill="#d9cbb8"/></svg></span>
 <h2>Upstreman 3.2 Cu. Ft. Mini Fridge</h2>
 <p class="who"><b>Who it's for:</b> Dorm rooms and small apartments</p>
 <p>A compact mini fridge with freezer for dorm snacks, leftovers and late-night study fuel.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09RWFZTWW?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Upstreman 3.2 Cu. Ft. Mini Fridge on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09RWFZTWW?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Upstreman 3.2 Cu. Ft. Mini Fridge (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-6"><span class="pk-a" id="pick-B0DP3J346V" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="18" y="10" width="64" height="80" rx="6" fill="#f3ebe2" /><rect x="18" y="10" width="12" height="80" rx="5" fill="#fc3a27" /><rect x="40" y="28" width="32" height="6" rx="2" fill="#1b0e17" /><rect x="40" y="42" width="24" height="4" rx="2" fill="#5a3650" /><rect x="40" y="52" width="28" height="4" rx="2" fill="#5a3650" /></svg></span>
 <h2>Rocketbook Core Smart Notebook</h2>
 <p class="who"><b>Who it's for:</b> Students who take handwritten notes and want them digital</p>
 <p>A reusable smart notebook that scans pages to the cloud and wipes clean. Less paper, more organization.</p>
 <p class="catch"><b>The catch:</b> Reusable pages, but you need Pilot FriXion pens and a damp cloth to wipe.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DP3J346V?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Rocketbook Core Smart Notebook on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/ZVAWZz" rel="nofollow sponsored noopener" target="_blank" aria-label="View Rocketbook Core Smart Notebook on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DP3J346V?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Rocketbook Core Smart Notebook (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/ZVAWZz" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Rocketbook Core Smart Notebook (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-7"><span class="pk-a" id="pick-B082LGR56M" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="18" y="10" width="64" height="80" rx="6" fill="#f3ebe2" /><rect x="18" y="10" width="12" height="80" rx="5" fill="#fc3a27" /><rect x="40" y="28" width="32" height="6" rx="2" fill="#1b0e17" /><rect x="40" y="42" width="24" height="4" rx="2" fill="#5a3650" /><rect x="40" y="52" width="28" height="4" rx="2" fill="#5a3650" /></svg></span>
 <h2>Casio fx-991ES Plus 2 Calculator</h2>
 <p class="who"><b>Who it's for:</b> Math, science and engineering students</p>
 <p>Casio&#x27;s advanced scientific calculator with hundreds of functions. A staple for STEM courses.</p>
 <p class="catch"><b>The catch:</b> Great for STEM classes, but it isn&#x27;t a graphing calculator.</p>
-<a class="btn" href="https://www.amazon.com/dp/B082LGR56M?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Casio fx-991ES Plus 2 Calculator on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B082LGR56M?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Casio fx-991ES Plus 2 Calculator (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-8"><span class="pk-a" id="pick-B00Q7OAN50" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="24" width="80" height="52" rx="22" fill="#f3ebe2" /><circle cx="18" cy="32" r="3" fill="#d9cbb8"/><circle cx="82" cy="32" r="3" fill="#d9cbb8"/><circle cx="18" cy="68" r="3" fill="#d9cbb8"/><circle cx="82" cy="68" r="3" fill="#d9cbb8"/><rect x="26" y="46" width="48" height="8" rx="4" fill="#fc3a27" /></svg></span>
 <h2>Amazon Basics Twin XL Sheet Set</h2>
 <p class="who"><b>Who it's for:</b> College students with Twin XL dorm beds</p>
 <p>Soft, wrinkle-resistant Twin XL sheets sized for dorm beds. An easy, always-appreciated upgrade.</p>
 <p class="catch"><b>The catch:</b> Fits dorm beds, but basic microfiber isn&#x27;t as breathable as cotton.</p>
-<a class="btn" href="https://www.amazon.com/dp/B00Q7OAN50?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Basics Twin XL Sheet Set on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B00Q7OAN50?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Amazon Basics Twin XL Sheet Set (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-9"><span class="pk-a" id="pick-B08923SXXP" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="38" r="26" fill="#f0c46e"/><rect x="40" y="58" width="20" height="14" rx="4" fill="#f3ebe2" /><rect x="43" y="72" width="14" height="10" rx="3" fill="#1b0e17" /><path d="M42 22 Q50 14 58 22" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>LED Desk Lamp with USB Ports</h2>
 <p class="who"><b>Who it's for:</b> Students who study late at a desk</p>
 <p>A dimmable LED desk lamp with USB ports for late-night studying and charging phones at the same time.</p>
-<a class="btn" href="https://www.amazon.com/dp/B08923SXXP?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LED Desk Lamp with USB Ports on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B08923SXXP?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LED Desk Lamp with USB Ports (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-10"><span class="pk-a" id="pick-B0CL7J12YK" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="6" width="44" height="88" rx="9" fill="#1b0e17" /><rect x="33" y="14" width="34" height="66" rx="4" fill="#5a3650" /><circle cx="50" cy="87" r="3" fill="#f3ebe2"/><circle cx="50" cy="38" r="8" fill="#fc3a27"/><rect x="40" y="54" width="20" height="3" rx="1" fill="#f3ebe2" /></svg></span>
 <h2>Apple Pencil (USB-C)</h2>
 <p class="who"><b>Who it's for:</b> Students with a newer iPad who take notes</p>
 <p>Apple&#x27;s USB-C Pencil for note-taking and sketching on compatible iPads. Perfect for digital lecture notes.</p>
 <p class="catch"><b>The catch:</b> Works for notes and drawing, but no pressure sensitivity.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0CL7J12YK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Apple Pencil (USB-C) on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/zzVd7G" rel="nofollow sponsored noopener" target="_blank" aria-label="View Apple Pencil (USB-C) on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0CL7J12YK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Apple Pencil (USB-C) (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/zzVd7G" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Apple Pencil (USB-C) (opens in new tab)">View on Best Buy</a></div>
 </li>
 </ol>
 

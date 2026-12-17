@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,65 +501,65 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Avid readers who read every night</p>
 <p>The Signature Paperwhite with a 7-inch glare-free display, auto light and wireless charging. A daily driver for serious readers.</p>
 <p class="catch"><b>The catch:</b> Warm light and wireless charging, but it reads books and not much else.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0CFPHPHYC?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Kindle Paperwhite Signature Edition on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/NGqaj1" rel="nofollow sponsored noopener" target="_blank" aria-label="View Kindle Paperwhite Signature Edition on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0CFPHPHYC?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Kindle Paperwhite Signature Edition (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/NGqaj1" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Kindle Paperwhite Signature Edition (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-for-her" id="pick-2"><span class="pk-a" id="pick-B0FKD3QDMM" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="6" width="44" height="88" rx="9" fill="#1b0e17" /><rect x="33" y="14" width="34" height="66" rx="4" fill="#5a3650" /><circle cx="50" cy="87" r="3" fill="#f3ebe2"/><circle cx="50" cy="38" r="8" fill="#fc3a27"/><rect x="40" y="54" width="20" height="3" rx="1" fill="#f3ebe2" /></svg></span>
 <h2>Kobo Clara Colour eReader</h2>
 <p class="who"><b>Who it's for:</b> Readers who want color and use the library a lot</p>
 <p>A waterproof color e-reader with a crisp Kaleido display and room for audiobooks. A great Kindle alternative.</p>
 <p class="catch"><b>The catch:</b> Color e-ink is fun, but colors look muted next to a phone screen.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0FKD3QDMM?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Kobo Clara Colour eReader on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0FKD3QDMM?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Kobo Clara Colour eReader (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-her" id="pick-3"><span class="pk-a" id="pick-B0CM7X424T" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="6" width="44" height="88" rx="9" fill="#1b0e17" /><rect x="33" y="14" width="34" height="66" rx="4" fill="#5a3650" /><circle cx="50" cy="87" r="3" fill="#f3ebe2"/><circle cx="50" cy="38" r="8" fill="#fc3a27"/><rect x="40" y="54" width="20" height="3" rx="1" fill="#f3ebe2" /></svg></span>
 <h2>Kindle Paperwhite Fabric Cover</h2>
 <p class="who"><b>Who it's for:</b> Paperwhite owners who want a nice cover</p>
 <p>A lightweight, water-safe fabric Kindle cover that folds for reading comfort and protects on the go.</p>
 <p class="catch"><b>The catch:</b> Nice protection, but it only fits the matching Paperwhite model.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0CM7X424T?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Kindle Paperwhite Fabric Cover on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/jRLdvZ" rel="nofollow sponsored noopener" target="_blank" aria-label="View Kindle Paperwhite Fabric Cover on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0CM7X424T?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Kindle Paperwhite Fabric Cover (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/jRLdvZ" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Kindle Paperwhite Fabric Cover (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-for-her" id="pick-4"><span class="pk-a" id="pick-B0C3BC4QG2" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="38" r="26" fill="#f0c46e"/><rect x="40" y="58" width="20" height="14" rx="4" fill="#f3ebe2" /><rect x="43" y="72" width="14" height="10" rx="3" fill="#1b0e17" /><path d="M42 22 Q50 14 58 22" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Gritin 19 LED Rechargeable Book Light</h2>
 <p class="who"><b>Who it's for:</b> Night readers who don&#x27;t want a lamp on</p>
 <p>A bright, clip-on rechargeable book light with 19 LEDs so they can read in bed without waking anyone.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0C3BC4QG2?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Gritin 19 LED Rechargeable Book Light on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0C3BC4QG2?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Gritin 19 LED Rechargeable Book Light (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-her" id="pick-5"><span class="pk-a" id="pick-B0CNPPJN9Y" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="18" y="10" width="64" height="80" rx="6" fill="#f3ebe2" /><rect x="18" y="10" width="12" height="80" rx="5" fill="#fc3a27" /><rect x="40" y="28" width="32" height="6" rx="2" fill="#1b0e17" /><rect x="40" y="42" width="24" height="4" rx="2" fill="#5a3650" /><rect x="40" y="52" width="28" height="4" rx="2" fill="#5a3650" /></svg></span>
 <h2>Carrara Marble Bookends (Set of 2)</h2>
 <p class="who"><b>Who it's for:</b> Book lovers with a shelf to show off</p>
 <p>Heavy Carrara marble bookends that hold hardcovers upright and look beautiful on a shelf.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0CNPPJN9Y?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Carrara Marble Bookends (Set of 2) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0CNPPJN9Y?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Carrara Marble Bookends (Set of 2) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-her" id="pick-6"><span class="pk-a" id="pick-B0D8FCS8HV" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="18" y="10" width="64" height="80" rx="6" fill="#f3ebe2" /><rect x="18" y="10" width="12" height="80" rx="5" fill="#fc3a27" /><rect x="40" y="28" width="32" height="6" rx="2" fill="#1b0e17" /><rect x="40" y="42" width="24" height="4" rx="2" fill="#5a3650" /><rect x="40" y="52" width="28" height="4" rx="2" fill="#5a3650" /></svg></span>
 <h2>CUTEBEE Book Nook DIY Kit</h2>
 <p class="who"><b>Who it's for:</b> Readers who like crafts and building small scenes</p>
 <p>A DIY miniature book-nook kit that turns a bookshelf into a tiny lighted world. A relaxing creative project.</p>
 <p class="catch"><b>The catch:</b> Charming result, but tiny parts make the build slow and fiddly.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0D8FCS8HV?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View CUTEBEE Book Nook DIY Kit on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0D8FCS8HV?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: CUTEBEE Book Nook DIY Kit (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-her" id="pick-7"><span class="pk-a" id="pick-B08BFJBQ2F" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="18" y="10" width="64" height="80" rx="6" fill="#f3ebe2" /><rect x="18" y="10" width="12" height="80" rx="5" fill="#fc3a27" /><rect x="40" y="28" width="32" height="6" rx="2" fill="#1b0e17" /><rect x="40" y="42" width="24" height="4" rx="2" fill="#5a3650" /><rect x="40" y="52" width="28" height="4" rx="2" fill="#5a3650" /></svg></span>
 <h2>Kunitsa Co. Reading Journal</h2>
 <p class="who"><b>Who it's for:</b> Readers who like tracking and reviewing books</p>
 <p>A stylish reading journal with dozens of review pages to track books, ratings and favorite quotes.</p>
-<a class="btn" href="https://www.amazon.com/dp/B08BFJBQ2F?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Kunitsa Co. Reading Journal on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B08BFJBQ2F?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Kunitsa Co. Reading Journal (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-her" id="pick-8"><span class="pk-a" id="pick-B0CZ947C88" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="18" y="10" width="64" height="80" rx="6" fill="#f3ebe2" /><rect x="18" y="10" width="12" height="80" rx="5" fill="#fc3a27" /><rect x="40" y="28" width="32" height="6" rx="2" fill="#1b0e17" /><rect x="40" y="42" width="24" height="4" rx="2" fill="#5a3650" /><rect x="40" y="52" width="28" height="4" rx="2" fill="#5a3650" /></svg></span>
 <h2>Magnetic Bookmarks 84-Piece Set</h2>
 <p class="who"><b>Who it's for:</b> Readers who are always losing their page</p>
 <p>A bulk set of colorful magnetic bookmarks that clip onto pages and never fall out of a tote bag.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0CZ947C88?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Magnetic Bookmarks 84-Piece Set on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0CZ947C88?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Magnetic Bookmarks 84-Piece Set (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-her" id="pick-9"><span class="pk-a" id="pick-B0DRW5DH6Q" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="46" width="80" height="40" rx="5" fill="#fc3a27" /><rect x="18" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="42" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="66" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="10" y="76" width="80" height="10" rx="4" fill="#b8210f" /></svg></span>
 <h2>LEGO Botanicals Japanese Red Maple</h2>
 <p class="who"><b>Who it's for:</b> Adults who want a calm, pretty build</p>
 <p>A detailed LEGO Botanicals Japanese maple for adults. A bookish desk display that never needs watering.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DRW5DH6Q?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Botanicals Japanese Red Maple on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/5kNJV1" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Botanicals Japanese Red Maple on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DRW5DH6Q?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LEGO Botanicals Japanese Red Maple (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/5kNJV1" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: LEGO Botanicals Japanese Red Maple (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-for-her" id="pick-10"><span class="pk-a" id="pick-B08HVXZW8X" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="46" width="80" height="40" rx="5" fill="#fc3a27" /><rect x="18" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="42" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="66" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="10" y="76" width="80" height="10" rx="4" fill="#b8210f" /></svg></span>
 <h2>LEGO Botanicals Bonsai Tree</h2>
 <p class="who"><b>Who it's for:</b> Plant lovers who can&#x27;t keep real plants alive</p>
 <p>The iconic LEGO bonsai that flips between green and blossom. Perfect shelf decor beside a reading chair.</p>
 <p class="catch"><b>The catch:</b> Calm, pretty build, but it&#x27;s on the small side once finished.</p>
-<a class="btn" href="https://www.amazon.com/dp/B08HVXZW8X?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Botanicals Bonsai Tree on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B08HVXZW8X?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LEGO Botanicals Bonsai Tree (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,63 +501,63 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Men who shave every day and want the closest shave</p>
 <p>Braun&#x27;s flagship Series 9 PRO+ foil shaver glides through days of stubble wet or dry, and the 6-in-1 SmartCare center cleans, dries and charges it. The ultimate shave upgrade.</p>
 <p class="catch"><b>The catch:</b> Very close shave, but cleaning cartridges are an ongoing cost.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FGQQ9X2R?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Braun Series 9 PRO+ Electric Shaver on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/OYxA2r" rel="nofollow sponsored noopener" target="_blank" aria-label="View Braun Series 9 PRO+ Electric Shaver on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0FGQQ9X2R?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Braun Series 9 PRO+ Electric Shaver (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/OYxA2r" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Braun Series 9 PRO+ Electric Shaver (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-beauty" id="pick-2"><span class="pk-a" id="pick-B00JWP8F3I" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="8" y="22" width="64" height="30" rx="14" fill="#f3ebe2" /><rect x="60" y="26" width="14" height="22" rx="4" fill="#5a3650" /><path d="M34 48 L50 48 L52 92 L38 92 Z" fill="#1b0e17"/><circle cx="44" cy="36" r="4" fill="#fc3a27"/><path d="M82 28 L92 24" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M82 38 L94 38" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M82 48 L92 52" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Panasonic ARC5 5-Blade Electric Razor</h2>
 <p class="who"><b>Who it's for:</b> Men who want a fast, close electric shave</p>
 <p>Panasonic&#x27;s ARC5 uses five ultra-sharp blades and a fast linear motor for a close, comfortable shave. A long-time favorite with a huge fan base.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B00JWP8F3I?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Panasonic ARC5 5-Blade Electric Razor on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/2RNmxa" rel="nofollow sponsored noopener" target="_blank" aria-label="View Panasonic ARC5 5-Blade Electric Razor on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B00JWP8F3I?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Panasonic ARC5 5-Blade Electric Razor (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/2RNmxa" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Panasonic ARC5 5-Blade Electric Razor (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-beauty" id="pick-3"><span class="pk-a" id="pick-B01LQ95MAG" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="8" y="22" width="64" height="30" rx="14" fill="#f3ebe2" /><rect x="60" y="26" width="14" height="22" rx="4" fill="#5a3650" /><path d="M34 48 L50 48 L52 92 L38 92 Z" fill="#1b0e17"/><circle cx="44" cy="36" r="4" fill="#fc3a27"/><path d="M82 28 L92 24" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M82 38 L94 38" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M82 48 L92 52" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Bevel Cordless Beard Trimmer</h2>
 <p class="who"><b>Who it's for:</b> Men with beards, especially coarse or curly hair</p>
 <p>Bevel&#x27;s cordless trimmer was designed for coarse and curly hair, with a zero-gap blade for crisp lines and a 6-hour battery. A barber-level beard tool.</p>
-<a class="btn" href="https://www.amazon.com/dp/B01LQ95MAG?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Bevel Cordless Beard Trimmer on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B01LQ95MAG?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Bevel Cordless Beard Trimmer (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-4"><span class="pk-a" id="pick-B0CDNQ62ML" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="8" y="22" width="64" height="30" rx="14" fill="#f3ebe2" /><rect x="60" y="26" width="14" height="22" rx="4" fill="#5a3650" /><path d="M34 48 L50 48 L52 92 L38 92 Z" fill="#1b0e17"/><circle cx="44" cy="36" r="4" fill="#fc3a27"/><path d="M82 28 L92 24" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M82 38 L94 38" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M82 48 L92 52" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>MANSCAPED Lawn Mower 5.0 Ultra Trimmer</h2>
 <p class="who"><b>Who it's for:</b> Men who groom below the neck</p>
 <p>MANSCAPED&#x27;s Lawn Mower 5.0 Ultra is a waterproof body trimmer with SkinSafe blades and a built-in LED light. The famously funny gift he&#x27;ll secretly love.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0CDNQ62ML?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View MANSCAPED Lawn Mower 5.0 Ultra Trimmer on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0CDNQ62ML?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: MANSCAPED Lawn Mower 5.0 Ultra Trimmer (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-5"><span class="pk-a" id="pick-B0G22HZTT9" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="8" y="22" width="64" height="30" rx="14" fill="#f3ebe2" /><rect x="60" y="26" width="14" height="22" rx="4" fill="#5a3650" /><path d="M34 48 L50 48 L52 92 L38 92 Z" fill="#1b0e17"/><circle cx="44" cy="36" r="4" fill="#fc3a27"/><path d="M82 28 L92 24" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M82 38 L94 38" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M82 48 L92 52" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Philips Norelco All-in-One 9000 Trimmer</h2>
 <p class="who"><b>Who it's for:</b> Men who want one trimmer for everything</p>
 <p>Philips Norelco&#x27;s All-in-One 9000 handles beard, hair, body and nose trimming with 25 pieces in one steel kit. Everything for his grooming routine in one box.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0G22HZTT9?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Philips Norelco All-in-One 9000 Trimmer on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/dyzd17" rel="nofollow sponsored noopener" target="_blank" aria-label="View Philips Norelco All-in-One 9000 Trimmer on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0G22HZTT9?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Philips Norelco All-in-One 9000 Trimmer (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/dyzd17" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Philips Norelco All-in-One 9000 Trimmer (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-beauty" id="pick-6"><span class="pk-a" id="pick-B0DCH7W6Q9" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="8" y="22" width="64" height="30" rx="14" fill="#f3ebe2" /><rect x="60" y="26" width="14" height="22" rx="4" fill="#5a3650" /><path d="M34 48 L50 48 L52 92 L38 92 Z" fill="#1b0e17"/><circle cx="44" cy="36" r="4" fill="#fc3a27"/><path d="M82 28 L92 24" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M82 38 L94 38" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M82 48 L92 52" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Philips Norelco OneBlade Pro 360</h2>
 <p class="who"><b>Who it's for:</b> Men who want stubble and quick trims</p>
 <p>The OneBlade Pro 360 trims, edges and shaves any length with a flexible blade and 14-length comb, and comes with a travel case. Great for stubble lovers.</p>
 <p class="catch"><b>The catch:</b> Versatile trims, but blades need replacing every few months.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DCH7W6Q9?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Philips Norelco OneBlade Pro 360 on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/NGqaOb" rel="nofollow sponsored noopener" target="_blank" aria-label="View Philips Norelco OneBlade Pro 360 on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DCH7W6Q9?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Philips Norelco OneBlade Pro 360 (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/NGqaOb" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Philips Norelco OneBlade Pro 360 (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-beauty" id="pick-7"><span class="pk-a" id="pick-B0DBSGBHRJ" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="8" y="22" width="64" height="30" rx="14" fill="#f3ebe2" /><rect x="60" y="26" width="14" height="22" rx="4" fill="#5a3650" /><path d="M34 48 L50 48 L52 92 L38 92 Z" fill="#1b0e17"/><circle cx="44" cy="36" r="4" fill="#fc3a27"/><path d="M82 28 L92 24" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M82 38 L94 38" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M82 48 L92 52" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>The Art of Shaving Sandalwood 4-in-1 Kit</h2>
 <p class="who"><b>Who it's for:</b> Men who like a classic wet shave</p>
 <p>The Art of Shaving&#x27;s Sandalwood kit pairs pre-shave oil, shaving cream, a brush and after-shave balm for a classic barbershop-style shave at home.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0DBSGBHRJ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View The Art of Shaving Sandalwood 4-in-1 Kit on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0DBSGBHRJ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: The Art of Shaving Sandalwood 4-in-1 Kit (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-8"><span class="pk-a" id="pick-B0B84DJXSW" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span>
 <h2>Every Man Jack Beard Care Gift Set</h2>
 <p class="who"><b>Who it's for:</b> Men with beards who want them soft</p>
 <p>Every Man Jack&#x27;s 5-piece Sandalwood Teak beard kit with beard wash, oil, butter and more. A well-groomed beard gift at a friendly price.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0B84DJXSW?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Every Man Jack Beard Care Gift Set on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0B84DJXSW?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Every Man Jack Beard Care Gift Set (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-9"><span class="pk-a" id="pick-B0CDQJ2GRP" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span>
 <h2>Dr. Squatch Natural Bar Soap 5-Pack</h2>
 <p class="who"><b>Who it's for:</b> Men who like natural soaps</p>
 <p>Dr. Squatch&#x27;s natural bar soaps come in rugged, woodsy scents guys actually like. A 5-pack he&#x27;ll work through all winter.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0CDQJ2GRP?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Dr. Squatch Natural Bar Soap 5-Pack on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0CDQJ2GRP?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Dr. Squatch Natural Bar Soap 5-Pack (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-10"><span class="pk-a" id="pick-B07SH9BCC9" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="8" y="22" width="64" height="30" rx="14" fill="#f3ebe2" /><rect x="60" y="26" width="14" height="22" rx="4" fill="#5a3650" /><path d="M34 48 L50 48 L52 92 L38 92 Z" fill="#1b0e17"/><circle cx="44" cy="36" r="4" fill="#fc3a27"/><path d="M82 28 L92 24" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M82 38 L94 38" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M82 48 L92 52" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Harry&#x27;s Original Shaving Kit</h2>
 <p class="who"><b>Who it's for:</b> Men who want a simple razor kit</p>
 <p>Harry&#x27;s Original Shaving Kit with a weighted razor handle, five German-engineered blade refills and shave gel. A perfect stocking stuffer.</p>
 <p class="catch"><b>The catch:</b> Good shave, but you&#x27;ll keep buying blade refills.</p>
-<a class="btn" href="https://www.amazon.com/dp/B07SH9BCC9?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Harry&#x27;s Original Shaving Kit on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B07SH9BCC9?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Harry&#x27;s Original Shaving Kit (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

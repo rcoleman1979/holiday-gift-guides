@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,39 +501,39 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Coffee lovers who want to learn real espresso at home</p>
 <p>A built-in grinder, precise temperature control and a steam wand make cafe-quality espresso at home. It&#x27;s the classic gift for aspiring home baristas.</p>
 <p class="catch"><b>The catch:</b> Café drinks at home, but there&#x27;s a real learning curve to dialing in shots.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B00CH9QWOU?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Breville Barista Express Espresso Machine on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/k4qdr0" rel="nofollow sponsored noopener" target="_blank" aria-label="View Breville Barista Express Espresso Machine on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B00CH9QWOU?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Breville Barista Express Espresso Machine (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/k4qdr0" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Breville Barista Express Espresso Machine (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-home-kitchen" id="pick-2"><span class="pk-a" id="pick-B0H31SYSWZ" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M62 42 H72 A13 13 0 0 1 72 70 H62 V63 H72 A6 6 0 0 0 72 49 H62 Z" fill="#f3ebe2"/><rect x="20" y="34" width="46" height="50" rx="9" fill="#f3ebe2" /><rect x="20" y="34" width="46" height="12" rx="6" fill="#d9cbb8" /><path d="M34 24 Q29 18 34 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M48 24 Q43 18 48 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>De&#x27;Longhi Magnifica Duo Automatic Espresso</h2>
 <p class="who"><b>Who it's for:</b> Coffee drinkers who want espresso at the push of a button</p>
 <p>A fully automatic machine that grinds, brews and froths with the press of a button. Perfect for latte lovers who want great coffee with zero fuss.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0H31SYSWZ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View De&#x27;Longhi Magnifica Duo Automatic Espresso on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/enW7L1" rel="nofollow sponsored noopener" target="_blank" aria-label="View De&#x27;Longhi Magnifica Duo Automatic Espresso on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0H31SYSWZ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: De&#x27;Longhi Magnifica Duo Automatic Espresso (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/enW7L1" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: De&#x27;Longhi Magnifica Duo Automatic Espresso (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-home-kitchen" id="pick-3"><span class="pk-a" id="pick-B0D45PK5V4" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M62 42 H72 A13 13 0 0 1 72 70 H62 V63 H72 A6 6 0 0 0 72 49 H62 Z" fill="#f3ebe2"/><rect x="20" y="34" width="46" height="50" rx="9" fill="#f3ebe2" /><rect x="20" y="34" width="46" height="12" rx="6" fill="#d9cbb8" /><path d="M34 24 Q29 18 34 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M48 24 Q43 18 48 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Ninja Luxe Café Premier 3-in-1 Espresso</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants espresso and drip coffee in one machine</p>
 <p>Espresso, drip coffee and cold brew in one machine with a built-in grinder and guided dosing. A versatile pick for households that drink it every way.</p>
 <p class="catch"><b>The catch:</b> Very guided, but it&#x27;s big and takes up a lot of counter space.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0D45PK5V4?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Ninja Luxe Café Premier 3-in-1 Espresso on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/aNXdMN" rel="nofollow sponsored noopener" target="_blank" aria-label="View Ninja Luxe Café Premier 3-in-1 Espresso on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0D45PK5V4?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Ninja Luxe Café Premier 3-in-1 Espresso (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/aNXdMN" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Ninja Luxe Café Premier 3-in-1 Espresso (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-home-kitchen" id="pick-4"><span class="pk-a" id="pick-B0CFFSNQNT" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M62 42 H72 A13 13 0 0 1 72 70 H62 V63 H72 A6 6 0 0 0 72 49 H62 Z" fill="#f3ebe2"/><rect x="20" y="34" width="46" height="50" rx="9" fill="#f3ebe2" /><rect x="20" y="34" width="46" height="12" rx="6" fill="#d9cbb8" /><path d="M34 24 Q29 18 34 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M48 24 Q43 18 48 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Nespresso Vertuo Next by Breville</h2>
 <p class="who"><b>Who it's for:</b> Coffee drinkers who want café drinks with zero fuss</p>
 <p>Brews barista-style coffee and espresso from pods with one touch. A sleek, easy gift for busy mornings and small kitchens.</p>
 <p class="catch"><b>The catch:</b> Super easy, but it only takes Vertuo pods you&#x27;ll keep buying.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0CFFSNQNT?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Nespresso Vertuo Next by Breville on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/AgN6vK" rel="nofollow sponsored noopener" target="_blank" aria-label="View Nespresso Vertuo Next by Breville on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0CFFSNQNT?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Nespresso Vertuo Next by Breville (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/AgN6vK" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Nespresso Vertuo Next by Breville (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-home-kitchen" id="pick-5"><span class="pk-a" id="pick-B0BW272XCV" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M62 42 H72 A13 13 0 0 1 72 70 H62 V63 H72 A6 6 0 0 0 72 49 H62 Z" fill="#f3ebe2"/><rect x="20" y="34" width="46" height="50" rx="9" fill="#f3ebe2" /><rect x="20" y="34" width="46" height="12" rx="6" fill="#d9cbb8" /><path d="M34 24 Q29 18 34 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M48 24 Q43 18 48 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Baratza Encore ESP Coffee Grinder</h2>
 <p class="who"><b>Who it's for:</b> Home baristas who want fresh-ground coffee</p>
 <p>A reliable burr grinder tuned for espresso and still great for drip and pour-over. Fresh-ground beans are the biggest upgrade any coffee lover can make.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0BW272XCV?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Baratza Encore ESP Coffee Grinder on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0BW272XCV?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Baratza Encore ESP Coffee Grinder (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-6"><span class="pk-a" id="pick-B0BF7DXLBF" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="12" width="28" height="12" rx="5" fill="#b8210f" /><rect x="18" y="22" width="64" height="64" rx="14" fill="#f3ebe2" /><rect x="28" y="36" width="44" height="28" rx="7" fill="#1b0e17" /><circle cx="36" cy="76" r="4" fill="#fc3a27"/><circle cx="50" cy="76" r="4" fill="#d9cbb8"/><circle cx="64" cy="76" r="4" fill="#d9cbb8"/></svg></span>
 <h2>Fellow Stagg EKG Pro Electric Kettle</h2>
 <p class="who"><b>Who it's for:</b> Pour-over fans who want exact water temperature</p>
 <p>A precise gooseneck kettle with exact temperature control and a brew timer. It&#x27;s a beautiful, must-have tool for pour-over and tea fans.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0BF7DXLBF?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Fellow Stagg EKG Pro Electric Kettle on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0BF7DXLBF?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Fellow Stagg EKG Pro Electric Kettle (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

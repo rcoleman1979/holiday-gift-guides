@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,67 +501,67 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Anyone who styles their hair every day and wants one tool</p>
 <p>Dyson&#x27;s famous multi-styler curls, smooths and dries without extreme heat, and it now connects to an app for personalized settings. The ultimate splurge for hair lovers.</p>
 <p class="catch"><b>The catch:</b> Salon-style results, but mastering the attachments takes practice.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DQVKSHGN?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Dyson Airwrap i.d. Multi-Styler on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/ZVAW7K" rel="nofollow sponsored noopener" target="_blank" aria-label="View Dyson Airwrap i.d. Multi-Styler on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DQVKSHGN?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Dyson Airwrap i.d. Multi-Styler (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/ZVAW7K" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Dyson Airwrap i.d. Multi-Styler (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-beauty" id="pick-2"><span class="pk-a" id="pick-B01LSUQSB0" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="8" y="22" width="64" height="30" rx="14" fill="#f3ebe2" /><rect x="60" y="26" width="14" height="22" rx="4" fill="#5a3650" /><path d="M34 48 L50 48 L52 92 L38 92 Z" fill="#1b0e17"/><circle cx="44" cy="36" r="4" fill="#fc3a27"/><path d="M82 28 L92 24" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M82 38 L94 38" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M82 48 L92 52" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Revlon One-Step Volumizer Hair Dryer</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants a salon-style blowout at home</p>
 <p>The cult-favorite hot air brush that gives a salon-style blowout in one step. Amazing results for a fraction of high-end stylers.</p>
 <p class="catch"><b>The catch:</b> Dries and volumizes at once, but it&#x27;s bulky and heats up a lot.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B01LSUQSB0?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Revlon One-Step Volumizer Hair Dryer on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/X4eB7G" rel="nofollow sponsored noopener" target="_blank" aria-label="View Revlon One-Step Volumizer Hair Dryer on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B01LSUQSB0?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Revlon One-Step Volumizer Hair Dryer (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/X4eB7G" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Revlon One-Step Volumizer Hair Dryer (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-beauty" id="pick-3"><span class="pk-a" id="pick-B00TTD9BRC" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span>
 <h2>CeraVe Moisturizing Cream (19 oz)</h2>
 <p class="who"><b>Who it's for:</b> Anyone with dry skin, it&#x27;s a gentle everyday cream</p>
 <p>A dermatologist-loved rich moisturizer with ceramides and hyaluronic acid for face and body. A big tub that lasts all winter.</p>
 <p class="catch"><b>The catch:</b> Gentle and effective, but it&#x27;s thick and can feel heavy on oily skin.</p>
-<a class="btn" href="https://www.amazon.com/dp/B00TTD9BRC?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View CeraVe Moisturizing Cream (19 oz) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B00TTD9BRC?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: CeraVe Moisturizing Cream (19 oz) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-4"><span class="pk-a" id="pick-B0F7ZJQP4K" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span>
 <h2>LANEIGE Water Sleeping Mask</h2>
 <p class="who"><b>Who it's for:</b> Anyone whose skin feels dry or dull</p>
 <p>A K-beauty overnight mask that wakes up skin looking plump, hydrated and glowy. An easy self-care upgrade for the nighttime routine.</p>
 <p class="catch"><b>The catch:</b> Hydrating overnight, but the fragrance may bother sensitive skin.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0F7ZJQP4K?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LANEIGE Water Sleeping Mask on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0F7ZJQP4K?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LANEIGE Water Sleeping Mask (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-5"><span class="pk-a" id="pick-B09X3HB2BR" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="38" y="16" width="24" height="16" rx="5" fill="#fc3a27" /><rect x="44" y="30" width="12" height="12" rx="0" fill="#1b0e17" /><rect x="22" y="40" width="56" height="48" rx="12" fill="#f3ebe2" /><rect x="32" y="54" width="36" height="18" rx="4" fill="#5a3650" /><circle cx="50" cy="63" r="3.5" fill="#f0c46e"/></svg></span>
 <h2>Sol de Janeiro Cheirosa Perfume Mist</h2>
 <p class="who"><b>Who it's for:</b> Anyone who loves a warm, sweet scent</p>
 <p>Sol de Janeiro&#x27;s viral hair and body perfume mist with a warm, irresistible scent. A gift she&#x27;ll reach for every single day.</p>
 <p class="catch"><b>The catch:</b> Smells delicious, but body mists don&#x27;t last as long as perfume.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09X3HB2BR?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Sol de Janeiro Cheirosa Perfume Mist on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09X3HB2BR?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Sol de Janeiro Cheirosa Perfume Mist (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-6"><span class="pk-a" id="pick-B0GHSXYY3Z" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span>
 <h2>Olaplex No.3PLUS Hair Repair Treatment</h2>
 <p class="who"><b>Who it's for:</b> Anyone with dry, damaged or colored hair</p>
 <p>A bond-building pre-shampoo treatment that helps repair damaged, color-treated or heat-styled hair. Salon-level care at home.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0GHSXYY3Z?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Olaplex No.3PLUS Hair Repair Treatment on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0GHSXYY3Z?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Olaplex No.3PLUS Hair Repair Treatment (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-7"><span class="pk-a" id="pick-B09FYHDW6P" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>Summer Fridays Lip Butter Balm</h2>
 <p class="who"><b>Who it's for:</b> Lip balm lovers who want a little tint and shine</p>
 <p>The viral lip butter balm with a buttery, glossy finish and a sweet scent. A perfect stocking stuffer for any beauty fan.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09FYHDW6P?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Summer Fridays Lip Butter Balm on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09FYHDW6P?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Summer Fridays Lip Butter Balm (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-8"><span class="pk-a" id="pick-B09XMYFTB7" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span>
 <h2>e.l.f. Power Grip Primer</h2>
 <p class="who"><b>Who it's for:</b> Makeup wearers who want makeup to last longer</p>
 <p>A cult-favorite gel primer that grips makeup so it lasts all day, at a tiny price. A beauty-bag essential.</p>
 <p class="catch"><b>The catch:</b> Makeup grips well, but the tacky feel isn&#x27;t for everyone.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09XMYFTB7?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View e.l.f. Power Grip Primer on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09XMYFTB7?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: e.l.f. Power Grip Primer (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-9"><span class="pk-a" id="pick-B01M4MCUAF" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span>
 <h2>TruSkin Vitamin C Face Serum</h2>
 <p class="who"><b>Who it's for:</b> Skincare beginners who want a simple vitamin C serum</p>
 <p>A best-selling vitamin C serum with hyaluronic acid for brighter, more even-looking skin. Huge results for a small price.</p>
 <p class="catch"><b>The catch:</b> Popular brightening pick, but vitamin C can tingle on sensitive skin.</p>
-<a class="btn" href="https://www.amazon.com/dp/B01M4MCUAF?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View TruSkin Vitamin C Face Serum on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B01M4MCUAF?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: TruSkin Vitamin C Face Serum (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-10"><span class="pk-a" id="pick-B0DSGJCS47" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>Shark CryoGlow LED Face Mask</h2>
 <p class="who"><b>Who it's for:</b> Skincare fans curious about at-home LED masks</p>
 <p>An at-home red light therapy mask with cooling under-eye pads for a spa moment every day. A luxe wellness gift she won&#x27;t buy herself.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0DSGJCS47?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Shark CryoGlow LED Face Mask on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0DSGJCS47?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Shark CryoGlow LED Face Mask (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

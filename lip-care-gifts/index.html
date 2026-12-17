@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,63 +501,63 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Anyone with dry lips</p>
 <p>LANEIGE&#x27;s Lip Sleeping Mask is the cult K-beauty overnight lip treatment with berry-fruit extracts, vitamin C and antioxidants that leaves lips soft, smooth and supple by morning. The lip product with a fan club for a reason, and an easy gift anyone will use.</p>
 <p class="catch"><b>The catch:</b> Works overnight, but the tiny spatula that comes with the jar is easy to lose.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09HN81KVR?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LANEIGE Lip Sleeping Mask on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09HN81KVR?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LANEIGE Lip Sleeping Mask (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-2"><span class="pk-a" id="pick-B08D3FXF64" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>Tatcha Kissu Lip Mask</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants a luxe lip treat</p>
 <p>Tatcha&#x27;s Kissu Lip Mask is a rich, cushiony overnight balm with Japanese peach and camellia oil that visibly plumps and softens lips while you sleep. A luxe little splurge in a gift-ready tube.</p>
-<a class="btn" href="https://www.amazon.com/dp/B08D3FXF64?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Tatcha Kissu Lip Mask on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B08D3FXF64?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Tatcha Kissu Lip Mask (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-3"><span class="pk-a" id="pick-B0B1TWQG7Q" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>Clarins Lip Comfort Oil</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants glossy, cared-for lips</p>
 <p>Clarins Lip Comfort Oil is the high-shine lip oil that hydrates and plumps with plant oils, with the glossy finish of a gloss and none of the stickiness. A French-pharmacy classic for lip oil lovers.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0B1TWQG7Q?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Clarins Lip Comfort Oil on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0B1TWQG7Q?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Clarins Lip Comfort Oil (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-4"><span class="pk-a" id="pick-B000Z605H2" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>Too Faced Lip Injection Plumping Gloss</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants fuller-looking lips</p>
 <p>Too Faced&#x27;s Lip Injection is the original tingly plumping gloss that hydrates and gives lips a fuller-looking, glossy pout in minutes. A fun pick for anyone who loves a plumped-up look.</p>
 <p class="catch"><b>The catch:</b> Noticeable plump, but the tingle is strong for sensitive lips.</p>
-<a class="btn" href="https://www.amazon.com/dp/B000Z605H2?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Too Faced Lip Injection Plumping Gloss on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B000Z605H2?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Too Faced Lip Injection Plumping Gloss (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-5"><span class="pk-a" id="pick-B0DTYWQ359" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>medicube PDRN Lip Sleeping Mask</h2>
 <p class="who"><b>Who it's for:</b> medicube fans with dry lips</p>
 <p>medicube&#x27;s PDRN Lip Sleeping Mask brings the brand&#x27;s viral salmon-DNA PDRN skincare to lips, a creamy overnight balm for lasting moisture and a smooth morning pout. A K-beauty pick for Medicube fans.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0DTYWQ359?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View medicube PDRN Lip Sleeping Mask on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0DTYWQ359?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: medicube PDRN Lip Sleeping Mask (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-6"><span class="pk-a" id="pick-B0032RMX3U" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>Clinique Almost Lipstick in Black Honey</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants a sheer, flattering lip color</p>
 <p>Clinique&#x27;s Almost Lipstick in Black Honey is the cult sheer berry tint that looks flattering on almost everyone, with the comfort of a balm. A timeless, easy-to-wear classic.</p>
 <p class="catch"><b>The catch:</b> Flattering sheer berry, but the color is subtle, not bold.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0032RMX3U?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Clinique Almost Lipstick in Black Honey on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0032RMX3U?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Clinique Almost Lipstick in Black Honey (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-7"><span class="pk-a" id="pick-B072N2P2KZ" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>Sara Happ Pink Grapefruit Lip Scrub</h2>
 <p class="who"><b>Who it's for:</b> Anyone with flaky lips</p>
 <p>Sara Happ&#x27;s Pink Grapefruit Lip Scrub is a vegan sugar exfoliator that buffs away dry, flaky skin so balms and lipsticks glide on smoothly. A sweet-smelling first step in any lip routine.</p>
-<a class="btn" href="https://www.amazon.com/dp/B072N2P2KZ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Sara Happ Pink Grapefruit Lip Scrub on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B072N2P2KZ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Sara Happ Pink Grapefruit Lip Scrub (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-8"><span class="pk-a" id="pick-B07CG7JCT8" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>NOONI Korean Lip Oil (Appleberry)</h2>
 <p class="who"><b>Who it's for:</b> Anyone who likes a fruity, glossy lip oil</p>
 <p>NOONI&#x27;s Korean Lip Oil in Appleberry is a pH color-changing plumping lip oil that adapts to a personal pink-berry tint with a juicy, non-sticky shine. A tens-of-thousands-of-reviews K-beauty favorite.</p>
-<a class="btn" href="https://www.amazon.com/dp/B07CG7JCT8?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View NOONI Korean Lip Oil (Appleberry) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B07CG7JCT8?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: NOONI Korean Lip Oil (Appleberry) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-9"><span class="pk-a" id="pick-B0CL8W1HZQ" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>e.l.f. Glow Reviver Tinted Lip Oil</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants a tinted lip oil on a budget</p>
 <p>e.l.f.&#x27;s Glow Reviver Lip Oil is a tinted, hydrating lip oil with a glossy, non-sticky finish at a tiny price. An easy little add-on gift for any beauty lover.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0CL8W1HZQ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View e.l.f. Glow Reviver Tinted Lip Oil on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0CL8W1HZQ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: e.l.f. Glow Reviver Tinted Lip Oil (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-10"><span class="pk-a" id="pick-B078JD3TFP" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>Burt&#x27;s Bees Overnight Lip Treatment</h2>
 <p class="who"><b>Who it's for:</b> Anyone with dry lips who wants an overnight fix</p>
 <p>Burt&#x27;s Bees Original Overnight Intensive Lip Treatment is a thick, nourishing balm with shea and cocoa butter that works while you sleep. A budget-friendly nighttime fix for dry, chapped lips.</p>
-<a class="btn" href="https://www.amazon.com/dp/B078JD3TFP?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Burt&#x27;s Bees Overnight Lip Treatment on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B078JD3TFP?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Burt&#x27;s Bees Overnight Lip Treatment (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

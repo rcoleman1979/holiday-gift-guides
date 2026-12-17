@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,65 +501,65 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 
 <p>This Amazon-exclusive Transformers Heroic Optimus Prime is an 11-inch Cyber Commander Series figure that converts from robot to the classic red and blue truck in six steps. The listing recommends it for ages 6 and up.</p>
 <p class="catch"><b>The catch:</b> It&#x27;s one figure; other Cyber Commander figures for battles are sold separately.</p>
-<a class="btn" href="https://www.amazon.com/dp/B077YYP739?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Transformers Heroic Optimus Prime Action Figure (Timeless Large-Scale Figure) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B077YYP739?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Transformers Heroic Optimus Prime Action Figure (Timeless Large-Scale Figure) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-kids" id="pick-2"><span class="pk-a" id="pick-B00TPMDNSU" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>Play-Doh Starter Set 9-Piece Kit with Storage Tote &amp; 4 Cans</h2>
 
 <p>The Play-Doh Starter Set packs a reusable vinyl storage tote, nine tools for cutting, stamping and rolling, and four 2-ounce cans in blue, green, red and yellow. It&#x27;s listed for ages 3 and up; the compound is made primarily of flour, salt and water and contains wheat. Presentation may vary.</p>
 <p class="catch"><b>The catch:</b> Classic fun, but Play-Doh dries out if left uncovered.</p>
-<a class="btn" href="https://www.amazon.com/dp/B00TPMDNSU?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Play-Doh Starter Set 9-Piece Kit with Storage Tote &amp; 4 Cans on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B00TPMDNSU?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Play-Doh Starter Set 9-Piece Kit with Storage Tote &amp; 4 Cans (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-kids" id="pick-3"><span class="pk-a" id="pick-B0084JUNVU" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="38" r="26" fill="#f0c46e"/><rect x="40" y="58" width="20" height="14" rx="4" fill="#f3ebe2" /><rect x="43" y="72" width="14" height="10" rx="3" fill="#1b0e17" /><path d="M42 22 Q50 14 58 22" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Crayola Light Up Tracing Pad, Pink</h2>
 
 <p>Crayola&#x27;s Light Up Tracing Pad in pink is a portable light box with LED illumination for tracing. The set includes the pad, 12 short colored pencils, 10 tracing sheets, 10 blank sheets and a graphite pencil (3 AA batteries sold separately). The listing recommends it for ages 6 and up.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0084JUNVU?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Crayola Light Up Tracing Pad, Pink on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0084JUNVU?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Crayola Light Up Tracing Pad, Pink (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-kids" id="pick-4"><span class="pk-a" id="pick-B08W5DGL1V" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>PAW Patrol Mighty Lookout Tower Playset with 4 Figures &amp; Toy Car</h2>
 
 <p>This Mighty Lookout Tower stands about 2 3/4 feet tall, with a working telescope, lights and sounds, an elevator and a zipline. It includes a Mighty Pups vehicle plus Chase, Marshall, Rubble and Skye figures. The listing recommends it for ages 3 to 9.</p>
-<a class="btn" href="https://www.amazon.com/dp/B08W5DGL1V?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View PAW Patrol Mighty Lookout Tower Playset with 4 Figures &amp; Toy Car on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B08W5DGL1V?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: PAW Patrol Mighty Lookout Tower Playset with 4 Figures &amp; Toy Car (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-kids" id="pick-5"><span class="pk-a" id="pick-B0BRTBLJN3" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>Monster Jam Grave Digger Trax All-Terrain RC Truck, 1:15 Scale</h2>
 
 <p>Grave Digger Trax is a 1:15 scale Monster Jam RC truck with tank treads made for land, snow, mud and water, plus a 2.4 GHz dual-joystick remote. A USB charge is rated for up to 20 minutes of run time (2 AAA batteries for the remote are sold separately). The listing recommends it for ages 4 to 14.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0BRTBLJN3?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Monster Jam Grave Digger Trax All-Terrain RC Truck, 1:15 Scale on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0BRTBLJN3?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Monster Jam Grave Digger Trax All-Terrain RC Truck, 1:15 Scale (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-kids" id="pick-6"><span class="pk-a" id="pick-B01B1V10KA" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="42" y="22" width="16" height="22" rx="5" fill="#1b0e17" /><path d="M50 6 C60 6 62 24 50 24 C38 24 40 6 50 6 Z" fill="#fc3a27"/><rect x="30" y="42" width="40" height="46" rx="10" fill="#f3ebe2" /><rect x="38" y="58" width="24" height="16" rx="3" fill="#5a3650" /></svg></span>
 <h2>Melissa &amp; Doug Wooden Scoop &amp; Serve Ice Cream Counter</h2>
 
 <p>Melissa &amp; Doug&#x27;s Scoop &amp; Serve Ice Cream Counter is a wooden pretend-play shop with 28 accessories, including scoops, toppings, a scooper and a counter that also stores the set. The listing recommends it for ages 3 to 6.</p>
-<a class="btn" href="https://www.amazon.com/dp/B01B1V10KA?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Melissa &amp; Doug Wooden Scoop &amp; Serve Ice Cream Counter on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B01B1V10KA?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Melissa &amp; Doug Wooden Scoop &amp; Serve Ice Cream Counter (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-kids" id="pick-7"><span class="pk-a" id="pick-B0CSJQHF6W" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>Bitzee Disney Interactive Toy &amp; Digital Pet</h2>
 
 <p>Bitzee is a screen-in-hand digital pet that responds to swipes, tilts and taps, with 30 Disney and Pixar characters to unlock, including Mickey, Minnie and favorites from Frozen, Moana, The Lion King and more. Three AA batteries are included. The listing recommends it for ages 5 and up, and notes that it produces flashes that may trigger seizures in people with photosensitive epilepsy.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0CSJQHF6W?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Bitzee Disney Interactive Toy &amp; Digital Pet on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0CSJQHF6W?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Bitzee Disney Interactive Toy &amp; Digital Pet (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-kids" id="pick-8"><span class="pk-a" id="pick-B0CCYMV1T1" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>Gotrax KS1 Kids Kick Scooter (3 Wheels)</h2>
 
 <p>The Gotrax KS1 is a 3-wheel kids kick scooter with LED wheels, lean-to-steer turning and handlebars that adjust to three heights (33.7, 31.9 and 29.9 inches). It weighs 5.1 pounds and the stem pops off with a red button for carrying. The listing recommends it for ages 2 and up.</p>
 <p class="catch"><b>The catch:</b> Made for little kids, so they&#x27;ll outgrow it once they&#x27;re ready for a two-wheel scooter.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0CCYMV1T1?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Gotrax KS1 Kids Kick Scooter (3 Wheels) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0CCYMV1T1?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Gotrax KS1 Kids Kick Scooter (3 Wheels) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-kids" id="pick-9"><span class="pk-a" id="pick-B01BMW645O" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>Hot Wheels Toy Cars &amp; Trucks 20-Pack (1:64 Scale)</h2>
 
 <p>This Hot Wheels 20-pack is an instant set of 1:64 scale cars and trucks with mixed styling and decos. Styles may vary. The listing recommends it for ages 3 and up.</p>
 <p class="catch"><b>The catch:</b> Great value, but tiny cars end up underfoot.</p>
-<a class="btn" href="https://www.amazon.com/dp/B01BMW645O?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Hot Wheels Toy Cars &amp; Trucks 20-Pack (1:64 Scale) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B01BMW645O?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Hot Wheels Toy Cars &amp; Trucks 20-Pack (1:64 Scale) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-kids" id="pick-10"><span class="pk-a" id="pick-B086JQQHPK" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="18" y="10" width="64" height="80" rx="6" fill="#f3ebe2" /><rect x="18" y="10" width="12" height="80" rx="5" fill="#fc3a27" /><rect x="40" y="28" width="32" height="6" rx="2" fill="#1b0e17" /><rect x="40" y="42" width="24" height="4" rx="2" fill="#5a3650" /><rect x="40" y="52" width="28" height="4" rx="2" fill="#5a3650" /></svg></span>
 <h2>3Doodler Start+ Essentials 3D Pen Set for Kids</h2>
 
 <p>The 3Doodler Start+ Essentials set is a 3D pen for kids that draws with Start plastic filaments. Unlike a regular 3D printing pen, the nozzle and plastic aren&#x27;t hot to the touch. The listing recommends it for ages 6 and up.</p>
 <p class="catch"><b>The catch:</b> Only works with 3Doodler&#x27;s own Start plastic, so refills mean buying that brand.</p>
-<a class="btn" href="https://www.amazon.com/dp/B086JQQHPK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View 3Doodler Start+ Essentials 3D Pen Set for Kids on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B086JQQHPK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: 3Doodler Start+ Essentials 3D Pen Set for Kids (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

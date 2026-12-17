@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,61 +501,61 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Anyone starting a first cordless tool kit</p>
 <p>DeWalt&#x27;s best-known starter combo pairs a drill driver with a 1/4-inch impact driver rated up to 1,400 in-lbs of torque. Both tools are compact for tight spots and have LED work lights with a 20-second delay, and the impact driver takes bits one-handed.</p>
 <p class="catch"><b>The catch:</b> Reliable pair, but the included batteries are small for long jobs.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B00IJ0ALYS?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View DEWALT 20V MAX Cordless Drill and Impact Driver Combo Kit (DCK240C2) on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/DWNxv5" rel="nofollow sponsored noopener" target="_blank" aria-label="View DEWALT 20V MAX Cordless Drill and Impact Driver Combo Kit (DCK240C2) on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B00IJ0ALYS?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: DEWALT 20V MAX Cordless Drill and Impact Driver Combo Kit (DCK240C2) (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/DWNxv5" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: DEWALT 20V MAX Cordless Drill and Impact Driver Combo Kit (DCK240C2) (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-for-him" id="pick-2"><span class="pk-a" id="pick-B07JND2WZ9" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>Milwaukee M18 Compact Brushless 2-Tool Combo Kit, Drill Driver/Impact Driver (2892-22CT)</h2>
 <p class="who"><b>Who it's for:</b> DIYers who want to build into the M18 battery system</p>
 <p>A compact brushless drill driver and impact driver with two M18 batteries, built for overhead work and tight spaces. The batteries fit the whole M18 system, which Milwaukee lists at more than 175 tools, so it&#x27;s an easy one to build on later.</p>
-<a class="btn" href="https://www.amazon.com/dp/B07JND2WZ9?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Milwaukee M18 Compact Brushless 2-Tool Combo Kit, Drill Driver/Impact Driver (2892-22CT) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B07JND2WZ9?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Milwaukee M18 Compact Brushless 2-Tool Combo Kit, Drill Driver/Impact Driver (2892-22CT) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-3"><span class="pk-a" id="pick-B07KKH3TY5" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="8" width="44" height="84" rx="10" fill="#f3ebe2" /><polygon points="56,20 38,54 49,54 44,80 64,44 52,44" fill="#fc3a27"/></svg></span>
 <h2>CRAFTSMAN V20 Power Tool Combo Kit, 7-Tool Cordless Set with 2 Batteries and Charger (CMCK700D2)</h2>
 <p class="who"><b>Who it's for:</b> Anyone setting up a garage or first workshop</p>
 <p>Seven V20 tools in one kit: a 1/2-inch two-speed drill, an impact driver rated at 1,460 in-lbs, a reciprocating saw, a 6-1/2-inch circular saw and more, plus two batteries and a charger. A good pick for someone setting up a garage or first workshop.</p>
-<a class="btn" href="https://www.amazon.com/dp/B07KKH3TY5?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View CRAFTSMAN V20 Power Tool Combo Kit, 7-Tool Cordless Set with 2 Batteries and Charger (CMCK700D2) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B07KKH3TY5?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: CRAFTSMAN V20 Power Tool Combo Kit, 7-Tool Cordless Set with 2 Batteries and Charger (CMCK700D2) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-4"><span class="pk-a" id="pick-B00C625KVE" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>BLACK+DECKER 20V MAX 68-Piece Cordless Drill and Home Tool Project Kit (LDX120PK)</h2>
 <p class="who"><b>Who it's for:</b> New homeowners and first apartments</p>
 <p>A 20V MAX drill with an 11-position clutch plus 66 hand tools and accessories in a carrying bag. It covers hanging shelves, assembling furniture and small fixes, and Black+Decker says the battery holds a charge for up to 18 months between uses.</p>
-<a class="btn" href="https://www.amazon.com/dp/B00C625KVE?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View BLACK+DECKER 20V MAX 68-Piece Cordless Drill and Home Tool Project Kit (LDX120PK) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B00C625KVE?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: BLACK+DECKER 20V MAX 68-Piece Cordless Drill and Home Tool Project Kit (LDX120PK) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-5"><span class="pk-a" id="pick-B0B9T821KC" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>DEWALT 20V MAX XR Cordless Impact Wrench Kit (DCF900P1)</h2>
 <p class="who"><b>Who it's for:</b> Anyone who rotates tires or works on cars and heavy bolts</p>
 <p>A brushless high-torque impact wrench rated at 1,030 ft-lbs of fastening torque and 1,400 ft-lbs of breakaway torque, with four speed modes and an LED light. The kit includes a 20V MAX 5.0Ah battery, a charger and a kit bag, which suits anyone who works on cars or heavy bolts.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0B9T821KC?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View DEWALT 20V MAX XR Cordless Impact Wrench Kit (DCF900P1) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0B9T821KC?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: DEWALT 20V MAX XR Cordless Impact Wrench Kit (DCF900P1) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-6"><span class="pk-a" id="pick-B0GR1K5HK1" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>DEWALT 20V MAX 3-Tool Brushless Power Tool Set (DCD777 Drill, DCF787 Impact Driver, DCS356 Oscillating Tool)</h2>
 <p class="who"><b>Who it's for:</b> DeWalt fans who want cutting and sanding too</p>
 <p>Three brushless DeWalt tools: a 1/2-inch drill driver, a compact 1/4-inch impact driver rated at 1,500 in-lbs and a 3-speed oscillating multi-tool for cutting and sanding. It comes with three 20V MAX 2Ah batteries and a charger, and DeWalt backs it with a 3-year limited warranty.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0GR1K5HK1?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View DEWALT 20V MAX 3-Tool Brushless Power Tool Set (DCD777 Drill, DCF787 Impact Driver, DCS356 Oscillating Tool) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0GR1K5HK1?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: DEWALT 20V MAX 3-Tool Brushless Power Tool Set (DCD777 Drill, DCF787 Impact Driver, DCS356 Oscillating Tool) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-7"><span class="pk-a" id="pick-B005GT0IWK" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>BOSCH 12V Max Cordless 2-Tool Combo Kit, Drill/Driver &amp; Impact Driver</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants a lighter drill for overhead work</p>
 <p>Bosch&#x27;s lightweight 12V pair: the PS31 3/8-inch drill driver and the PS41 impact driver with three LED lights around the head. Two 2.0Ah batteries, a 30-minute charger and a soft case are included, and the small size makes overhead work easier.</p>
-<a class="btn" href="https://www.amazon.com/dp/B005GT0IWK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View BOSCH 12V Max Cordless 2-Tool Combo Kit, Drill/Driver &amp; Impact Driver on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B005GT0IWK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: BOSCH 12V Max Cordless 2-Tool Combo Kit, Drill/Driver &amp; Impact Driver (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-8"><span class="pk-a" id="pick-B0BV17VLYG" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>DEWALT 20V MAX Impact Driver Kit, 1/4 Inch (DCF787D1)</h2>
 <p class="who"><b>Who it's for:</b> DeWalt users who want a compact impact driver</p>
 <p>A compact brushless 1/4-inch impact driver for driving long screws and lag bolts, with an LED light that stays on 20 seconds after the trigger. The kit includes a 2Ah battery, a charger and a belt hook.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0BV17VLYG?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View DEWALT 20V MAX Impact Driver Kit, 1/4 Inch (DCF787D1) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0BV17VLYG?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: DEWALT 20V MAX Impact Driver Kit, 1/4 Inch (DCF787D1) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-9"><span class="pk-a" id="pick-B003BEE12U" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>Bosch PS21-2A 12V Max Two-Speed Pocket Driver Kit</h2>
 <p class="who"><b>Who it's for:</b> Furniture assembly, cabinets and small electronics</p>
 <p>A pocket-size driver that weighs only 1.4 lbs but delivers up to 265 in-lbs of torque, with two speed settings and a 20+1 clutch for control. Great for electronics, cabinets and other hard-to-reach screws.</p>
-<a class="btn" href="https://www.amazon.com/dp/B003BEE12U?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Bosch PS21-2A 12V Max Two-Speed Pocket Driver Kit on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B003BEE12U?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Bosch PS21-2A 12V Max Two-Speed Pocket Driver Kit (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-10"><span class="pk-a" id="pick-B07ZK6PM4N" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>CRAFTSMAN 20V MAX Impact Driver Kit, 1/4 Inch, with Battery and Charger (CMCF800)</h2>
 <p class="who"><b>Who it's for:</b> Craftsman V20 users who drive lots of screws and lag bolts</p>
 <p>A 1/4-inch impact driver rated at 1,460 in-lbs of torque and up to 2,800 RPM, with a quick-release chuck for one-handed bit changes and an LED light. It comes with a V20 battery and charger, so it&#x27;s ready to use out of the box.</p>
-<a class="btn" href="https://www.amazon.com/dp/B07ZK6PM4N?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View CRAFTSMAN 20V MAX Impact Driver Kit, 1/4 Inch, with Battery and Charger (CMCF800) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B07ZK6PM4N?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: CRAFTSMAN 20V MAX Impact Driver Kit, 1/4 Inch, with Battery and Charger (CMCF800) (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

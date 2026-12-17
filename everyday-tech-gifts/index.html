@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,66 +501,66 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Anyone who wants music at the beach, shower or backyard</p>
 <p>The JBL Go 4 is a palm-size Bluetooth speaker with an IP67 waterproof and dustproof rating, a built-in loop for clipping it to a bag, and up to 7 hours of playtime plus up to 2 more with Playtime Boost. Pair two for stereo, or link other Auracast-enabled JBL speakers.</p>
 <p class="catch"><b>The catch:</b> Tiny and tough, but bass is thin and it&#x27;s mono, not stereo.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0CTNWBT1Z?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View JBL Go 4 Ultra-Portable Bluetooth Speaker, Black on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/X4eBky" rel="nofollow sponsored noopener" target="_blank" aria-label="View JBL Go 4 Ultra-Portable Bluetooth Speaker, Black on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0CTNWBT1Z?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: JBL Go 4 Ultra-Portable Bluetooth Speaker, Black (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/X4eBky" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: JBL Go 4 Ultra-Portable Bluetooth Speaker, Black (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-2"><span class="pk-a" id="pick-B0DXXYS4BJ" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M22 56 C20 8 80 8 78 56 L69 56 C70 20 30 20 31 56 Z" fill="#f3ebe2"/><rect x="16" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="64" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="20" y="56" width="10" height="20" rx="5" fill="#5a3650" /><rect x="70" y="56" width="10" height="20" rx="5" fill="#5a3650" /><path d="M24 80 C24 92 40 92 48 88" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="88" r="5" fill="#fc3a27"/></svg></span>
 <h2>Roku Streaming Stick HD with Voice Remote</h2>
 <p class="who"><b>Who it's for:</b> Anyone with an older TV or a guest room TV</p>
 <p>Roku&#x27;s Streaming Stick HD plugs into the back of the TV and can run on the TV&#x27;s own power, so there&#x27;s no extra wall outlet or cord. The voice remote powers the TV, controls volume and searches by voice, and it&#x27;s easy to pack for streaming on a hotel TV.</p>
 <p class="catch"><b>The catch:</b> Easy streaming, but it&#x27;s HD only, so 4K TVs won&#x27;t get full sharpness.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DXXYS4BJ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Roku Streaming Stick HD with Voice Remote on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/zzVdMx" rel="nofollow sponsored noopener" target="_blank" aria-label="View Roku Streaming Stick HD with Voice Remote on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DXXYS4BJ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Roku Streaming Stick HD with Voice Remote (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/zzVdMx" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Roku Streaming Stick HD with Voice Remote (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-3"><span class="pk-a" id="pick-B0B2MLRF93" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="8" width="44" height="84" rx="10" fill="#f3ebe2" /><polygon points="56,20 38,54 49,54 44,80 64,44 52,44" fill="#fc3a27"/></svg></span>
 <h2>Anker Nano 30W USB-C GaN Charger, Foldable</h2>
 <p class="who"><b>Who it's for:</b> Every phone owner who wants faster charging</p>
 <p>Anker&#x27;s Nano (511, Nano 3) packs 30W into a small GaN block with folding prongs, enough for earbuds, phones, tablets and even a MacBook Air. It supports full-speed charging for recent iPhones and Samsung Super Fast Charging (25W). Cable not included.</p>
 <p class="catch"><b>The catch:</b> Tiny and fast for phones, but too weak to charge most laptops quickly.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0B2MLRF93?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Anker Nano 30W USB-C GaN Charger, Foldable on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/WOko5O" rel="nofollow sponsored noopener" target="_blank" aria-label="View Anker Nano 30W USB-C GaN Charger, Foldable on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0B2MLRF93?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Anker Nano 30W USB-C GaN Charger, Foldable (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/WOko5O" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Anker Nano 30W USB-C GaN Charger, Foldable (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-4"><span class="pk-a" id="pick-B0DSFXSYLP" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="8" width="44" height="84" rx="10" fill="#f3ebe2" /><polygon points="56,20 38,54 49,54 44,80 64,44 52,44" fill="#fc3a27"/></svg></span>
 <h2>ANSODY 65W 25000mAh Power Bank with LED Display, Dark Gray <span class="own">I use this</span></h2>
 <p class="who"><b>Who it's for:</b> Anyone who works from a laptop on the go</p>
 <p>This is the power bank I carry myself. The ANSODY 25,000mAh pack has two USB-C ports and one USB-A, charges up to three devices at once, and can send up to 65W to a single device, so it handles a laptop as well as phones. The LED readout shows how much charge is left.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0DSFXSYLP?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View ANSODY 65W 25000mAh Power Bank with LED Display, Dark Gray on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0DSFXSYLP?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: ANSODY 65W 25000mAh Power Bank with LED Display, Dark Gray (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-5"><span class="pk-a" id="pick-B0D63657GY" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="6" width="28" height="88" rx="8" fill="#1b0e17" /><circle cx="50" cy="50" r="25" fill="#f3ebe2"/><circle cx="50" cy="50" r="18" fill="#1b0e17"/><path d="M50 50 L50 38" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><path d="M50 50 L59 55" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><rect x="72" y="44" width="5" height="10" rx="2" fill="#d9cbb8" /></svg></span>
 <h2>Life360 Tile Bluetooth Tracker, 1-Pack, Black</h2>
 <p class="who"><b>Who it's for:</b> Anyone who loses keys a lot, iPhone or Android</p>
 <p>Tile clips onto keys, bags or water bottles so you can ring it or find it on a map in the free app. Press the Tile to make a silenced phone ring, and it can discreetly send an SOS alert to family through Life360.</p>
 <p class="catch"><b>The catch:</b> Finds keys with a ring, but range is limited and some features need a subscription.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0D63657GY?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Life360 Tile Bluetooth Tracker, 1-Pack, Black on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/B5MLg0" rel="nofollow sponsored noopener" target="_blank" aria-label="View Life360 Tile Bluetooth Tracker, 1-Pack, Black on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0D63657GY?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Life360 Tile Bluetooth Tracker, 1-Pack, Black (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/B5MLg0" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Life360 Tile Bluetooth Tracker, 1-Pack, Black (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-6"><span class="pk-a" id="pick-B0BTYCRJSS" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M22 56 C20 8 80 8 78 56 L69 56 C70 20 30 20 31 56 Z" fill="#f3ebe2"/><rect x="16" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="64" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="20" y="56" width="10" height="20" rx="5" fill="#5a3650" /><rect x="70" y="56" width="10" height="20" rx="5" fill="#5a3650" /><path d="M24 80 C24 92 40 92 48 88" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="88" r="5" fill="#fc3a27"/></svg></span>
 <h2>soundcore by Anker P20i True Wireless Earbuds</h2>
 <p class="who"><b>Who it's for:</b> Teens, gym-goers and commuters</p>
 <p>soundcore&#x27;s P20i earbuds use 10mm drivers tuned for bass, get about 10 hours per charge (30 with the case) and have 22 EQ presets in the soundcore app. The small case has a lanyard so it can hang from a bag or keys.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0BTYCRJSS?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View soundcore by Anker P20i True Wireless Earbuds on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/oN9dMe" rel="nofollow sponsored noopener" target="_blank" aria-label="View soundcore by Anker P20i True Wireless Earbuds on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0BTYCRJSS?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: soundcore by Anker P20i True Wireless Earbuds (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/oN9dMe" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: soundcore by Anker P20i True Wireless Earbuds (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-7"><span class="pk-a" id="pick-B0CXDXP8VR" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="8" width="44" height="84" rx="10" fill="#f3ebe2" /><polygon points="56,20 38,54 49,54 44,80 64,44 52,44" fill="#fc3a27"/></svg></span>
 <h2>Anker Power Bank, 20,000mAh, Built-In USB-C Cable, Black</h2>
 <p class="who"><b>Who it's for:</b> Anyone who needs extra phone charges</p>
 <p>Anker&#x27;s 20,000mAh power bank has a built-in USB-C cable, so there&#x27;s no cord to forget. It shares 87W across three devices, with up to 65W to one, and Anker lists it as approved for airline travel.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0CXDXP8VR?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Anker Power Bank, 20,000mAh, Built-In USB-C Cable, Black on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/MKLeZ3" rel="nofollow sponsored noopener" target="_blank" aria-label="View Anker Power Bank, 20,000mAh, Built-In USB-C Cable, Black on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0CXDXP8VR?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Anker Power Bank, 20,000mAh, Built-In USB-C Cable, Black (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/MKLeZ3" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Anker Power Bank, 20,000mAh, Built-In USB-C Cable, Black (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-8"><span class="pk-a" id="pick-B088NRLMPV" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="8" width="44" height="84" rx="10" fill="#f3ebe2" /><polygon points="56,20 38,54 49,54 44,80 64,44 52,44" fill="#fc3a27"/></svg></span>
 <h2>Anker USB-C to USB-C Cable, 60W, 2-Pack, 6 ft, Black</h2>
 <p class="who"><b>Who it's for:</b> Anyone whose charging cable never reaches the bed</p>
 <p>A 2-pack of 6-foot braided-nylon USB-C cables that support up to 60W Power Delivery charging for phones, tablets and laptops, with a hook-and-loop tie for each. Long enough to reach from the wall to the bed or couch.</p>
 <p class="catch"><b>The catch:</b> Durable and long, but 60W is slow for bigger laptops.</p>
-<a class="btn" href="https://www.amazon.com/dp/B088NRLMPV?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Anker USB-C to USB-C Cable, 60W, 2-Pack, 6 ft, Black on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B088NRLMPV?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Anker USB-C to USB-C Cable, 60W, 2-Pack, 6 ft, Black (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-9"><span class="pk-a" id="pick-B08L5M9BTJ" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M22 56 C20 8 80 8 78 56 L69 56 C70 20 30 20 31 56 Z" fill="#f3ebe2"/><rect x="16" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="64" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="20" y="56" width="10" height="20" rx="5" fill="#5a3650" /><rect x="70" y="56" width="10" height="20" rx="5" fill="#5a3650" /><path d="M24 80 C24 92 40 92 48 88" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="88" r="5" fill="#fc3a27"/></svg></span>
 <h2>Apple 20W USB-C Power Adapter</h2>
 <p class="who"><b>Who it's for:</b> iPhone, iPad and AirPods owners</p>
 <p>Apple&#x27;s 20W USB-C wall charger fast-charges iPhone 8 or later to about 50% in around 30 minutes and works with AirPods, iPad and Apple Watch. A cable is sold separately.</p>
 <p class="catch"><b>The catch:</b> Fast iPhone charging, but only one port and no cable.</p>
-<a class="btn" href="https://www.amazon.com/dp/B08L5M9BTJ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Apple 20W USB-C Power Adapter on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B08L5M9BTJ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Apple 20W USB-C Power Adapter (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-10"><span class="pk-a" id="pick-B0B6148YKN" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="8" width="44" height="84" rx="10" fill="#f3ebe2" /><polygon points="56,20 38,54 49,54 44,80 64,44 52,44" fill="#fc3a27"/></svg></span>
 <h2>Amazon Basics 128GB USB 3.1 Flash Drive, Retractable, Black</h2>
 <p class="who"><b>Who it's for:</b> Students and anyone moving files between computers</p>
 <p>A 128GB USB 3.1 flash drive with a retractable connector and a key-ring hole, with read speeds up to 130MB/s. It works with Windows and Mac out of the box for moving photos, documents or school files.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0B6148YKN?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Amazon Basics 128GB USB 3.1 Flash Drive, Retractable, Black on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0B6148YKN?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Amazon Basics 128GB USB 3.1 Flash Drive, Retractable, Black (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

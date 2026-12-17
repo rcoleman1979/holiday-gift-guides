@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -496,62 +500,62 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <h2>LEGO Harry Potter Hogwarts Castle &amp; Grounds</h2>
 <p class="who"><b>Who it's for:</b> Harry Potter fans who love big builds</p>
 <p>LEGO&#x27;s Hogwarts Castle and Grounds 76419 is a detailed micro-scale model of the whole castle, from the Great Hall to the Astronomy Tower, built for display on a shelf or desk. A magical, hours-long build for any Harry Potter fan.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0BXQ6NRRN?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Harry Potter Hogwarts Castle &amp; Grounds on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/7XNgAd" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Harry Potter Hogwarts Castle &amp; Grounds on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0BXQ6NRRN?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LEGO Harry Potter Hogwarts Castle &amp; Grounds (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/7XNgAd" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: LEGO Harry Potter Hogwarts Castle &amp; Grounds (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-for-him" id="pick-2"><span class="pk-a" id="pick-B09TBMHCXL" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="46" width="80" height="40" rx="5" fill="#fc3a27" /><rect x="18" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="42" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="66" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="10" y="76" width="80" height="10" rx="4" fill="#b8210f" /></svg></span>
 <h2>LEGO Icons Back to the Future Time Machine</h2>
 <p class="who"><b>Who it's for:</b> Back to the Future fans</p>
 <p>The LEGO Icons Back to the Future Time Machine 10300 lets you build the DeLorean in three versions from the trilogy, with fold-down wheels for hover mode and a detailed flux capacitor. Great Scott, it&#x27;s a movie fan&#x27;s dream build.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B09TBMHCXL?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Icons Back to the Future Time Machine on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/9VY13Q" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Icons Back to the Future Time Machine on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B09TBMHCXL?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LEGO Icons Back to the Future Time Machine (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/9VY13Q" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: LEGO Icons Back to the Future Time Machine (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-for-him" id="pick-3"><span class="pk-a" id="pick-B09SM828FD" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="46" width="80" height="40" rx="5" fill="#fc3a27" /><rect x="18" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="42" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="66" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="10" y="76" width="80" height="10" rx="4" fill="#b8210f" /></svg></span>
 <h2>LEGO Ideas Van Gogh The Starry Night</h2>
 <p class="who"><b>Who it's for:</b> Art lovers who want a build to hang</p>
 <p>LEGO Ideas The Starry Night turns Van Gogh&#x27;s masterpiece into a three-dimensional brick sculpture, complete with a tiny Van Gogh minifigure at his easel. Wall-ready art for art lovers and builders alike.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09SM828FD?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Ideas Van Gogh The Starry Night on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09SM828FD?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LEGO Ideas Van Gogh The Starry Night (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-4"><span class="pk-a" id="pick-B0BBSKBXQ2" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="46" width="80" height="40" rx="5" fill="#fc3a27" /><rect x="18" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="42" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="66" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="10" y="76" width="80" height="10" rx="4" fill="#b8210f" /></svg></span>
 <h2>LEGO Art Hokusai The Great Wave</h2>
 <p class="who"><b>Who it's for:</b> Art lovers and fans of Japanese prints</p>
 <p>LEGO Art Hokusai The Great Wave recreates the famous Japanese woodblock print in layered bricks that add real depth, then hangs on the wall like a framed piece. A calm, meditative build and striking decor.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0BBSKBXQ2?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Art Hokusai The Great Wave on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/xJGdxR" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Art Hokusai The Great Wave on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0BBSKBXQ2?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LEGO Art Hokusai The Great Wave (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/xJGdxR" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: LEGO Art Hokusai The Great Wave (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-for-him" id="pick-5"><span class="pk-a" id="pick-B0BSRGKTGB" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="46" width="80" height="40" rx="5" fill="#fc3a27" /><rect x="18" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="42" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="66" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="10" y="76" width="80" height="10" rx="4" fill="#b8210f" /></svg></span>
 <h2>LEGO Icons Tranquil Garden</h2>
 <p class="who"><b>Who it's for:</b> Adults who want a calm, relaxing build</p>
 <p>The LEGO Icons Tranquil Garden is a Japanese zen garden build with a tea house, koi pond, cherry blossoms and a bridge, and sections you can rearrange. A peaceful, mindful project and a lovely desk display.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0BSRGKTGB?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Icons Tranquil Garden on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0BSRGKTGB?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LEGO Icons Tranquil Garden (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-6"><span class="pk-a" id="pick-B0DRW6C13X" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="46" width="80" height="40" rx="5" fill="#fc3a27" /><rect x="18" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="42" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="66" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="10" y="76" width="80" height="10" rx="4" fill="#b8210f" /></svg></span>
 <h2>LEGO Technic Nissan Skyline GT-R (R34)</h2>
 <p class="who"><b>Who it's for:</b> Car fans and JDM lovers</p>
 <p>The LEGO Technic Nissan Skyline GT-R (R34) from 2 Fast 2 Furious recreates the street-racing legend with a detailed engine bay and that iconic silver-and-blue livery. A must for car lovers and Fast &amp; Furious fans.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DRW6C13X?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Technic Nissan Skyline GT-R (R34) on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/DWNxEa" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Technic Nissan Skyline GT-R (R34) on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DRW6C13X?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LEGO Technic Nissan Skyline GT-R (R34) (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/DWNxEa" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: LEGO Technic Nissan Skyline GT-R (R34) (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-for-him" id="pick-7"><span class="pk-a" id="pick-B09JKZM4CM" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="46" width="80" height="40" rx="5" fill="#fc3a27" /><rect x="18" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="42" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="66" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="10" y="76" width="80" height="10" rx="4" fill="#b8210f" /></svg></span>
 <h2>LEGO Star Wars Mandalorian Helmet</h2>
 <p class="who"><b>Who it's for:</b> Star Wars fans who want a display piece</p>
 <p>The LEGO Star Wars Mandalorian Helmet 75328 is a brick-built replica of Mando&#x27;s beskar helmet on a display stand with a nameplate. This is the way to gift a Star Wars fan something for the shelf.</p>
 <p class="catch"><b>The catch:</b> Striking helmet, but it&#x27;s a display piece, not wearable.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B09JKZM4CM?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Star Wars Mandalorian Helmet on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/QYQ1qx" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Star Wars Mandalorian Helmet on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B09JKZM4CM?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LEGO Star Wars Mandalorian Helmet (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/QYQ1qx" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: LEGO Star Wars Mandalorian Helmet (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-for-him" id="pick-8"><span class="pk-a" id="pick-B0BGQL5B3Q" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="46" width="80" height="40" rx="5" fill="#fc3a27" /><rect x="18" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="42" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="66" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="10" y="76" width="80" height="10" rx="4" fill="#b8210f" /></svg></span>
 <h2>LEGO Botanicals Wildflower Bouquet</h2>
 <p class="who"><b>Who it's for:</b> Flower lovers who want flowers that last</p>
 <p>The LEGO Botanicals Wildflower Bouquet builds a colorful arrangement of poppies, lavender and cornflowers with adjustable stems, so you can style it in any vase. Flowers that never wilt, for anyone who loves fresh decor.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0BGQL5B3Q?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Botanicals Wildflower Bouquet on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/jRLEga" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Botanicals Wildflower Bouquet on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0BGQL5B3Q?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LEGO Botanicals Wildflower Bouquet (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/jRLEga" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: LEGO Botanicals Wildflower Bouquet (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-for-him" id="pick-9"><span class="pk-a" id="pick-B01KJENN0U" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="46" width="80" height="40" rx="5" fill="#fc3a27" /><rect x="18" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="42" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="66" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="10" y="76" width="80" height="10" rx="4" fill="#b8210f" /></svg></span>
 <h2>LEGO Architecture London Skyline</h2>
 <p class="who"><b>Who it's for:</b> Travelers and city lovers</p>
 <p>LEGO Architecture London Skyline captures the National Gallery, Nelson&#x27;s Column, the London Eye, Big Ben and Tower Bridge in one compact model. A great souvenir-style gift for travelers and Anglophiles.</p>
-<a class="btn" href="https://www.amazon.com/dp/B01KJENN0U?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Architecture London Skyline on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B01KJENN0U?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LEGO Architecture London Skyline (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-10"><span class="pk-a" id="pick-B09Q4GWMZQ" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="46" width="80" height="40" rx="5" fill="#fc3a27" /><rect x="18" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="42" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="66" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="10" y="76" width="80" height="10" rx="4" fill="#b8210f" /></svg></span>
 <h2>LEGO Botanicals Succulents</h2>
 <p class="who"><b>Who it's for:</b> Plant lovers who want a quick build</p>
 <p>LEGO Botanicals Succulents builds nine mini succulent plants in pots you can display together or spread around the house. A low-maintenance, budget-friendly build that&#x27;s perfect for beginners and plant lovers.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09Q4GWMZQ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LEGO Botanicals Succulents on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09Q4GWMZQ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LEGO Botanicals Succulents (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

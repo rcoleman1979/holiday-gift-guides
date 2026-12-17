@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,48 +501,48 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Families and friends who like quick card games</p>
 <p>The classic card game the whole family can play anywhere. Easy stocking stuffer for kids and adults.</p>
 <p class="catch"><b>The catch:</b> A classic, but game night can drag on and on with house rules.</p>
-<a class="btn" href="https://www.amazon.com/dp/B07P6MZPK3?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Mattel UNO Card Game on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B07P6MZPK3?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Mattel UNO Card Game (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-budget" id="pick-2"><span class="pk-a" id="pick-B092W7D64G" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="46" width="80" height="40" rx="5" fill="#fc3a27" /><rect x="18" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="42" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="66" y="34" width="16" height="14" rx="3" fill="#b8210f" /><rect x="10" y="76" width="80" height="10" rx="4" fill="#b8210f" /></svg></span>
 <h2>Rubik&#x27;s Cube The Original 3x3</h2>
 <p class="who"><b>Who it's for:</b> Puzzle lovers and fidgety kids or adults</p>
 <p>The original 3x3 puzzle cube that keeps hands and brains busy for hours. It&#x27;s a timeless pick for kids, teens and puzzle lovers.</p>
 <p class="catch"><b>The catch:</b> Satisfying puzzle, but the original turns stiffer than speed cubes.</p>
-<a class="btn" href="https://www.amazon.com/dp/B092W7D64G?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Rubik&#x27;s Cube The Original 3x3 on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B092W7D64G?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Rubik&#x27;s Cube The Original 3x3 (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-budget" id="pick-3"><span class="pk-a" id="pick-B0054LHI5A" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>Burt&#x27;s Bees Beeswax Lip Balm</h2>
 <p class="who"><b>Who it's for:</b> Pretty much anyone, it&#x27;s an easy stocking filler</p>
 <p>A natural beeswax lip balm everyone uses and nobody has enough of during dry winter months. It&#x27;s the perfect small add-on gift.</p>
 <p class="catch"><b>The catch:</b> Simple and soothing, but the peppermint tingle isn&#x27;t for everyone.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0054LHI5A?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Burt&#x27;s Bees Beeswax Lip Balm on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0054LHI5A?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Burt&#x27;s Bees Beeswax Lip Balm (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-budget" id="pick-4"><span class="pk-a" id="pick-B0D7MCYK75" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="38" r="26" fill="#f0c46e"/><rect x="40" y="58" width="20" height="14" rx="4" fill="#f3ebe2" /><rect x="43" y="72" width="14" height="10" rx="3" fill="#1b0e17" /><path d="M42 22 Q50 14 58 22" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Gritin Rechargeable Book Light</h2>
 <p class="who"><b>Who it's for:</b> Readers who read in bed without waking a partner</p>
 <p>A rechargeable clip-on light for reading in bed without waking anyone. It&#x27;s great for bookworms of every age.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0D7MCYK75?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Gritin Rechargeable Book Light on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0D7MCYK75?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Gritin Rechargeable Book Light (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-budget" id="pick-5"><span class="pk-a" id="pick-B08GHNRG5Q" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><polygon points="26,10 74,10 86,26 86,92 14,92 14,26" fill="#fc3a27"/><circle cx="50" cy="24" r="7" fill="#1b0e17"/><rect x="30" y="52" width="40" height="5" rx="2" fill="#f3ebe2" /><rect x="30" y="66" width="28" height="5" rx="2" fill="#f3ebe2" /></svg></span>
 <h2>TEHOOK Fuzzy Socks for Women (6 Pairs)</h2>
 <p class="who"><b>Who it's for:</b> Anyone who always has cold feet</p>
 <p>A multi-pack of soft, fuzzy socks in fun colors. Split them across stockings or give the whole set to someone who&#x27;s always cold.</p>
 <p class="catch"><b>The catch:</b> Super soft, but fuzzy socks get slippery on hard floors and can shed.</p>
-<a class="btn" href="https://www.amazon.com/dp/B08GHNRG5Q?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View TEHOOK Fuzzy Socks for Women (6 Pairs) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B08GHNRG5Q?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: TEHOOK Fuzzy Socks for Women (6 Pairs) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-budget" id="pick-6"><span class="pk-a" id="pick-B0C81XT9JP" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="30" cy="22" r="10" fill="#f3ebe2"/><circle cx="70" cy="22" r="10" fill="#f3ebe2"/><circle cx="50" cy="42" r="24" fill="#f3ebe2"/><path d="M26 72 C26 58 74 58 74 72 L78 90 L22 90 Z" fill="#f3ebe2"/><circle cx="42" cy="38" r="3.5" fill="#1b0e17"/><circle cx="58" cy="38" r="3.5" fill="#1b0e17"/><circle cx="50" cy="50" r="8" fill="#5a3650"/><circle cx="50" cy="47" r="3.5" fill="#1b0e17"/></svg></span>
 <h2>Squishmallows 8-Inch Olma Strawberry Cat</h2>
 <p class="who"><b>Who it's for:</b> Kids, teens and plush collectors</p>
 <p>A soft, huggable plush that kids and teens love to collect.</p>
 <p class="catch"><b>The catch:</b> Very huggable, but the 8-inch size is smaller than many expect.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0C81XT9JP?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Squishmallows 8-Inch Olma Strawberry Cat on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0C81XT9JP?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Squishmallows 8-Inch Olma Strawberry Cat (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-budget" id="pick-7"><span class="pk-a" id="pick-B07K2JM5QC" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="52" r="40" fill="#1b0e17"/><circle cx="50" cy="52" r="16" fill="#5a3650"/><circle cx="50" cy="52" r="6" fill="#fc3a27"/><path d="M18 34 A38 38 0 0 1 40 18" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Scotch-Brite Mini Travel Lint Roller</h2>
 <p class="who"><b>Who it's for:</b> Pet owners and anyone who wears dark clothes</p>
 <p>A mini lint roller for a purse, glovebox or desk drawer. Small but useful, especially for pet owners.</p>
 <p class="catch"><b>The catch:</b> Pocket-size and handy, but the small roll runs out of sheets fast.</p>
-<a class="btn" href="https://www.amazon.com/dp/B07K2JM5QC?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Scotch-Brite Mini Travel Lint Roller on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B07K2JM5QC?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Scotch-Brite Mini Travel Lint Roller (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

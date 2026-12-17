@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,53 +501,53 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Anyone who&#x27;s always cold on the couch</p>
 <p>A plush heated throw with adjustable heat settings and auto shutoff. It turns any couch into the coziest spot in the house.</p>
 <p class="catch"><b>The catch:</b> Warms up fast, but you&#x27;ll need to stay near an outlet to use it.</p>
-<a class="btn" href="https://www.amazon.com/dp/B008BF2M7U?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Sunbeam Royal Ultra Heated Throw Blanket on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B008BF2M7U?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Sunbeam Royal Ultra Heated Throw Blanket (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-2"><span class="pk-a" id="pick-B0BZR6YBHK" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="24" width="80" height="52" rx="22" fill="#f3ebe2" /><circle cx="18" cy="32" r="3" fill="#d9cbb8"/><circle cx="82" cy="32" r="3" fill="#d9cbb8"/><circle cx="18" cy="68" r="3" fill="#d9cbb8"/><circle cx="82" cy="68" r="3" fill="#d9cbb8"/><rect x="26" y="46" width="48" height="8" rx="4" fill="#fc3a27" /></svg></span>
 <h2>Bedsure Heated Throw Blanket with Preheat</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants a warm throw that heats up fast</p>
 <p>A soft flannel heated throw with a quick preheat and multiple heat levels. It&#x27;s perfect for chilly evenings and anyone who&#x27;s always cold.</p>
 <p class="catch"><b>The catch:</b> Toasty and quick to preheat, but the cord keeps it tethered to the wall.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0BZR6YBHK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Bedsure Heated Throw Blanket with Preheat on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0BZR6YBHK?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Bedsure Heated Throw Blanket with Preheat (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-3"><span class="pk-a" id="pick-B0CTJGJL2T" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="38" r="26" fill="#f0c46e"/><rect x="40" y="58" width="20" height="14" rx="4" fill="#f3ebe2" /><rect x="43" y="72" width="14" height="10" rx="3" fill="#1b0e17" /><path d="M42 22 Q50 14 58 22" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>GODONLIF Candle Warmer Lamp with Timer</h2>
 <p class="who"><b>Who it's for:</b> Candle lovers who want scent without an open flame</p>
 <p>Melts candles from the top down for fragrance without an open flame, with a handy timer. It doubles as a cozy accent lamp.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0CTJGJL2T?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View GODONLIF Candle Warmer Lamp with Timer on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0CTJGJL2T?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: GODONLIF Candle Warmer Lamp with Timer (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-4"><span class="pk-a" id="pick-B09JP2TRK4" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M62 42 H72 A13 13 0 0 1 72 70 H62 V63 H72 A6 6 0 0 0 72 49 H62 Z" fill="#f3ebe2"/><rect x="20" y="34" width="46" height="50" rx="9" fill="#f3ebe2" /><rect x="20" y="34" width="46" height="12" rx="6" fill="#d9cbb8" /><path d="M34 24 Q29 18 34 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M48 24 Q43 18 48 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>EverFoams Women&#x27;s Curly Memory Foam Slippers</h2>
 <p class="who"><b>Who it's for:</b> Women who want soft, supportive house slippers</p>
 <p>Cushy memory foam slippers with a soft curly-fleece lining. They&#x27;re a warm, comfy gift that gets worn every day.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09JP2TRK4?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View EverFoams Women&#x27;s Curly Memory Foam Slippers on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09JP2TRK4?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: EverFoams Women&#x27;s Curly Memory Foam Slippers (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-5"><span class="pk-a" id="pick-B077JGLLXB" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M62 42 H72 A13 13 0 0 1 72 70 H62 V63 H72 A6 6 0 0 0 72 49 H62 Z" fill="#f3ebe2"/><rect x="20" y="34" width="46" height="50" rx="9" fill="#f3ebe2" /><rect x="20" y="34" width="46" height="12" rx="6" fill="#d9cbb8" /><path d="M34 24 Q29 18 34 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M48 24 Q43 18 48 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>UGG Men&#x27;s Ascot Slipper</h2>
 <p class="who"><b>Who it's for:</b> Guys who want a classic slipper that lasts</p>
 <p>Classic UGG slippers with a cozy wool-blend lining and a durable sole for quick trips outside. It&#x27;s a splurge-worthy gift he&#x27;ll love.</p>
-<a class="btn" href="https://www.amazon.com/dp/B077JGLLXB?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View UGG Men&#x27;s Ascot Slipper on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B077JGLLXB?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: UGG Men&#x27;s Ascot Slipper (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-6"><span class="pk-a" id="pick-B07Z5LGZJM" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="24" width="80" height="52" rx="22" fill="#f3ebe2" /><circle cx="18" cy="32" r="3" fill="#d9cbb8"/><circle cx="82" cy="32" r="3" fill="#d9cbb8"/><circle cx="18" cy="68" r="3" fill="#d9cbb8"/><circle cx="82" cy="68" r="3" fill="#d9cbb8"/><rect x="26" y="46" width="48" height="8" rx="4" fill="#fc3a27" /></svg></span>
 <h2>Waitu Wearable Blanket Hoodie</h2>
 <p class="who"><b>Who it's for:</b> Anyone who&#x27;d live in a blanket if they could</p>
 <p>An oversized sherpa hoodie that&#x27;s basically a wearable blanket. It&#x27;s the ultimate gift for lounging and movie nights.</p>
 <p class="catch"><b>The catch:</b> Cozy as a hug, but it&#x27;s bulky and takes up a lot of dryer space.</p>
-<a class="btn" href="https://www.amazon.com/dp/B07Z5LGZJM?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Waitu Wearable Blanket Hoodie on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B07Z5LGZJM?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Waitu Wearable Blanket Hoodie (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-7"><span class="pk-a" id="pick-B0158EQJSY" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="24" width="80" height="52" rx="22" fill="#f3ebe2" /><circle cx="18" cy="32" r="3" fill="#d9cbb8"/><circle cx="82" cy="32" r="3" fill="#d9cbb8"/><circle cx="18" cy="68" r="3" fill="#d9cbb8"/><circle cx="82" cy="68" r="3" fill="#d9cbb8"/><rect x="26" y="46" width="48" height="8" rx="4" fill="#fc3a27" /></svg></span>
 <h2>Bedsure GentleSoft Sherpa Throw Blanket</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants a soft, simple throw for the couch</p>
 <p>A super-soft reversible sherpa throw that looks great on the couch or bed. It&#x27;s an affordable, always-welcome cozy gift.</p>
 <p class="catch"><b>The catch:</b> Soft and light, but sherpa can shed a bit in the first few washes.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0158EQJSY?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Bedsure GentleSoft Sherpa Throw Blanket on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0158EQJSY?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Bedsure GentleSoft Sherpa Throw Blanket (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-8"><span class="pk-a" id="pick-B0CG65PYBV" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="8" width="44" height="84" rx="10" fill="#f3ebe2" /><polygon points="56,20 38,54 49,54 44,80 64,44 52,44" fill="#fc3a27"/></svg></span>
 <h2>Rechargeable Hand Warmers (2 Pack)</h2>
 <p class="who"><b>Who it's for:</b> Outdoor workers, hunters and anyone with cold hands</p>
 <p>Rechargeable pocket warmers that heat up fast for cold commutes, games and walks. A greener, reusable swap for disposable warmers.</p>
 <p class="catch"><b>The catch:</b> Rechargeable and reusable, but heat lasts hours, not the whole day, on high.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0CG65PYBV?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Rechargeable Hand Warmers (2 Pack) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0CG65PYBV?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Rechargeable Hand Warmers (2 Pack) (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

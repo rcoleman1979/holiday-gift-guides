@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,65 +501,65 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Anyone who types all day</p>
 <p>Logitech&#x27;s MX Keys S keyboard and MX Master 3S mouse combo, with smart backlit keys, quiet clicks and multi-device switching. The ultimate desk productivity upgrade.</p>
 <p class="catch"><b>The catch:</b> Great typing feel, but the keys are low-profile, not mechanical.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0BKVY4WKT?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Logitech MX Keys S Keyboard &amp; Mouse Combo on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0BKVY4WKT?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Logitech MX Keys S Keyboard &amp; Mouse Combo (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-2"><span class="pk-a" id="pick-B0DK59YKRS" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="38" r="26" fill="#f0c46e"/><rect x="40" y="58" width="20" height="14" rx="4" fill="#f3ebe2" /><rect x="43" y="72" width="14" height="10" rx="3" fill="#1b0e17" /><path d="M42 22 Q50 14 58 22" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>BenQ ScreenBar Halo 2 Monitor Light</h2>
 <p class="who"><b>Who it's for:</b> Anyone who works late at a monitor</p>
 <p>BenQ&#x27;s ScreenBar Halo 2 lights the desk without screen glare, adds a soft backlight and auto-dims with a wireless controller. Easy on the eyes during late work sessions.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DK59YKRS?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View BenQ ScreenBar Halo 2 Monitor Light on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/YVazQB" rel="nofollow sponsored noopener" target="_blank" aria-label="View BenQ ScreenBar Halo 2 Monitor Light on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0DK59YKRS?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: BenQ ScreenBar Halo 2 Monitor Light (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/YVazQB" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: BenQ ScreenBar Halo 2 Monitor Light (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-tech" id="pick-3"><span class="pk-a" id="pick-B09738CV2G" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="8" y="32" width="84" height="36" rx="18" fill="#f3ebe2" /><rect x="8" y="46" width="28" height="42" rx="14" fill="#f3ebe2" /><rect x="64" y="46" width="28" height="42" rx="14" fill="#f3ebe2" /><rect x="20" y="44" width="18" height="5" rx="0" fill="#1b0e17" /><rect x="26.5" y="37.5" width="5" height="18" rx="0" fill="#1b0e17" /><circle cx="68" cy="40" r="4" fill="#fc3a27"/><circle cx="78" cy="48" r="4" fill="#f0c46e"/><circle cx="58" cy="58" r="6" fill="#1b0e17"/><circle cx="74" cy="60" r="6" fill="#1b0e17"/></svg></span>
 <h2>Elgato Stream Deck MK.2 Controller</h2>
 <p class="who"><b>Who it's for:</b> Streamers and anyone who wants shortcut buttons</p>
 <p>Elgato&#x27;s Stream Deck MK.2 puts 15 customizable LCD keys on the desk to launch apps, shortcuts and smart-home scenes in one tap. Loved by creators and power users.</p>
 <p class="catch"><b>The catch:</b> Easy shortcuts, but setup takes time to get useful.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09738CV2G?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Elgato Stream Deck MK.2 Controller on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09738CV2G?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Elgato Stream Deck MK.2 Controller (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-4"><span class="pk-a" id="pick-B0CW1S7XP5" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="20" width="22" height="14" rx="4" fill="#1b0e17" /><rect x="10" y="30" width="80" height="52" rx="10" fill="#1b0e17" /><circle cx="50" cy="56" r="20" fill="#f3ebe2"/><circle cx="50" cy="56" r="12" fill="#5a3650"/><circle cx="50" cy="56" r="5" fill="#fc3a27"/><circle cx="78" cy="40" r="3.5" fill="#fc3a27"/></svg></span>
 <h2>Elgato Facecam MK.2 Full HD Webcam</h2>
 <p class="who"><b>Who it's for:</b> Remote workers and streamers who want a sharp webcam</p>
 <p>Elgato&#x27;s Facecam MK.2 is a premium Full HD webcam with HDR and sharp, natural color for video calls and streaming. A big step up from a laptop camera.</p>
 <p class="catch"><b>The catch:</b> Sharp video, but it&#x27;s only 1080p, not 4K.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0CW1S7XP5?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Elgato Facecam MK.2 Full HD Webcam on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0CW1S7XP5?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Elgato Facecam MK.2 Full HD Webcam (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-5"><span class="pk-a" id="pick-B07QBPDWLS" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="6" y="26" width="88" height="50" rx="8" fill="#1b0e17" /><rect x="13.0" y="34" width="8" height="8" rx="2" fill="#f3ebe2" /><rect x="23.4" y="34" width="8" height="8" rx="2" fill="#f3ebe2" /><rect x="33.8" y="34" width="8" height="8" rx="2" fill="#f3ebe2" /><rect x="44.2" y="34" width="8" height="8" rx="2" fill="#f3ebe2" /><rect x="54.6" y="34" width="8" height="8" rx="2" fill="#f3ebe2" /><rect x="65.0" y="34" width="8" height="8" rx="2" fill="#f3ebe2" /><rect x="75.4" y="34" width="8" height="8" rx="2" fill="#f3ebe2" /><rect x="85.8" y="34" width="8" height="8" rx="2" fill="#f3ebe2" /><rect x="13.0" y="46" width="8" height="8" rx="2" fill="#f3ebe2" /><rect x="23.4" y="46" width="8" height="8" rx="2" fill="#f3ebe2" /><rect x="33.8" y="46" width="8" height="8" rx="2" fill="#f3ebe2" /><rect x="44.2" y="46" width="8" height="8" rx="2" fill="#f3ebe2" /><rect x="54.6" y="46" width="8" height="8" rx="2" fill="#f3ebe2" /><rect x="65.0" y="46" width="8" height="8" rx="2" fill="#f3ebe2" /><rect x="75.4" y="46" width="8" height="8" rx="2" fill="#f3ebe2" /><rect x="85.8" y="46" width="8" height="8" rx="2" fill="#f3ebe2" /><rect x="22" y="58" width="50" height="9" rx="2" fill="#fc3a27" /><rect x="76" y="58" width="10" height="9" rx="2" fill="#f3ebe2" /></svg></span>
 <h2>Keychron K2 Wireless Mechanical Keyboard</h2>
 <p class="who"><b>Who it's for:</b> Typists who want to try a mechanical keyboard</p>
 <p>Keychron&#x27;s K2 is a compact 75% wireless mechanical keyboard with satisfying tactile brown switches that works with Mac and Windows. A typist&#x27;s dream gift.</p>
 <p class="catch"><b>The catch:</b> Great typing feel, but it&#x27;s tall, so a wrist rest helps.</p>
-<a class="btn" href="https://www.amazon.com/dp/B07QBPDWLS?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Keychron K2 Wireless Mechanical Keyboard on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B07QBPDWLS?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Keychron K2 Wireless Mechanical Keyboard (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-6"><span class="pk-a" id="pick-B0D3M2YT2P" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M22 56 C20 8 80 8 78 56 L69 56 C70 20 30 20 31 56 Z" fill="#f3ebe2"/><rect x="16" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="64" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="20" y="56" width="10" height="20" rx="5" fill="#5a3650" /><rect x="70" y="56" width="10" height="20" rx="5" fill="#5a3650" /><path d="M24 80 C24 92 40 92 48 88" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="88" r="5" fill="#fc3a27"/></svg></span>
 <h2>YSAGi Genuine Leather Desk Mat</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants a nicer-looking desk</p>
 <p>A large genuine leather desk mat that protects the desk and gives the keyboard and mouse a smooth, polished surface. Instantly upgrades any workspace.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0D3M2YT2P?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View YSAGi Genuine Leather Desk Mat on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0D3M2YT2P?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: YSAGi Genuine Leather Desk Mat (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-7"><span class="pk-a" id="pick-B08YJR9HDL" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="28" y="8" width="44" height="84" rx="10" fill="#f3ebe2" /><polygon points="56,20 38,54 49,54 44,80 64,44 52,44" fill="#fc3a27"/></svg></span>
 <h2>TESLYAR Wood Phone Docking Station</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants a neat spot for phone, keys and watch</p>
 <p>TESLYAR&#x27;s wooden docking station keeps a phone, watch, wallet and keys organized on the desk or nightstand. A classic, practical gift for him.</p>
-<a class="btn" href="https://www.amazon.com/dp/B08YJR9HDL?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View TESLYAR Wood Phone Docking Station on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B08YJR9HDL?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: TESLYAR Wood Phone Docking Station (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-8"><span class="pk-a" id="pick-B08DHMMBFF" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M22 56 C20 8 80 8 78 56 L69 56 C70 20 30 20 31 56 Z" fill="#f3ebe2"/><rect x="16" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="64" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="20" y="56" width="10" height="20" rx="5" fill="#5a3650" /><rect x="70" y="56" width="10" height="20" rx="5" fill="#5a3650" /><path d="M24 80 C24 92 40 92 48 88" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="88" r="5" fill="#fc3a27"/></svg></span>
 <h2>ComfiLife Memory Foam Foot Rest</h2>
 <p class="who"><b>Who it's for:</b> Desk workers whose feet don&#x27;t sit flat</p>
 <p>ComfiLife&#x27;s memory foam foot rest adds under-desk comfort and better posture, with an adjustable height. Small change, big difference for long workdays.</p>
-<a class="btn" href="https://www.amazon.com/dp/B08DHMMBFF?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View ComfiLife Memory Foam Foot Rest on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B08DHMMBFF?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: ComfiLife Memory Foam Foot Rest (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-9"><span class="pk-a" id="pick-B09QWC568X" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M22 56 C20 8 80 8 78 56 L69 56 C70 20 30 20 31 56 Z" fill="#f3ebe2"/><rect x="16" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="64" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="20" y="56" width="10" height="20" rx="5" fill="#5a3650" /><rect x="70" y="56" width="10" height="20" rx="5" fill="#5a3650" /><path d="M24 80 C24 92 40 92 48 88" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="88" r="5" fill="#fc3a27"/></svg></span>
 <h2>WESTREE Dual Monitor Stand Riser</h2>
 <p class="who"><b>Who it's for:</b> Anyone with two monitors</p>
 <p>WESTREE&#x27;s wood and steel riser lifts two monitors to eye level and adds storage underneath. A tidy, ergonomic desk upgrade.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09QWC568X?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View WESTREE Dual Monitor Stand Riser on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09QWC568X?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: WESTREE Dual Monitor Stand Riser (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-tech" id="pick-10"><span class="pk-a" id="pick-B0D3V6Y38G" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M22 56 C20 8 80 8 78 56 L69 56 C70 20 30 20 31 56 Z" fill="#f3ebe2"/><rect x="16" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="64" y="50" width="20" height="32" rx="9" fill="#1b0e17" /><rect x="20" y="56" width="10" height="20" rx="5" fill="#5a3650" /><rect x="70" y="56" width="10" height="20" rx="5" fill="#5a3650" /><path d="M24 80 C24 92 40 92 48 88" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="88" r="5" fill="#fc3a27"/></svg></span>
 <h2>Loop Quiet 2 Reusable Ear Plugs</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants quiet to focus or sleep</p>
 <p>Loop Quiet 2 reusable earplugs soften office chatter and household noise for deep-focus work and better sleep. A clever, affordable stocking stuffer.</p>
 <p class="catch"><b>The catch:</b> Comfortable and quiet, but they don&#x27;t block all noise.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0D3V6Y38G?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Loop Quiet 2 Reusable Ear Plugs on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0D3V6Y38G?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Loop Quiet 2 Reusable Ear Plugs (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

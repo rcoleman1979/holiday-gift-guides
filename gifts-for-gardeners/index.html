@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,66 +501,66 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Serious gardeners who want pro pruners</p>
 <p>Swiss-made Felco F2 pruners trusted by pros. Precise, durable and a lifetime tool for serious gardeners.</p>
 <p class="catch"><b>The catch:</b> Pro-level shears, but they&#x27;re sized for medium to large hands.</p>
-<a class="btn" href="https://www.amazon.com/dp/B00023RYS6?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Felco F2 Professional Pruning Shears on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B00023RYS6?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Felco F2 Professional Pruning Shears (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-2"><span class="pk-a" id="pick-B00002N66H" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="38" r="26" fill="#f0c46e"/><rect x="40" y="58" width="20" height="14" rx="4" fill="#f3ebe2" /><rect x="43" y="72" width="14" height="10" rx="3" fill="#1b0e17" /><path d="M42 22 Q50 14 58 22" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Fiskars Bypass Pruning Shears</h2>
 <p class="who"><b>Who it's for:</b> Casual gardeners who need good pruners</p>
 <p>Classic Fiskars bypass shears that make clean cuts on stems and flowers. An affordable everyday clipper.</p>
-<a class="btn" href="https://www.amazon.com/dp/B00002N66H?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Fiskars Bypass Pruning Shears on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B00002N66H?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Fiskars Bypass Pruning Shears (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-3"><span class="pk-a" id="pick-B09FPXQGL5" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="38" r="26" fill="#f0c46e"/><rect x="40" y="58" width="20" height="14" rx="4" fill="#f3ebe2" /><rect x="43" y="72" width="14" height="10" rx="3" fill="#1b0e17" /><path d="M42 22 Q50 14 58 22" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Vego 17&quot; Tall Raised Garden Bed Kit</h2>
 <p class="who"><b>Who it's for:</b> Gardeners who want a tall, easy raised bed</p>
 <p>A modular Vego metal raised bed that looks polished and gives veggies deep, healthy soil.</p>
 <p class="catch"><b>The catch:</b> Sturdy and roomy, but it takes a lot of soil to fill.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09FPXQGL5?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Vego 17&quot; Tall Raised Garden Bed Kit on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09FPXQGL5?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Vego 17&quot; Tall Raised Garden Bed Kit (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-4"><span class="pk-a" id="pick-B09C8HR4Z9" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="38" r="26" fill="#f0c46e"/><rect x="40" y="58" width="20" height="14" rx="4" fill="#f3ebe2" /><rect x="43" y="72" width="14" height="10" rx="3" fill="#1b0e17" /><path d="M42 22 Q50 14 58 22" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Land Guard Galvanized Raised Bed</h2>
 <p class="who"><b>Who it's for:</b> Gardeners starting a vegetable bed</p>
 <p>An affordable galvanized raised planter that elevates herbs and veggies without heavy DIY.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09C8HR4Z9?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Land Guard Galvanized Raised Bed on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09C8HR4Z9?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Land Guard Galvanized Raised Bed (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-5"><span class="pk-a" id="pick-B0BXBJNZYB" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="38" r="26" fill="#f0c46e"/><rect x="40" y="58" width="20" height="14" rx="4" fill="#f3ebe2" /><rect x="43" y="72" width="14" height="10" rx="3" fill="#1b0e17" /><path d="M42 22 Q50 14 58 22" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Chapin 2-Gallon Watering Can</h2>
 <p class="who"><b>Who it's for:</b> Anyone with potted plants or a small garden</p>
 <p>A sturdy 2-gallon Chapin watering can with a comfortable grip for indoor and outdoor plants.</p>
 <p class="catch"><b>The catch:</b> Holds plenty, but it&#x27;s heavy to carry when full.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0BXBJNZYB?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Chapin 2-Gallon Watering Can on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0BXBJNZYB?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Chapin 2-Gallon Watering Can (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-6"><span class="pk-a" id="pick-B09S7YL4QV" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="38" r="26" fill="#f0c46e"/><rect x="40" y="58" width="20" height="14" rx="4" fill="#f3ebe2" /><rect x="43" y="72" width="14" height="10" rx="3" fill="#1b0e17" /><path d="M42 22 Q50 14 58 22" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Burpee SuperSeed 36-Cell Tray</h2>
 <p class="who"><b>Who it's for:</b> Gardeners who start seeds indoors</p>
 <p>Burpee&#x27;s reusable SuperSeed tray for starting seedlings indoors before spring planting.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09S7YL4QV?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Burpee SuperSeed 36-Cell Tray on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09S7YL4QV?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Burpee SuperSeed 36-Cell Tray (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-7"><span class="pk-a" id="pick-B07L6QQD8R" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="38" r="26" fill="#f0c46e"/><rect x="40" y="58" width="20" height="14" rx="4" fill="#f3ebe2" /><rect x="43" y="72" width="14" height="10" rx="3" fill="#1b0e17" /><path d="M42 22 Q50 14 58 22" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Gorilla Grip Foam Kneeling Pad</h2>
 <p class="who"><b>Who it's for:</b> Gardeners with sore knees</p>
 <p>An extra-thick Gorilla Grip foam pad that saves knees during weeding and planting.</p>
 <p class="catch"><b>The catch:</b> Saves your knees, but it&#x27;s just a pad, no handles to get back up.</p>
-<a class="btn" href="https://www.amazon.com/dp/B07L6QQD8R?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Gorilla Grip Foam Kneeling Pad on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B07L6QQD8R?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Gorilla Grip Foam Kneeling Pad (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-8"><span class="pk-a" id="pick-B073ZBKN1Y" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="38" r="26" fill="#f0c46e"/><rect x="40" y="58" width="20" height="14" rx="4" fill="#f3ebe2" /><rect x="43" y="72" width="14" height="10" rx="3" fill="#1b0e17" /><path d="M42 22 Q50 14 58 22" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>TomCare Garden Kneeler and Seat</h2>
 <p class="who"><b>Who it's for:</b> Older gardeners who want a seat and kneeler in one</p>
 <p>A foldable garden kneeler that flips into a seat, with side tool pouches for long garden days.</p>
-<a class="btn" href="https://www.amazon.com/dp/B073ZBKN1Y?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View TomCare Garden Kneeler and Seat on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B073ZBKN1Y?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: TomCare Garden Kneeler and Seat (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-9"><span class="pk-a" id="pick-B08GPCQ8HT" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="38" r="26" fill="#f0c46e"/><rect x="40" y="58" width="20" height="14" rx="4" fill="#f3ebe2" /><rect x="43" y="72" width="14" height="10" rx="3" fill="#1b0e17" /><path d="M42 22 Q50 14 58 22" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>COOLJOB Gardening Gloves (6 Pairs)</h2>
 <p class="who"><b>Who it's for:</b> Anyone who gardens often</p>
 <p>A six-pair pack of breathable, rubber-coated gardening gloves so there&#x27;s always a clean pair ready.</p>
 <p class="catch"><b>The catch:</b> Good grip, but thin gloves won&#x27;t stop thorns.</p>
-<a class="btn" href="https://www.amazon.com/dp/B08GPCQ8HT?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View COOLJOB Gardening Gloves (6 Pairs) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B08GPCQ8HT?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: COOLJOB Gardening Gloves (6 Pairs) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-10"><span class="pk-a" id="pick-B001R4OJRS" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="38" r="26" fill="#f0c46e"/><rect x="40" y="58" width="20" height="14" rx="4" fill="#f3ebe2" /><rect x="43" y="72" width="14" height="10" rx="3" fill="#1b0e17" /><path d="M42 22 Q50 14 58 22" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Espoma Organic Plant-Tone (4 lb)</h2>
 <p class="who"><b>Who it's for:</b> Gardeners who want healthy plants, organically</p>
 <p>Espoma&#x27;s organic Plant-Tone all-purpose food for flowers, veggies, trees and shrubs.</p>
 <p class="catch"><b>The catch:</b> Gentle organic feed, but it works slowly and smells earthy.</p>
-<a class="btn" href="https://www.amazon.com/dp/B001R4OJRS?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Espoma Organic Plant-Tone (4 lb) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B001R4OJRS?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Espoma Organic Plant-Tone (4 lb) (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,65 +501,65 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Backpackers and campers who want quick hot water</p>
 <p>Jetboil&#x27;s fast-boil camping stove that heats a liter in minutes. Hot coffee and trail meals, simplified.</p>
 <p class="catch"><b>The catch:</b> Boils water fast, but it&#x27;s not great for real cooking or simmering.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0DXQC9B14?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Jetboil Flash Fast Boil Stove on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0DXQC9B14?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Jetboil Flash Fast Boil Stove (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-2"><span class="pk-a" id="pick-B09PSKG7C3" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="6" width="28" height="88" rx="8" fill="#1b0e17" /><circle cx="50" cy="50" r="25" fill="#f3ebe2"/><circle cx="50" cy="50" r="18" fill="#1b0e17"/><path d="M50 50 L50 38" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><path d="M50 50 L59 55" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><rect x="72" y="44" width="5" height="10" rx="2" fill="#d9cbb8" /></svg></span>
 <h2>Garmin inReach Mini 2</h2>
 <p class="who"><b>Who it's for:</b> Hikers who go off-grid without cell service</p>
 <p>A compact Garmin satellite communicator with SOS and two-way messaging when there&#x27;s no cell service.</p>
 <p class="catch"><b>The catch:</b> Messaging off the grid, but it needs a paid satellite plan.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B09PSKG7C3?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Garmin inReach Mini 2 on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/OYxAjP" rel="nofollow sponsored noopener" target="_blank" aria-label="View Garmin inReach Mini 2 on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B09PSKG7C3?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Garmin inReach Mini 2 (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/OYxAjP" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Garmin inReach Mini 2 (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-for-him" id="pick-3"><span class="pk-a" id="pick-B0CN1JCRSD" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>Osprey Daylite Expandable 26+6</h2>
 <p class="who"><b>Who it's for:</b> Day hikers who want a light, comfy pack</p>
 <p>Osprey&#x27;s expandable Daylite travel pack that grows from daily bag to weekend carry. Sold by Amazon.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0CN1JCRSD?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Osprey Daylite Expandable 26+6 on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0CN1JCRSD?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Osprey Daylite Expandable 26+6 (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-4"><span class="pk-a" id="pick-B087D7K48X" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="12" width="28" height="14" rx="5" fill="#1b0e17" /><rect x="30" y="24" width="40" height="66" rx="12" fill="#f3ebe2" /><rect x="30" y="44" width="40" height="12" rx="0" fill="#fc3a27" /><rect x="40" y="62" width="20" height="3" rx="1" fill="#d9cbb8" /></svg></span>
 <h2>LifeStraw Personal Filter (5 Pack)</h2>
 <p class="who"><b>Who it's for:</b> Hikers, campers and emergency kits</p>
 <p>A five-pack of LifeStraw personal filters for hiking, travel and emergency kits. Peace of mind in a pocket.</p>
 <p class="catch"><b>The catch:</b> Makes water safe on the go, but it won&#x27;t remove viruses or chemicals.</p>
-<a class="btn" href="https://www.amazon.com/dp/B087D7K48X?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LifeStraw Personal Filter (5 Pack) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B087D7K48X?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LifeStraw Personal Filter (5 Pack) (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-5"><span class="pk-a" id="pick-B0D7QHY574" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><polygon points="8,86 50,14 92,86" fill="#f3ebe2"/><polygon points="50,86 50,48 70,86" fill="#1b0e17"/><rect x="4" y="84" width="92" height="5" rx="2" fill="#5a3650" /><polygon points="50,14 50,48 30,86 8,86" fill="#d9cbb8"/></svg></span>
 <h2>Coleman Sundome Camping Tent</h2>
 <p class="who"><b>Who it's for:</b> Families heading out for weekend camping</p>
 <p>Coleman&#x27;s classic Sundome tent that sets up fast and shelters family camping trips.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0D7QHY574?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Coleman Sundome Camping Tent on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0D7QHY574?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Coleman Sundome Camping Tent (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-6"><span class="pk-a" id="pick-B07YX53V1S" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><polygon points="8,86 50,14 92,86" fill="#f3ebe2"/><polygon points="50,86 50,48 70,86" fill="#1b0e17"/><rect x="4" y="84" width="92" height="5" rx="2" fill="#5a3650" /><polygon points="50,14 50,48 30,86 8,86" fill="#d9cbb8"/></svg></span>
 <h2>Helinox Chair One Camping Chair</h2>
 <p class="who"><b>Who it's for:</b> Campers and concertgoers who want a light chair</p>
 <p>The iconic Helinox Chair One — ultralight, packable and surprisingly comfortable at camp.</p>
 <p class="catch"><b>The catch:</b> Packs tiny, but it sits low and can be tricky to get out of.</p>
-<a class="btn" href="https://www.amazon.com/dp/B07YX53V1S?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Helinox Chair One Camping Chair on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B07YX53V1S?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Helinox Chair One Camping Chair (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-7"><span class="pk-a" id="pick-B0GT6LRNP7" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="38" r="26" fill="#f0c46e"/><rect x="40" y="58" width="20" height="14" rx="4" fill="#f3ebe2" /><rect x="43" y="72" width="14" height="10" rx="3" fill="#1b0e17" /><path d="M42 22 Q50 14 58 22" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>Black Diamond Storm 500-R Headlamp</h2>
 <p class="who"><b>Who it's for:</b> Campers and night hikers</p>
 <p>A rechargeable Black Diamond Storm headlamp with serious brightness for night hikes and camp chores.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0GT6LRNP7?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Black Diamond Storm 500-R Headlamp on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0GT6LRNP7?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Black Diamond Storm 500-R Headlamp (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-8"><span class="pk-a" id="pick-B0CQKKMNHM" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="12" width="28" height="14" rx="5" fill="#1b0e17" /><rect x="30" y="24" width="40" height="66" rx="12" fill="#f3ebe2" /><rect x="30" y="44" width="40" height="12" rx="0" fill="#fc3a27" /><rect x="40" y="62" width="20" height="3" rx="1" fill="#d9cbb8" /></svg></span>
 <h2>Hydro Flask Trail Series 40 oz</h2>
 <p class="who"><b>Who it's for:</b> Hikers who want cold water all day</p>
 <p>A lightweight Hydro Flask Trail Series bottle that keeps water cold on long summer hikes.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0CQKKMNHM?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Hydro Flask Trail Series 40 oz on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0CQKKMNHM?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Hydro Flask Trail Series 40 oz (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-9"><span class="pk-a" id="pick-B0BV6D3DH2" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="22" width="62" height="26" rx="10" fill="#fc3a27" /><rect x="68" y="28" width="14" height="14" rx="3" fill="#1b0e17" /><rect x="82" y="33" width="10" height="4" rx="1" fill="#d9cbb8" /><path d="M26 48 L44 48 L40 90 L26 90 Z" fill="#1b0e17"/><rect x="14" y="44" width="6" height="10" rx="2" fill="#b8210f" /></svg></span>
 <h2>Solo Stove Mesa XL Tabletop Fire Pit</h2>
 <p class="who"><b>Who it's for:</b> Patio hangouts and backyard nights</p>
 <p>Solo Stove&#x27;s Mesa XL tabletop fire pit for smokeless ambiance on the patio or picnic table.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0BV6D3DH2?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Solo Stove Mesa XL Tabletop Fire Pit on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0BV6D3DH2?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Solo Stove Mesa XL Tabletop Fire Pit (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-for-him" id="pick-10"><span class="pk-a" id="pick-B073WJMKHN" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="12" width="28" height="14" rx="5" fill="#1b0e17" /><rect x="30" y="24" width="40" height="66" rx="12" fill="#f3ebe2" /><rect x="30" y="44" width="40" height="12" rx="0" fill="#fc3a27" /><rect x="40" y="62" width="20" height="3" rx="1" fill="#d9cbb8" /></svg></span>
 <h2>YETI Rambler 20 oz Tumbler</h2>
 <p class="who"><b>Who it's for:</b> The guy who always has a drink in hand, at work or on the job site</p>
 <p>YETI&#x27;s legendary Rambler tumbler with MagSlider lid. Ice-cold drinks that survive the trailhead.</p>
 <p class="catch"><b>The catch:</b> Keeps drinks cold for hours, but the slider lid isn&#x27;t leakproof in a bag.</p>
-<a class="btn" href="https://www.amazon.com/dp/B073WJMKHN?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View YETI Rambler 20 oz Tumbler on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B073WJMKHN?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: YETI Rambler 20 oz Tumbler (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

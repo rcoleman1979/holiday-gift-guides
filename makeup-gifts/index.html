@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -496,63 +500,63 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <h2>Charlotte Tilbury Beauty Advent Calendar</h2>
 <p class="who"><b>Who it's for:</b> Makeup lovers who like a daily surprise</p>
 <p>Charlotte Tilbury&#x27;s Hollywood Beauty Wonderland advent calendar hides 15 makeup and skincare treats behind festive doors. The ultimate splurge for the Charlotte Tilbury fan who wants it all.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0H4S1M9F2?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Charlotte Tilbury Beauty Advent Calendar on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0H4S1M9F2?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Charlotte Tilbury Beauty Advent Calendar (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-2"><span class="pk-a" id="pick-B0H4R4YNRH" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="16" y="40" width="68" height="14" rx="4" fill="#d9cbb8" /><rect x="20" y="52" width="60" height="34" rx="4" fill="#f3ebe2" /><rect x="46" y="40" width="8" height="46" rx="0" fill="#fc3a27" /><path d="M50 40 C34 40 28 22 40 24 C48 25 50 34 50 40 Z" fill="#fc3a27"/><path d="M50 40 C66 40 72 22 60 24 C52 25 50 34 50 40 Z" fill="#b8210f"/><circle cx="50" cy="40" r="5" fill="#fc3a27"/></svg></span>
 <h2>e.l.f. 2026 Beauty Advent Calendar</h2>
 <p class="who"><b>Who it's for:</b> Teens and makeup fans on a budget</p>
 <p>e.l.f.&#x27;s 2026 advent calendar counts down 24 days with lip, eye, face and skincare goodies from a brand beauty lovers adore. A fun daily surprise that won&#x27;t break the bank per treat.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0H4R4YNRH?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View e.l.f. 2026 Beauty Advent Calendar on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0H4R4YNRH?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: e.l.f. 2026 Beauty Advent Calendar (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-3"><span class="pk-a" id="pick-B0CKTTW4FB" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>Conair Double-Sided LED Vanity Mirror</h2>
 <p class="who"><b>Who it's for:</b> Anyone who does their makeup at home</p>
 <p>Conair&#x27;s double-sided LED vanity mirror pairs a normal side with 10x magnification and bright, even light for precise liner, brows and blending. A daily-use upgrade for any vanity.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0CKTTW4FB?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Conair Double-Sided LED Vanity Mirror on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0CKTTW4FB?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Conair Double-Sided LED Vanity Mirror (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-4"><span class="pk-a" id="pick-B00HIFA24O" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>Urban Decay Naked3 Eyeshadow Palette</h2>
 <p class="who"><b>Who it's for:</b> Makeup lovers who like warm, everyday shades</p>
 <p>Urban Decay&#x27;s Naked3 palette packs 12 rosy, pink-toned neutral shadows in mattes and shimmers for soft daytime looks or a glam night out. A cult-classic palette that always delights.</p>
-<a class="btn" href="https://www.amazon.com/dp/B00HIFA24O?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Urban Decay Naked3 Eyeshadow Palette on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B00HIFA24O?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Urban Decay Naked3 Eyeshadow Palette (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-5"><span class="pk-a" id="pick-B08FF44TTY" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="38" y="16" width="24" height="16" rx="5" fill="#fc3a27" /><rect x="44" y="30" width="12" height="12" rx="0" fill="#1b0e17" /><rect x="22" y="40" width="56" height="48" rx="12" fill="#f3ebe2" /><rect x="32" y="54" width="36" height="18" rx="4" fill="#5a3650" /><circle cx="50" cy="63" r="3.5" fill="#f0c46e"/></svg></span>
 <h2>Charlotte Tilbury Airbrush Setting Spray</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants makeup to stay put</p>
 <p>Charlotte Tilbury&#x27;s Airbrush Flawless setting spray is an ultra-fine mist that preps and locks makeup in place for up to 16 hours. The finishing step makeup artists swear by.</p>
-<a class="btn" href="https://www.amazon.com/dp/B08FF44TTY?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Charlotte Tilbury Airbrush Setting Spray on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B08FF44TTY?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Charlotte Tilbury Airbrush Setting Spray (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-6"><span class="pk-a" id="pick-B00P0Q0T28" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>Too Faced Better Than Sex Mascara</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants fuller-looking lashes</p>
 <p>Too Faced&#x27;s Better Than Sex mascara builds dramatic volume and length with its hourglass brush. One of the best-selling mascaras around and an easy, beloved gift.</p>
 <p class="catch"><b>The catch:</b> Big volume, but some find it can clump and smudge.</p>
-<a class="btn" href="https://www.amazon.com/dp/B00P0Q0T28?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Too Faced Better Than Sex Mascara on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B00P0Q0T28?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Too Faced Better Than Sex Mascara (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-7"><span class="pk-a" id="pick-B072BHZ41J" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>LANEIGE Lip Sleeping Mask</h2>
 <p class="who"><b>Who it's for:</b> Anyone with dry lips</p>
 <p>LANEIGE&#x27;s Lip Sleeping Mask works overnight to leave lips soft and smooth by morning. A cult-favorite little luxury that fits perfectly in a stocking.</p>
 <p class="catch"><b>The catch:</b> Works overnight, but the tiny spatula that comes with the jar is easy to lose.</p>
-<a class="btn" href="https://www.amazon.com/dp/B072BHZ41J?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View LANEIGE Lip Sleeping Mask on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B072BHZ41J?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: LANEIGE Lip Sleeping Mask (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-8"><span class="pk-a" id="pick-B0C1CFPH57" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>Rare Beauty Soft Pinch Tinted Lip Oil</h2>
 <p class="who"><b>Who it's for:</b> Anyone who wants a light tint with shine</p>
 <p>Rare Beauty&#x27;s Soft Pinch tinted lip oil adds a sheer wash of color and a glossy, non-sticky shine while it nourishes lips. Selena Gomez&#x27;s brand makes it an instant hit with fans.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0C1CFPH57?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Rare Beauty Soft Pinch Tinted Lip Oil on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0C1CFPH57?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Rare Beauty Soft Pinch Tinted Lip Oil (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-9"><span class="pk-a" id="pick-B0814747R8" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>Real Techniques Everyday Essentials Set</h2>
 <p class="who"><b>Who it's for:</b> Makeup beginners who need good brushes</p>
 <p>Real Techniques&#x27; Everyday Essentials set pairs soft, cruelty-free face brushes with a Miracle Complexion Sponge for flawless foundation, blush and powder. A brush upgrade at a friendly price.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0814747R8?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Real Techniques Everyday Essentials Set on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0814747R8?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Real Techniques Everyday Essentials Set (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-beauty" id="pick-10"><span class="pk-a" id="pick-B07Y1WWJCM" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="34" y="56" width="32" height="32" rx="4" fill="#1b0e17" /><rect x="32" y="46" width="36" height="12" rx="3" fill="#f0c46e" /><path d="M38 46 V26 L58 12 V46 Z" fill="#fc3a27"/></svg></span>
 <h2>NYX Butter Gloss Lip Gloss 3-Pack</h2>
 <p class="who"><b>Who it's for:</b> Teens and lip gloss fans</p>
 <p>NYX&#x27;s Butter Gloss 3-pack delivers creamy, non-sticky shine in wearable nude shades. A budget-friendly lip gift teens and adults both love.</p>
-<a class="btn" href="https://www.amazon.com/dp/B07Y1WWJCM?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View NYX Butter Gloss Lip Gloss 3-Pack on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B07Y1WWJCM?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: NYX Butter Gloss Lip Gloss 3-Pack (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 

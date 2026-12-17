@@ -315,7 +315,7 @@ html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
 
 <script>document.documentElement.classList.add('pkjs')</script>
 <style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
-:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#1c9c62;--rd-green-d:#167a4d;--rd-red:#b8210f;
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
 --rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 body{background:var(--rd-cream2)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
@@ -402,6 +402,10 @@ main.rd{max-width:none;padding:0;margin:0}
 .rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
 .rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
 .rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
 .rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
 .rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
 .rd-more .sec{margin-top:1.4rem}
@@ -467,7 +471,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 <a class="skip" href="#main">Skip to content</a>
 <header class="pkh"><div class="pkh-bar">
 <button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<a class="pkh-logo" href="../" aria-label="Pykkd home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<a class="pkh-logo" href="../" aria-label="PYKKD home"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
 <button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
 </div>
 <div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
@@ -497,70 +501,70 @@ document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-
 <p class="who"><b>Who it's for:</b> Home cooks who want crispy food with less oil</p>
 <p>Crispy fries, wings and veggies with little to no oil, and quick cleanup. It&#x27;s a crowd-pleasing gift for busy households.</p>
 <p class="catch"><b>The catch:</b> Quick and simple, but the 4-quart basket only feeds about two people at once.</p>
-<a class="btn" href="https://www.amazon.com/dp/B07FDJMC9Q?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Ninja AF101 4 Qt Air Fryer on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B07FDJMC9Q?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Ninja AF101 4 Qt Air Fryer (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-2"><span class="pk-a" id="pick-B00006JSUA" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="12" width="28" height="12" rx="5" fill="#b8210f" /><rect x="18" y="22" width="64" height="64" rx="14" fill="#f3ebe2" /><rect x="28" y="36" width="44" height="28" rx="7" fill="#1b0e17" /><circle cx="36" cy="76" r="4" fill="#fc3a27"/><circle cx="50" cy="76" r="4" fill="#d9cbb8"/><circle cx="64" cy="76" r="4" fill="#d9cbb8"/></svg></span>
 <h2>Lodge 10.25&quot; Cast Iron Skillet</h2>
 <p class="who"><b>Who it's for:</b> Cooks who want one pan that lasts forever</p>
 <p>A pre-seasoned cast iron skillet that sears, bakes and lasts for generations. It&#x27;s the kitchen gift every cook should own.</p>
 <p class="catch"><b>The catch:</b> Lasts forever, but it&#x27;s heavy and needs seasoning care, no dishwasher.</p>
-<a class="btn" href="https://www.amazon.com/dp/B00006JSUA?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Lodge 10.25&quot; Cast Iron Skillet on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B00006JSUA?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Lodge 10.25&quot; Cast Iron Skillet (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-3"><span class="pk-a" id="pick-B07XXSYLL8" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="6" width="28" height="88" rx="8" fill="#1b0e17" /><circle cx="50" cy="50" r="25" fill="#f3ebe2"/><circle cx="50" cy="50" r="18" fill="#1b0e17"/><path d="M50 50 L50 38" fill="none" stroke="#f3ebe2" stroke-width="3" stroke-linecap="round"/><path d="M50 50 L59 55" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><rect x="72" y="44" width="5" height="10" rx="2" fill="#d9cbb8" /></svg></span>
 <h2>TempPro (ThermoPro) TP19H Instant-Read Thermometer</h2>
 <p class="who"><b>Who it's for:</b> Grillers and cooks who hate guessing if meat is done</p>
 <p>Reads temperature in seconds, so steaks, chicken and roasts come out perfect every time. It&#x27;s a must-have for grillers and home cooks.</p>
 <p class="catch"><b>The catch:</b> Fast and simple, but it&#x27;s for spot checks, not leave-in monitoring.</p>
-<a class="btn" href="https://www.amazon.com/dp/B07XXSYLL8?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View TempPro (ThermoPro) TP19H Instant-Read Thermometer on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B07XXSYLL8?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: TempPro (ThermoPro) TP19H Instant-Read Thermometer (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-4"><span class="pk-a" id="pick-B00FLYWNYQ" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="12" width="28" height="12" rx="5" fill="#b8210f" /><rect x="18" y="22" width="64" height="64" rx="14" fill="#f3ebe2" /><rect x="28" y="36" width="44" height="28" rx="7" fill="#1b0e17" /><circle cx="36" cy="76" r="4" fill="#fc3a27"/><circle cx="50" cy="76" r="4" fill="#d9cbb8"/><circle cx="64" cy="76" r="4" fill="#d9cbb8"/></svg></span>
 <h2>Instant Pot Duo 7-in-1, 6 Qt</h2>
 <p class="who"><b>Who it's for:</b> Busy families who want fast weeknight meals</p>
 <p>Pressure cooker, slow cooker, rice cooker and more in one pot. It&#x27;s a time-saving workhorse for weeknight dinners.</p>
 <p class="catch"><b>The catch:</b> Very versatile, but there&#x27;s a learning curve and pressure buildup adds time.</p>
-<a class="btn" href="https://www.amazon.com/dp/B00FLYWNYQ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Instant Pot Duo 7-in-1, 6 Qt on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B00FLYWNYQ?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Instant Pot Duo 7-in-1, 6 Qt (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-5"><span class="pk-a" id="pick-B00SRGPELO" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M62 42 H72 A13 13 0 0 1 72 70 H62 V63 H72 A6 6 0 0 0 72 49 H62 Z" fill="#f3ebe2"/><rect x="20" y="34" width="46" height="50" rx="9" fill="#f3ebe2" /><rect x="20" y="34" width="46" height="12" rx="6" fill="#d9cbb8" /><path d="M34 24 Q29 18 34 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M48 24 Q43 18 48 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>OTOTO Nessie Ladle</h2>
 <p class="who"><b>Who it's for:</b> Anyone who likes fun, quirky kitchen stuff</p>
 <p>A soup ladle shaped like the Loch Ness monster that stands up on its own in the pot. It&#x27;s a fun, useful gift that makes every cook smile.</p>
 <p class="catch"><b>The catch:</b> Adorable and functional, but it&#x27;s smaller than a standard soup ladle.</p>
-<a class="btn" href="https://www.amazon.com/dp/B00SRGPELO?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View OTOTO Nessie Ladle on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B00SRGPELO?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: OTOTO Nessie Ladle (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-6"><span class="pk-a" id="pick-B09WFWN76D" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M62 42 H72 A13 13 0 0 1 72 70 H62 V63 H72 A6 6 0 0 0 72 49 H62 Z" fill="#f3ebe2"/><rect x="20" y="34" width="46" height="50" rx="9" fill="#f3ebe2" /><rect x="20" y="34" width="46" height="12" rx="6" fill="#d9cbb8" /><path d="M34 24 Q29 18 34 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/><path d="M48 24 Q43 18 48 12" fill="none" stroke="#fc3a27" stroke-width="3" stroke-linecap="round"/></svg></span>
 <h2>OXO Good Grips Vegetable Chopper</h2>
 <p class="who"><b>Who it's for:</b> Home cooks who hate chopping veggies by hand</p>
 <p>Dices onions, peppers and more in a few presses and catches everything in a built-in container. A meal-prep shortcut for busy cooks.</p>
 <p class="catch"><b>The catch:</b> Speeds up dicing, but soft tomatoes squish and the blades need careful cleaning.</p>
-<a class="btn" href="https://www.amazon.com/dp/B09WFWN76D?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View OXO Good Grips Vegetable Chopper on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B09WFWN76D?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: OXO Good Grips Vegetable Chopper (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-7"><span class="pk-a" id="pick-B010TCP3SC" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="12" width="28" height="12" rx="5" fill="#b8210f" /><rect x="18" y="22" width="64" height="64" rx="14" fill="#f3ebe2" /><rect x="28" y="36" width="44" height="28" rx="7" fill="#1b0e17" /><circle cx="36" cy="76" r="4" fill="#fc3a27"/><circle cx="50" cy="76" r="4" fill="#d9cbb8"/><circle cx="64" cy="76" r="4" fill="#d9cbb8"/></svg></span>
 <h2>Dash Mini Waffle Maker</h2>
 <p class="who"><b>Who it's for:</b> Breakfast lovers and small kitchens</p>
 <p>Makes fun, personal-size waffles in minutes and is easy to store. It&#x27;s a playful gift for brunch lovers, kids and dorm rooms.</p>
 <p class="catch"><b>The catch:</b> Cute and quick, but it makes one small waffle at a time.</p>
-<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B010TCP3SC?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Dash Mini Waffle Maker on Amazon (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/ZVAWW0" rel="nofollow sponsored noopener" target="_blank" aria-label="View Dash Mini Waffle Maker on Best Buy (opens in new tab)">View on Best Buy</a></div>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B010TCP3SC?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Dash Mini Waffle Maker (opens in new tab)">View on Amazon</a><a class="btn bestbuy" href="https://bestbuycreators.7tiv.net/ZVAWW0" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Best Buy: Dash Mini Waffle Maker (opens in new tab)">View on Best Buy</a></div>
 </li>
 <li class="card cc-home-kitchen" id="pick-8"><span class="pk-a" id="pick-B00151WA06" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="12" width="28" height="12" rx="5" fill="#b8210f" /><rect x="18" y="22" width="64" height="64" rx="14" fill="#f3ebe2" /><rect x="28" y="36" width="44" height="28" rx="7" fill="#1b0e17" /><circle cx="36" cy="76" r="4" fill="#fc3a27"/><circle cx="50" cy="76" r="4" fill="#d9cbb8"/><circle cx="64" cy="76" r="4" fill="#d9cbb8"/></svg></span>
 <h2>Microplane Premium Classic Zester</h2>
 <p class="who"><b>Who it's for:</b> Bakers and cooks who zest citrus or grate cheese</p>
 <p>The go-to tool for zesting citrus and grating hard cheese, garlic and ginger. It&#x27;s a small gift serious cooks use constantly.</p>
 <p class="catch"><b>The catch:</b> Super sharp and effective, but those teeth catch knuckles too.</p>
-<a class="btn" href="https://www.amazon.com/dp/B00151WA06?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View Microplane Premium Classic Zester on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B00151WA06?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: Microplane Premium Classic Zester (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-9"><span class="pk-a" id="pick-B00004OCKR" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="12" width="28" height="12" rx="5" fill="#b8210f" /><rect x="18" y="22" width="64" height="64" rx="14" fill="#f3ebe2" /><rect x="28" y="36" width="44" height="28" rx="7" fill="#1b0e17" /><circle cx="36" cy="76" r="4" fill="#fc3a27"/><circle cx="50" cy="76" r="4" fill="#d9cbb8"/><circle cx="64" cy="76" r="4" fill="#d9cbb8"/></svg></span>
 <h2>OXO Good Grips Salad Spinner</h2>
 <p class="who"><b>Who it's for:</b> Salad eaters who want dry, crisp greens</p>
 <p>A one-handed pump spins greens dry fast for crisper salads. It&#x27;s a reliable kitchen staple from a trusted brand.</p>
 <p class="catch"><b>The catch:</b> Dries greens well, but it&#x27;s bulky to store in a small kitchen.</p>
-<a class="btn" href="https://www.amazon.com/dp/B00004OCKR?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View OXO Good Grips Salad Spinner on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B00004OCKR?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: OXO Good Grips Salad Spinner (opens in new tab)">View on Amazon</a>
 </li>
 <li class="card cc-home-kitchen" id="pick-10"><span class="pk-a" id="pick-B0797DTFLM" aria-hidden="true"></span><span class="ic" aria-hidden="true"><svg class="il" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="36" y="12" width="28" height="12" rx="5" fill="#b8210f" /><rect x="18" y="22" width="64" height="64" rx="14" fill="#f3ebe2" /><rect x="28" y="36" width="44" height="28" rx="7" fill="#1b0e17" /><circle cx="36" cy="76" r="4" fill="#fc3a27"/><circle cx="50" cy="76" r="4" fill="#d9cbb8"/><circle cx="64" cy="76" r="4" fill="#d9cbb8"/></svg></span>
 <h2>The Ove Glove (2 Pack)</h2>
 <p class="who"><b>Who it's for:</b> Bakers and grillers who need real heat protection</p>
 <p>Heat-resistant gloves that protect hands from hot pans, trays and grill grates. A practical, appreciated gift for any cook.</p>
 <p class="catch"><b>The catch:</b> Flexible and heat resistant, but it&#x27;s not waterproof, so wet pans burn through.</p>
-<a class="btn" href="https://www.amazon.com/dp/B0797DTFLM?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View The Ove Glove (2 Pack) on Amazon (opens in new tab)">View on Amazon</a>
+<a class="btn" href="https://www.amazon.com/dp/B0797DTFLM?tag=killagorillab-20" rel="nofollow sponsored noopener" target="_blank" aria-label="View on Amazon: The Ove Glove (2 Pack) (opens in new tab)">View on Amazon</a>
 </li>
 </ol>
 
