@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<script>(function(){try{var d=new Date(),m=d.getMonth(),day=d.getDate();if((m===10&&day>=15)||m===11||(m===0&&day===1))document.documentElement.classList.add("holiday");}catch(e){}})();</script>
+<meta name="google-site-verification" content="j10a8RQAEEGiklV-BChue3CjUwvU1DCNEzhaOia3wDs" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Christmas Lights on Autopilot With Smart Plugs and Alexa | Pykkd</title>
+<meta name="description" content="Tired of plugging in Christmas lights every night? A lighthearted how-to for putting them on autopilot with smart plug schedules, Alexa routines and groups.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Pykkd">
+
+<meta property="og:title" content="Christmas Lights on Autopilot With Smart Plugs and Alexa | Pykkd">
+<meta property="og:description" content="Tired of plugging in Christmas lights every night? A lighthearted how-to for putting them on autopilot with smart plug schedules, Alexa routines and groups.">
+<meta property="og:image" content="https://pykkd.com/img/covers/christmas-lights-smart-plugs-alexa.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://pykkd.com/blog/christmas-lights-smart-plugs-alexa/">
+<meta name="theme-color" content="#1b0e17">
+<link rel="icon" type="image/png" sizes="32x32" href="../../brand/favicon-32.png">
+<link rel="icon" href="../../brand/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="512x512" href="../../brand/favicon-512.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../brand/favicon-180.png">
+<style>.ic .pi{width:30px;height:30px;color:var(--pine)}.sic{flex:none;width:30px;height:30px;border-radius:8px;background:var(--cream);display:grid;place-items:center;margin-left:.3rem}.sic .pi{width:20px;height:20px;color:var(--pine)}
+.srch{position:relative;flex:1;max-width:340px;margin:0 1rem}.srch input{width:100%;box-sizing:border-box;padding:.5rem .8rem;border-radius:999px;border:1px solid var(--gold);background:#fff;color:var(--ink);font:inherit;font-size:.9rem}
+.srch-r{position:absolute;left:0;right:0;top:calc(100% + 6px);background:#fff;color:var(--ink);list-style:none;margin:0;padding:.3rem;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.2);max-height:70vh;overflow:auto;z-index:20}
+.srch-r li,#search-results li{display:flex;gap:.5rem;align-items:center;border-bottom:1px solid var(--line)}.srch-r li:last-child{border:0}.srch-r a,#search-results a{color:var(--ink);text-decoration:none;padding:.45rem .5rem;flex:1}.srch-r b,#search-results b{display:block;font-size:.9rem}.srch-r small,#search-results small{color:var(--muted);font-size:.75rem}
+.srch-r .az,#search-results .az{flex:none;font-size:.75rem;color:var(--berry-d)}.srch-r .none{padding:.6rem;color:var(--muted)}#search-results{list-style:none;padding:0}
+@media(max-width:700px){.top .in{flex-wrap:wrap}.srch{order:3;flex-basis:100%;max-width:none;margin:.4rem 0 0}}
+
+:root{--pine:#1b0e17;--pine2:#3a1f30;--plum:#1b0e17;--tag:#fc3a27;--berry:#b8210f;--berry-d:#931a0c;--gold:#fc3a27;--snow:#fbf7f2;--cream:#f3ebe2;--ink:#1d1b19;--muted:#6b5d58;--line:#e6dcd2;--rose:#d6336c;--r:16px;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--snow);color:var(--ink);font:17px/1.6 var(--sans)}
+a{color:var(--berry-d)}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:.5rem;top:.5rem;background:#fff;padding:.5rem;z-index:9}
+.top{background:var(--pine);color:#fff;position:sticky;top:0;z-index:5;box-shadow:0 2px 0 var(--gold)}
+.top .in{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.55rem 1rem}
+.logo{display:flex;align-items:center;gap:.5rem;color:#fff;text-decoration:none;line-height:1.25;flex:none;overflow:visible}
+.logo img{display:block;height:40px;width:auto}.logo svg{flex:none}.logo b{font-size:1.6rem;letter-spacing:.02em;display:inline-block;line-height:1.25;padding:.14em .04em .12em;overflow:visible;font-family:"Playfair Display",Georgia,"Times New Roman",serif;font-weight:700;color:#d4a017;background:linear-gradient(135deg,#b8860b 0%,#f3d27a 50%,#a67c00 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.logo b i{font-style:italic;color:var(--gold);font-weight:600}
+.logo small{display:block;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:#d9cfc6;margin-top:.2rem}
+.topnav a{color:#f3ebe2;text-decoration:none;font-size:.92rem;margin-left:1rem;font-weight:600}.topnav a:hover{color:var(--tag)}
+.catnav{background:#fff;border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.catnav .in{max-width:1100px;margin:0 auto;padding:.5rem .7rem}
+.catnav a{display:inline-block;padding:.38rem .8rem;margin:0 .15rem;border-radius:999px;border:1px solid var(--line);color:var(--pine);text-decoration:none;font-size:.88rem;font-weight:600}
+.catnav a.on,.catnav a:hover{background:var(--pine);border-color:var(--pine);color:#fff}
+.disc{background:var(--cream);color:#5a4a2a;font-size:.82rem;text-align:center;padding:.45rem 1rem;margin:0;border-bottom:1px solid var(--line)}
+main{max-width:760px;margin:0 auto;padding:1rem}main.wide{max-width:1100px}
+.crumbs{font-size:.84rem;color:var(--muted);margin:.2rem 0 .4rem}.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap}
+.crumbs li+li:before{content:"\203A";margin:0 .4rem}.crumbs a{color:var(--muted)}
+h1,h2,h3{font-family:var(--serif);line-height:1.2;color:var(--pine)}
+h1{font-size:2rem;margin:.5rem 0 .5rem}
+.intro{color:var(--muted);margin:0 0 1.2rem;font-size:1.05rem}
+.ghead{background:linear-gradient(160deg,var(--pine) 0%,var(--pine2) 70%);color:#fff;border-radius:var(--r);padding:1.4rem 1.2rem;margin:.4rem 0 1.4rem;position:relative;overflow:hidden}
+.ghead h1{color:#fff;margin:.2rem 0 .4rem}.ghead p{color:#e6dcd2;margin:0}.ghead .kicker{color:var(--gold)}
+.ghead .ic{position:absolute;right:-.3rem;bottom:-1rem;font-size:5.5rem;opacity:.22;line-height:1}
+.hphoto{margin:0 0 1.4rem;background:#fff;border-radius:var(--r);padding:.8rem;border:1px solid var(--line)}.hphoto img{display:block;width:100%;height:auto}.hphoto figcaption{font-size:.85rem;color:#555;margin-top:.4rem}
+.kicker{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--berry)}
+.list{list-style:none;padding:0;margin:0;counter-reset:n;display:grid;gap:1rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1rem;display:grid;grid-template-columns:56px 1fr;gap:.2rem .9rem;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.card .ic{grid-row:span 2;width:56px;height:56px;border-radius:14px;background:var(--cream);display:grid;place-items:center;font-size:1.7rem;position:relative}
+.card .ic:after{counter-increment:n;content:counter(n);position:absolute;top:-6px;left:-6px;background:var(--berry);color:#fff;font:700 .75rem/22px var(--sans);width:22px;height:22px;border-radius:50%;text-align:center}
+.card h2,.card h3{font-size:1.12rem;margin:0;color:var(--ink);font-family:var(--sans);font-weight:700;line-height:1.3}
+.card p{margin:.3rem 0 .2rem;color:#423c36;font-size:.98rem}
+.card>*{grid-column:2}.card>.ic{grid-column:1;grid-row:1/span 2}.card .btn{grid-column:1/-1;margin-top:.6rem;align-self:end}
+.card .btns{grid-column:1/-1;margin-top:.6rem;align-self:end;display:flex;flex-wrap:wrap;gap:.55rem}
+.card .btns .btn{grid-column:auto;margin-top:0;flex:1 1 12rem}
+.btn{display:flex;align-items:center;justify-content:center;gap:.4rem;background:var(--berry);color:#fff;text-decoration:none;font-weight:700;font-size:1.05rem;padding:.85rem 1rem;border-radius:12px;min-height:50px}
+.btn:after{content:"\2192"}.btn:hover,.btn:focus{background:var(--berry-d)}
+.btn.gold{background:var(--gold);color:var(--ink)}.btn.gold:hover{background:#cf9d33}
+.btn.line{background:transparent;border:2px solid var(--berry);color:var(--berry)}.hero .btn.line{border-color:var(--cream);color:var(--cream)}.btn.line:after{content:none}
+.btn.bestbuy{background:#0046be;color:#fff;box-shadow:inset 0 -3px 0 #ffce00}
+.btn.bestbuy:hover,.btn.bestbuy:focus{background:#003399}
+a.bb-also{font-size:.9em;font-weight:700;color:#0046be;white-space:nowrap}
+.note{font-size:.85rem;color:var(--muted);text-align:center}
+.sec{margin:2rem 0}.sec>h2,.more>h2{font-size:1.5rem;margin:0 0 .8rem}.sec h2 a{color:inherit;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;list-style:none;padding:0;margin:0}
+.grid a{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;color:var(--ink)}
+.grid a:hover{border-color:var(--pine2)}
+.grid .art{aspect-ratio:4/3;display:grid;place-items:center;font-size:2.6rem;background:radial-gradient(circle at 30% 20%,#fff 0 8%,transparent 9%),radial-gradient(circle at 75% 65%,#ffffff55 0 5%,transparent 6%),linear-gradient(135deg,var(--pine),var(--pine2))}
+.grid .art.beauty{background-color:var(--rose);background-image:radial-gradient(circle at 30% 20%,#fff 0 8%,transparent 9%),linear-gradient(135deg,#b51f57,#e05a88)}
+.grid .art.tech{background-image:radial-gradient(circle at 30% 20%,#fff 0 8%,transparent 9%),linear-gradient(135deg,#1b2f4e,#2f5f8f)}
+.grid .art.kids,.grid .art.budget{background-image:radial-gradient(circle at 30% 20%,#fff 0 8%,transparent 9%),linear-gradient(135deg,#a2122a,#d8453b)}
+.grid .art.big-ticket{background-image:radial-gradient(circle at 30% 20%,#fff 0 8%,transparent 9%),linear-gradient(135deg,#5b3d0a,#c08a2a)}
+.grid span{display:block;padding:.6rem .7rem .8rem;font-weight:700;font-size:.95rem;line-height:1.3}
+.grid small{display:block;color:var(--muted);font-weight:500;margin-top:.2rem}
+.mini{columns:1;padding-left:1.1rem}.mini li{margin:.3rem 0}
+.hero{position:relative;overflow:hidden;background:linear-gradient(150deg,var(--pine) 0%,var(--pine2) 60%,#4a2638 100%);color:#fff;border-radius:22px;padding:2.2rem 1.3rem 2rem;margin:.6rem 0 1.6rem}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#ffffff40 1.5px,transparent 2px) 0 0/34px 34px,radial-gradient(circle,#ffffff25 1px,transparent 1.5px) 17px 17px/34px 34px;pointer-events:none}
+.hero>*{position:relative}.hero .kicker{color:var(--gold)}
+.hero h1{color:#fff;font-size:2.15rem;margin:.3rem 0 .6rem;max-width:16ch}
+.hero p{color:#ece2d8;max-width:560px;margin:0 0 1.2rem;font-size:1.05rem}
+.hero .cta{display:flex;flex-wrap:wrap;gap:.6rem}.hero .btn{display:inline-flex}
+.hero svg.tree{position:absolute;right:-20px;bottom:-10px;opacity:.9;width:150px;height:auto}
+.cats{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;list-style:none;padding:0;margin:0}
+.cats a{display:flex;align-items:center;gap:.75rem;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:.85rem;text-decoration:none;color:var(--ink);height:100%}
+.cats a:hover{border-color:var(--pine2)}
+.cats .ic{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-size:1.5rem;background:var(--cream)}
+.cats a.beauty .ic,.cats a.for-her .ic{background:#fde7ef}.cats a.tech .ic{background:#e3ecf7}.cats a.kids .ic,.cats a.budget .ic{background:#fde6e3}
+.cats b{display:block;font-family:var(--serif);font-size:1.08rem;color:var(--pine)}
+.cats small{display:block;color:var(--muted);font-size:.8rem;line-height:1.3}
+.picks{list-style:none;padding:0;margin:0;display:grid;gap:.8rem}
+.picks .card{grid-template-columns:56px 1fr}.picks .card .ic:after{content:"\2605";counter-increment:none;background:var(--gold);color:var(--ink)}
+.picks .from{font-size:.8rem;color:var(--muted)}.picks .from a{color:var(--pine2)}
+.signup{background:var(--berry);background-image:linear-gradient(135deg,#931a0c,#b8210f);color:#fff;border-radius:22px;padding:1.6rem 1.3rem;margin:2rem 0;text-align:center}
+.signup h2{color:#fff;margin:.2rem 0 .3rem;font-size:1.55rem}.signup p{margin:0 0 1rem;color:#ffe3e7}.signup .pk-privacy a{color:#ffe3e7;font-size:.8rem;text-decoration:underline}
+.signup form{display:flex;flex-direction:column;gap:.55rem;max-width:460px;margin:0 auto}
+.signup input{font:inherit;padding:.8rem 1rem;border-radius:12px;border:0;min-height:50px}
+.signup button{font:inherit;font-weight:700;padding:.8rem 1rem;border-radius:12px;border:0;background:var(--gold);color:var(--ink);min-height:50px;cursor:not-allowed}
+.signup .ph{display:inline-block;font-size:.72rem;background:#00000033;padding:.2rem .6rem;border-radius:999px;margin-top:.7rem}
+.posts{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.posts a{display:flex;gap:.9rem;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:.8rem;text-decoration:none;color:var(--ink);align-items:center}
+.posts img{width:72px;height:108px;object-fit:cover;border-radius:10px;flex:none;background:var(--cream)}
+.posts b{display:block;font-family:var(--serif);font-size:1.08rem;color:var(--pine);line-height:1.25;margin-bottom:.2rem}
+.posts small{color:var(--muted);font-size:.88rem;line-height:1.4;display:block}
+.tag{display:inline-block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--berry)}
+article.post,.prose{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.1rem 1.2rem 1.4rem}
+article.post h2{font-size:1.4rem;margin:1.6rem 0 .5rem}article.post .meta{color:var(--muted);font-size:.88rem}
+article.post .cover{display:block;width:100%;max-width:300px;height:auto;margin:.4rem auto 1rem;border-radius:12px}
+.callout{background:var(--cream);border-left:4px solid var(--gold);padding:.7rem .9rem;border-radius:8px;margin:1rem 0}
+footer{background:var(--plum);color:#f3ebe2;text-align:center;padding:1.6rem 1rem 2.2rem;margin-top:2.5rem;font-size:.9rem;border-top:4px solid var(--gold)}
+footer a{color:#fc3a27}footer a:hover{color:#f3ebe2}footer p{margin:.35rem 0}footer nav a{margin:0 .45rem;display:inline-block;padding:.2rem 0}
+@media(min-width:640px){h1{font-size:2.4rem}.hero{padding:3rem 2.4rem}.hero h1{font-size:2.9rem}.hero svg.tree{width:230px;right:30px}
+.grid{grid-template-columns:repeat(3,1fr)}.cats{grid-template-columns:repeat(3,1fr)}.posts{grid-template-columns:1fr 1fr}.mini{columns:2}
+.picks{grid-template-columns:1fr 1fr}.signup form{flex-direction:row}.signup input{flex:1}main.wide .grid{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:960px){.cats{grid-template-columns:repeat(4,1fr)}.picks{grid-template-columns:repeat(3,1fr)}main.wide .grid{grid-template-columns:repeat(5,1fr)}}
+.hero{padding:1rem 1.1rem .95rem;margin:.5rem 0 1rem;border-radius:18px}.hero h1{font-size:1.45rem;margin:0 0 .3rem;max-width:none;line-height:1.15}.hero p{font-size:.9rem;margin:0 0 .65rem;line-height:1.4}.hero .btn{padding:.5rem .9rem;font-size:.9rem;margin:0}.hero .cta{gap:.5rem}.hero svg.tree{width:90px}
+@media(min-width:640px){.hero{padding:1.5rem 2rem 1.4rem}.hero h1{font-size:2rem}.hero p{font-size:1rem}.hero svg.tree{width:140px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.upd{font-size:.8rem;color:#d9cfc6;margin:.5rem 0 0!important;font-weight:600}
+.sumbox,.cmp,.trust{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.1rem;margin:0 0 1.2rem}
+.sumbox h2,.cmp h2,.trust h2{font-size:1.2rem;margin:0 0 .6rem}
+.sumbox ul{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.sumbox li{display:grid;gap:.1rem;border-left:4px solid var(--gold);padding:.2rem 0 .2rem .7rem}
+.sumbox .lbl{font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--berry)}
+.sumbox a{font-weight:700;color:var(--ink)}.sumbox small{color:var(--muted);font-size:.85rem}
+.sumbox .fine{font-size:.78rem;color:var(--muted);margin:.7rem 0 0}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.cmp table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:520px}
+.cmp th,.cmp td{text-align:left;vertical-align:top;padding:.5rem .45rem;border-bottom:1px solid var(--line)}
+.cmp th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.cmp td:first-child{font-weight:700;width:32%}.cmp td a{color:var(--ink)}
+.trust{background:var(--cream);font-size:.93rem}.trust p{margin:.3rem 0}
+.card .who{font-size:.92rem;color:var(--pine2);margin:.25rem 0 0}
+.own{display:inline-block;vertical-align:middle;margin-left:.4rem;font:700 .68rem/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;background:#e3f1ea;color:#1f4d3a;border:1px solid #a7dcc6;border-radius:999px;padding:.25rem .5rem}
+.more-picks>h2{font-size:1.4rem}
+@media(min-width:640px){.sumbox ul{grid-template-columns:repeat(3,1fr)}}
+.deals{display:grid;grid-template-columns:1fr;gap:1.1rem;list-style:none;padding:0;margin:1rem 0 0}
+@media(min-width:720px){.deals{grid-template-columns:repeat(2,1fr)}}
+.deal{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.deal img{width:100%;height:220px;object-fit:contain;background:#f6f3ee;display:block}
+.deal .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.3rem;flex:1}
+.deal .src{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--pine2)}
+.deal h2,.deal h3{font-size:1.08rem;margin:0;line-height:1.3;font-family:var(--sans);font-weight:700}
+.deal h2:before,.deal h3:before{content:none}
+.deal .amt{font-weight:700;font-size:1.12rem;margin:0}
+.deal .when{color:var(--muted);font-size:.85rem;margin:0}
+.deal .btn{margin-top:auto}
+.card{position:relative;scroll-margin-top:190px}.card>.pk-a{position:absolute;top:0;left:0;width:0;height:0;scroll-margin-top:190px}
+.card:target,.card:has(>.pk-a:target){box-shadow:0 0 0 3px var(--gold)}
+.card .catch{font-size:.92rem;color:#423c36;margin:.35rem 0 0;padding:.45rem .6rem;background:var(--snow);border-left:3px solid var(--gold);border-radius:6px}
+.card .rv,.picks .card .rv{grid-column:1/-1;margin:.45rem 0 0;text-align:center;font-size:.9rem}.card .rv a{color:var(--muted);font-weight:600;display:inline-block;padding:.35rem .5rem}
+.hwp{text-align:center;font-size:.92rem;color:var(--muted);margin:1.2rem 0 -.4rem}.hwp a{font-weight:700}
+.ag-f{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:.8rem .9rem;margin:0 0 1.2rem}
+.ag-l{margin:.2rem 0 .35rem;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--pine2)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 .6rem}
+.chip{font:600 .95rem/1.2 var(--sans);min-height:44px;padding:.55rem .95rem;border-radius:999px;border:1px solid var(--line);background:var(--snow);color:var(--pine);cursor:pointer}
+.chip:hover{border-color:var(--pine2)}.chip[aria-pressed="true"]{background:var(--pine);border-color:var(--pine);color:#fff}
+.ag-c{margin:.2rem 0 0;font-size:.9rem;color:var(--muted)}.ag-reset{font:700 .9rem var(--sans);background:none;border:0;color:var(--berry-d);text-decoration:underline;cursor:pointer;min-height:44px;padding:0 .4rem}
+.ag-list li{break-inside:avoid}.ag-list li[hidden]{display:none}.ag-none{color:var(--muted)}
+:root{--c-beauty:#d72a69;--c-beauty-on:#ffffff;--c-tech:#2571d4;--c-tech-on:#ffffff;--c-home-kitchen:#d96416;--c-home-kitchen-on:#1b0e17;--c-for-him:#0e7d72;--c-for-him-on:#ffffff;--c-for-her:#8d4cc7;--c-for-her-on:#ffffff;--c-kids:#4c9726;--c-kids-on:#1b0e17;--c-budget:#ab830e;--c-budget-on:#1b0e17;--c-big-ticket:#cb312b;--c-big-ticket-on:#ffffff;--c-hidden-gems:#1c9c62;--c-hidden-gems-on:#1b0e17;--c-fun-finds:#cd1cb2;--c-fun-finds-on:#ffffff;--p-plum:#1b0e17;--p-plum2:#3a1f30;--p-mauve:#5a3650;--p-cream:#f3ebe2;--p-cream2:#d9cbb8;--p-tag:#fc3a27;--p-btn:#b8210f;--p-deep:#781e28;--p-gold:#f0c46e;}.cc-beauty{--cc:var(--c-beauty);--cc-on:var(--c-beauty-on)}.cc-tech{--cc:var(--c-tech);--cc-on:var(--c-tech-on)}.cc-home-kitchen{--cc:var(--c-home-kitchen);--cc-on:var(--c-home-kitchen-on)}.cc-for-him{--cc:var(--c-for-him);--cc-on:var(--c-for-him-on)}.cc-for-her{--cc:var(--c-for-her);--cc-on:var(--c-for-her-on)}.cc-kids{--cc:var(--c-kids);--cc-on:var(--c-kids-on)}.cc-budget{--cc:var(--c-budget);--cc-on:var(--c-budget-on)}.cc-big-ticket{--cc:var(--c-big-ticket);--cc-on:var(--c-big-ticket-on)}.cc-hidden-gems{--cc:var(--c-hidden-gems);--cc-on:var(--c-hidden-gems-on)}.cc-fun-finds{--cc:var(--c-fun-finds);--cc-on:var(--c-fun-finds-on)}.il{display:block;width:100%;height:100%}
+.tag{display:inline-block;background:var(--cc,#fc3a27);color:var(--cc-on,#fff);border-radius:999px;padding:.12rem .6rem;font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.2rem}
+.grid .art{background:var(--cc,var(--c-budget))!important;background-image:none!important;font-size:0}
+.grid .art .il{width:52%;height:auto;max-height:78%}
+.catnav a:before{content:"";display:inline-block;width:.62em;height:.62em;border-radius:50%;margin-right:.45em;background:var(--dot,transparent)}
+.catnav a.beauty{--dot:var(--c-beauty)}.catnav a.tech{--dot:var(--c-tech)}.catnav a.home-kitchen{--dot:var(--c-home-kitchen)}.catnav a.for-him{--dot:var(--c-for-him)}
+.catnav a.for-her{--dot:var(--c-for-her)}.catnav a.kids{--dot:var(--c-kids)}.catnav a.budget{--dot:var(--c-budget)}.catnav a.big-ticket{--dot:var(--c-big-ticket)}
+main[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.3rem}
+.cats li[class*="cc-"] a{border-left:6px solid var(--cc)}
+.ghead{border-bottom:6px solid var(--cc,var(--c-budget))}
+.ghead .kicker{background:var(--cc,var(--c-budget));color:var(--cc-on,#fff);padding:.15rem .65rem;border-radius:999px}
+.ghead.has-gi{padding-right:1.2rem}.ghead.has-gi h1{padding-right:4.4rem}
+.ghead .gi{position:absolute;right:.9rem;top:.9rem;width:60px;height:60px;border-radius:16px;background:var(--cc);padding:9px}
+@media(min-width:640px){.ghead.has-gi{padding-right:8rem}.ghead.has-gi h1{padding-right:0}.ghead .gi{width:92px;height:92px;right:1.2rem;top:1.2rem;padding:13px}}
+.ghead .upd{margin:.6rem 0 0}
+.card .ic{background:var(--cc,var(--c-budget))}.card .ic .il{width:72%;height:72%;margin:auto}
+.card .ic:after{background:var(--p-plum)!important;color:#fff!important}
+.card figure.gp{grid-column:1/-1;margin:0 0 .6rem}
+.gp img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.gp figcaption{font-size:.8rem;color:var(--muted);margin-top:.3rem}
+.gstrip{display:grid;gap:.6rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:0 0 1.2rem}
+.gstrip figure{margin:0}
+.cmp .tw{overflow:visible}
+.cmp table{min-width:0;width:100%;table-layout:fixed}
+.cmp td:first-child{width:34%}
+.cmp td[data-l="Best for"]{width:30%}
+@media(max-width:639px){
+ .cmp table,.cmp tbody,.cmp tr,.cmp td{display:block;width:100%!important}
+ .cmp thead{position:absolute;left:-9999px}
+ .cmp tr{border-bottom:1px solid var(--line);padding:.55rem 0}
+ .cmp tr:last-child{border:0}
+ .cmp td{border:0;padding:.1rem 0;font-size:.9rem}
+ .cmp td:first-child{font-size:1rem}
+ .cmp td[data-l]:not(:first-child):before{content:attr(data-l) ": ";font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+}
+
+.ctiles{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;grid-template-columns:repeat(2,1fr)}
+.ctiles a{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;background:var(--cc);border-bottom:6px solid var(--cc)}
+.ctiles a:hover,.ctiles a:focus-visible{box-shadow:0 0 0 3px var(--p-plum),0 0 0 6px var(--cc)}
+.ctiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles b{position:absolute;left:0;right:0;bottom:0;padding:2rem .75rem .6rem;font-family:var(--serif);font-size:1.12rem;line-height:1.2;color:#fff;background:linear-gradient(to top,rgba(27,14,23,.82),rgba(27,14,23,.55) 55%,rgba(27,14,23,0));text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(min-width:640px){.ctiles{grid-template-columns:repeat(4,1fr)}.ctiles b{font-size:1.25rem}}
+.cath{display:grid;gap:.9rem;margin:0 0 1.4rem;align-items:center}
+.cath .catimg{margin:0;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc);background:var(--cc)}
+.cath .catimg img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.cath h1{margin-top:0}
+.cath .intro{margin-bottom:0}
+@media(min-width:760px){.cath{grid-template-columns:1.1fr 1fr;gap:1.8rem}.cath .catimg img{aspect-ratio:4/3}}
+.tiles a.has-photo{padding:0;background:#1b0e17}
+.tiles a.has-photo img.tp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tiles a.has-photo b,.tiles a.has-photo small{position:relative;z-index:1;margin-left:.8rem;margin-right:.8rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.tiles a.has-photo b{margin-bottom:.7rem}
+.tiles a.has-photo .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.8),rgba(27,14,23,.35) 50%,rgba(27,14,23,0) 80%)}
+.grid .art.has-photo{padding:0;overflow:hidden}
+.grid .art.has-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.gphoto{margin:.2rem 0 1.2rem;border-radius:18px;overflow:hidden;border-bottom:6px solid var(--cc,var(--c-budget))}
+.gphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(min-width:760px){.gphoto img{aspect-ratio:21/9}}
+
+.catnav a.hidden-gems{--dot:var(--c-hidden-gems)}.catnav a.fun-finds{--dot:var(--c-fun-finds)}
+.catnav a.hidden-gems.on,.catnav a.hidden-gems:hover{background:var(--c-hidden-gems);border-color:var(--c-hidden-gems);color:var(--c-hidden-gems-on)}
+.catnav a.fun-finds.on,.catnav a.fun-finds:hover{background:var(--c-fun-finds);border-color:var(--c-fun-finds);color:var(--c-fun-finds-on)}
+.catnav a.hidden-gems.on:before,.catnav a.hidden-gems:hover:before,.catnav a.fun-finds.on:before,.catnav a.fun-finds:hover:before{background:var(--cream,#f3ebe2)}
+.tag.fbadge{margin:0 0 .5rem;text-decoration:none}
+.post .fkick{margin:0 0 .2rem}
+.post[class*="cc-"]>h1{border-bottom:6px solid var(--cc);padding-bottom:.35rem}
+.fhead{display:grid;grid-template-columns:1fr 84px;gap:1rem;align-items:center;background:var(--cc);color:var(--cc-on);border-radius:18px;padding:1.3rem 1.2rem;margin:0 0 1.2rem}
+.fhead h1{color:inherit;margin:.15rem 0 .3rem;border:0;padding:0}
+.fhead p{margin:0;color:inherit}
+.fhead .fk{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--cc-on);color:var(--cc);border-radius:999px;padding:.12rem .65rem}
+.fhead .fi{width:84px;height:84px}.fhead .fi .il{width:100%;height:100%}
+@media(min-width:640px){.fhead{grid-template-columns:1fr 120px;padding:1.8rem 2rem}.fhead .fi{width:120px;height:120px}}
+.fempty{border:2px dashed var(--cc);border-radius:16px;padding:1.2rem 1.3rem;margin:0 0 1.2rem}
+.fempty b{font-family:var(--serif);font-size:1.15rem}
+.fempty p{margin:.3rem 0 0}
+.fnote{margin:.2rem 0 1rem;color:var(--muted);font-size:.92rem}
+.ctiles li.ft a{background:var(--cc);color:var(--cc-on);border-bottom-color:var(--cc);display:flex;flex-direction:column;justify-content:flex-end;padding:.75rem}
+.ctiles li.ft .fti{position:absolute;top:.6rem;right:.6rem;width:46%;max-width:92px;aspect-ratio:1/1}.ctiles li.ft .fti .il{width:100%;height:100%}
+.ctiles li.ft b{position:relative;padding:0;background:none;text-shadow:none;color:var(--cc-on)}
+.ctiles li.ft small{position:relative;display:block;font-size:.78rem;line-height:1.3;margin-top:.2rem;color:var(--cc-on)}
+@media(min-width:640px){.ctiles li.ft{grid-column:span 2}.ctiles li.ft a{aspect-ratio:2/1}.ctiles li.ft .fti{width:34%;max-width:110px}}
+
+.ctiles li.ft.has-photo a{display:block;padding:0;border:3px solid var(--cc);border-bottom-width:6px;background:var(--cc)}
+.ctiles li.ft.has-photo a:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(27,14,23,.88),rgba(27,14,23,.55) 32%,rgba(27,14,23,0) 62%)}
+.ctiles li.ft.has-photo img.fp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ctiles li.ft.has-photo .fp-hidden-gems{object-position:50% 5%}
+.ctiles li.ft.has-photo .fp-fun-finds{object-position:50% 50%}
+.ctiles li.ft.has-photo b,.ctiles li.ft.has-photo small{position:absolute;z-index:1;left:.75rem;right:.75rem;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.ctiles li.ft.has-photo small{bottom:.55rem}.ctiles li.ft.has-photo b{bottom:2.6rem;padding:0}
+@media(max-width:639px){.ctiles li.ft.has-photo small{display:none}.ctiles li.ft.has-photo b{bottom:.55rem}}
+.fhead.ph{grid-template-columns:1fr 104px}
+.fhead.ph .fi{width:104px;height:104px}
+.fhead.ph .fi img{display:block;width:100%;height:100%;object-fit:cover;border-radius:14px;border:3px solid var(--cc-on)}
+@media(min-width:640px){.fhead.ph{grid-template-columns:1fr 220px}.fhead.ph .fi{width:220px;height:220px}}
+
+.sched{display:block;font-size:.8rem;color:var(--muted);font-weight:500;margin-top:.1rem}
+.dd-sub{margin:-.3rem 0 .8rem;font-size:.92rem;color:var(--muted)}
+.dd-sub .sched{display:inline;margin:0 0 0 .5rem}
+.dd-sub .sched:before{content:"\00B7 ";}
+.when .rel{display:block}
+.card.has-photo>.ic{grid-row:2 / span 2}
+</style>
+<style>
+html.holiday .top{background:radial-gradient(circle,rgba(255,255,255,.18) 0 1.05px,transparent 1.5px) 0 0/24px 18px,radial-gradient(circle,rgba(255,255,255,.09) 0 .7px,transparent 1.15px) 12px 9px/24px 18px,linear-gradient(105deg,#163c28 0%,#1e4a32 28%,#4a1c22 72%,#6b2228 100%);box-shadow:0 2px 0 #c9a24a;border-bottom-color:#c9a24a;color:#fff}
+html.holiday .topnav a{color:#f7f1e8}
+html.holiday .topnav a:hover{color:#f3d27a}
+html.holiday .top .in{padding-top:.4rem;padding-bottom:.5rem}
+html.holiday .logo,html.holiday .brand{overflow:visible}
+html.holiday .logo-wrap{position:relative;display:inline-block;padding-top:11px;overflow:visible;vertical-align:middle}
+.pk-lights{display:none}
+html.holiday .pk-lights{display:block;position:absolute;left:50%;top:0;width:124px;height:22px;margin-left:-62px;pointer-events:none;overflow:visible}
+html.holiday .pk-lights .bulb{animation:pk-twinkle 2.6s ease-in-out infinite}
+html.holiday .pk-lights .b2{animation-delay:.4s;animation-duration:2.9s}
+html.holiday .pk-lights .b3{animation-delay:.9s;animation-duration:2.3s}
+html.holiday .pk-lights .b4{animation-delay:.15s;animation-duration:3.1s}
+html.holiday .pk-lights .b5{animation-delay:.7s;animation-duration:2.5s}
+html.holiday .pk-lights .b6{animation-delay:1.1s;animation-duration:2.8s}
+html.holiday .pk-lights .b7{animation-delay:.35s;animation-duration:2.4s}
+@keyframes pk-twinkle{0%,100%{opacity:.55}45%,55%{opacity:1}}
+@media (prefers-reduced-motion:reduce){html.holiday .pk-lights .bulb{animation:none;opacity:.9}}
+/* Santa's sleigh across the header + gifts dropping down the page (holiday season only; inline SVG + CSS, no JS) */
+.pk-sky,.pk-gifts{display:none}
+html.holiday .pk-sky{display:block;position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+html.holiday .top .in{position:relative;z-index:1}
+html.holiday .pk-fly{position:absolute;top:-2px;left:-240px;width:210px;height:64px;animation:pk-fly 16s linear infinite}
+html.holiday .pk-sleigh{display:block;width:210px;height:64px;filter:drop-shadow(0 0 1.5px rgba(255,240,210,.45));animation:pk-arc 16s ease-in-out infinite}
+html.holiday .pk-rd{animation:pk-bob .9s ease-in-out infinite alternate}
+html.holiday .pk-rd.r2{animation-delay:.22s}html.holiday .pk-rd.r3{animation-delay:.45s}html.holiday .pk-rd.r4{animation-delay:.67s}
+@keyframes pk-bob{from{transform:translateY(1.2px)}to{transform:translateY(-1.2px)}}
+html.holiday .pk-glow{animation:pk-twinkle 1.2s ease-in-out infinite}
+@keyframes pk-fly{0%{left:-240px}60%,100%{left:calc(100% + 30px)}}
+@keyframes pk-arc{0%{transform:translateY(8px) rotate(-3deg)}30%{transform:translateY(0) rotate(0)}60%,100%{transform:translateY(8px) rotate(3deg)}}
+html.holiday .pk-gifts{display:block;position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:4}
+html.holiday .pk-gift{position:absolute;top:30px;width:22px;height:22px;opacity:0;animation:pk-drop 16s linear infinite}
+html.holiday .pk-gift svg{display:block;width:22px;height:22px;filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.25))}
+html.holiday .pk-gift.g1{left:22%;animation-delay:2.2s}
+html.holiday .pk-gift.g2{left:44%;animation-delay:4.2s}
+html.holiday .pk-gift.g3{left:64%;animation-delay:6.1s}
+html.holiday .pk-gift.g4{left:84%;animation-delay:8.1s}
+@keyframes pk-drop{0%{opacity:0;transform:translate(0,0) rotate(0)}1.5%{opacity:.95}14%{opacity:.85}24%{opacity:0;transform:translate(26px,55vh) rotate(220deg)}100%{opacity:0;transform:translate(26px,55vh) rotate(220deg)}}
+@media (max-width:700px){html.holiday .pk-fly{top:0;width:160px;height:49px}html.holiday .pk-sleigh{width:160px;height:49px}}
+@media (prefers-reduced-motion:reduce){html.holiday .pk-sky,html.holiday .pk-gifts{display:none}}
+</style>
+
+<script>document.documentElement.classList.add('pkjs')</script>
+<style>@font-face{font-family:"Playfair Display";font-style:normal;font-weight:700;font-display:swap;src:url(../../img/redesign/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}@font-face{font-family:"Playfair Display";font-style:normal;font-weight:800 900;font-display:swap;src:url(../../img/redesign/fonts/playfair-display-latin-800-normal.woff2) format("woff2")}
+:root{--rd-plum:#1b0e17;--rd-hplum:#351321;--rd-plum2:#3a1f30;--rd-gold:#f0c46e;--rd-cream:#f3ebe2;--rd-cream2:#fbf6f0;--rd-green:#168555;--rd-green-d:#167a4d;--rd-red:#b8210f;
+--rd-serif:"Playfair Display",Georgia,"Times New Roman",serif;--rd-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+body{background:var(--rd-cream2)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--rd-gold);outline-offset:2px}
+/* header */
+.pkh .skip{position:absolute!important;left:0;top:0;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.pkh{background:var(--rd-hplum);color:var(--rd-cream);position:relative;z-index:30}
+.pkh-bar{position:relative;min-height:112px;display:flex;justify-content:center}
+.pkh-bar .pkh-btn{position:absolute;top:20px}.pkh-menu{left:6px}.pkh-search{right:6px}
+.pkh-btn{background:none;border:0;color:var(--rd-cream);width:48px;height:48px;display:grid;place-items:center;border-radius:10px;cursor:pointer;padding:0}
+.pkh-btn:hover{background:rgba(255,255,255,.08)}
+.pkh-logo{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--rd-gold);text-align:center;padding:18px 8px 16px;max-width:100%;box-sizing:border-box}
+.pkh-word{font:800 2.7rem/1 var(--rd-serif);letter-spacing:.08em}
+.pkh-tag{font:700 clamp(.56rem,2.85vw,.72rem)/1.3 var(--rd-sans);letter-spacing:.12em;color:var(--rd-cream);margin-top:10px}
+.pkh .srch{margin:0;max-width:none;flex:none}
+.pkh .srch input{width:100%;box-sizing:border-box;border:0;border-radius:999px;padding:.7rem 1rem;font:16px var(--rd-sans);background:#fff;color:#1b0e17}
+.pkh-srch{padding:0 14px 14px}
+.pk-nav{background:var(--rd-plum2)}
+.pkh .topnav{display:flex;flex-direction:column;padding:.4rem 0}
+.pkh .topnav a{margin:0;padding:.85rem 1.2rem;font:600 1rem var(--rd-sans);color:var(--rd-cream);border-bottom:1px solid rgba(243,235,226,.1)}
+.pkh .topnav a:hover{background:rgba(255,255,255,.06)}
+.pkh .catnav{background:transparent;border:0;white-space:normal;overflow:visible}
+.pkh .catnav .in{display:flex;flex-wrap:wrap;gap:.4rem;padding:.8rem 1rem 1.1rem;max-width:none}
+.pkh .catnav a{margin:0;background:var(--rd-cream);color:var(--rd-plum);border-color:transparent}
+html.pkjs .pkh-srch,html.pkjs .pk-nav{display:none}
+html.pkjs.pk-srch-open .pkh-srch{display:block}
+html.pkjs.pk-menu-open .pk-nav{display:block;position:absolute;left:0;right:0;top:100%;box-shadow:0 14px 30px rgba(0,0,0,.35);max-height:calc(100vh - 120px);overflow:auto}
+.disc{background:var(--rd-cream);color:#5a3650;border-bottom:1px solid #e5d8c8}
+/* homepage */
+main.rd{max-width:none;padding:0;margin:0}
+.rd-w{max-width:1200px;margin:0 auto;padding:0 14px}
+.rd h1,.rd h2,.rd h3{color:var(--rd-plum)}
+.rd-btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:48px;padding:.65rem 1.15rem;border-radius:12px;font:700 .98rem/1.2 var(--rd-sans);text-decoration:none;color:#fff;text-align:center;box-shadow:0 2px 0 rgba(0,0,0,.12);transition:filter .15s}
+.rd-btn:hover{filter:brightness(1.08)}
+.rd-btn.g{background:var(--rd-green)}.rd-btn.p{background:#6a1f3d}.rd-btn.gold{background:var(--rd-gold);color:var(--rd-plum)}
+.xbn{display:block;margin:0}
+.rd-hero{background:linear-gradient(180deg,#f6eee5,#efe3d6);overflow:hidden}
+.rd-hero .rd-w{display:grid;grid-template-columns:1fr 47%;grid-template-areas:"h h" "p i" "b b";column-gap:10px;padding-top:22px;padding-bottom:20px}
+.rd-hero h1{grid-area:h;font:800 clamp(1.8rem,8.4vw,2.55rem)/1.08 var(--rd-serif);margin:0 0 .7rem;letter-spacing:-.01em}
+.rd-hero p{grid-area:p;margin:0;font:500 .95rem/1.45 var(--rd-sans);color:#3a1f30;align-self:center}
+.rd-hero-img{grid-area:i;margin:0 -14px 0 0;min-height:150px;border-radius:14px 0 0 14px;overflow:hidden}
+.rd-hero-img img{display:block;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.rd-hero-btns{grid-area:b;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.rd-hero-btns .rd-btn{font-size:clamp(.78rem,3.45vw,.98rem);padding:.6rem .4rem;white-space:nowrap}
+.rd-sec{padding:22px 0 6px}
+.rd-rule{display:flex;align-items:center;gap:12px;font:800 1.12rem/1.2 var(--rd-serif);letter-spacing:.05em;text-transform:uppercase;margin:0 0 14px;text-align:center}
+.rd-rule:before,.rd-rule:after{content:"";flex:1;height:1px;background:#7a5468}
+.rd-cats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.rd-cats a{position:relative;display:block;aspect-ratio:1.42/1;border-radius:10px;overflow:hidden;background:var(--c);text-decoration:none;box-shadow:0 1px 3px rgba(27,14,23,.18)}
+.rd-cats img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.rd-cats span{position:absolute;left:0;right:0;bottom:0;background:var(--lb);color:#fff;font:700 .8rem/1.15 var(--rd-sans);text-align:center;padding:.38rem .25rem;text-shadow:0 1px 1px rgba(0,0,0,.25)}
+.rd-cats a:hover img{transform:scale(1.04)}.rd-cats img{transition:transform .25s}
+.rd-quick{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.rd-quick a{display:flex;align-items:center;justify-content:center;gap:.4rem;min-height:44px;border-radius:999px;background:#fff;border:1.5px solid var(--q);color:var(--rd-plum);font:700 .88rem var(--rd-sans);text-decoration:none}
+.rd-quick a:before{content:"";width:.6em;height:.6em;border-radius:50%;background:var(--q)}
+.rd-gems{position:relative;background:#e7f3e5;border:1px solid #cfe5cb;border-radius:16px;padding:16px;margin-top:22px;display:grid;grid-template-columns:34% 1fr;gap:12px;align-items:center;text-decoration:none;color:inherit}
+.rd-gems-art img{display:block;width:100%;height:auto;border-radius:12px}
+.rd-pill{display:inline-block;background:var(--rd-green);color:#fff;font:800 .68rem/1 var(--rd-sans);letter-spacing:.08em;padding:.45rem .7rem;border-radius:999px;text-transform:uppercase}
+.rd-badge{float:right;shape-outside:circle(50%);width:74px;height:74px;margin:0 0 6px 8px;border-radius:50%;background:#0f4d33;color:#fff;display:grid;place-items:center;text-align:center;font:italic 700 .82rem/1.05 var(--rd-serif);transform:rotate(-8deg);box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.rd-gems h2{font:800 clamp(1.15rem,5.2vw,1.6rem)/1.15 var(--rd-serif);margin:.55rem 0 .4rem}
+.rd-gems p{margin:0 0 .8rem;font:.88rem/1.45 var(--rd-sans);color:#2d3b30}
+.rd-gems .rd-btn{min-height:44px;padding:.55rem 1rem;font-size:.9rem}
+.rd-gems-new{grid-column:1/-1;list-style:none;margin:4px 0 0;padding:10px 0 0;border-top:1px solid #cfe5cb;display:grid;gap:8px}
+.rd-gems-new a{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--rd-plum);background:#fff;border-radius:10px;padding:8px}
+.rd-gems-new img{width:52px;height:52px;object-fit:cover;border-radius:8px;flex:none}
+.rd-gems-new b{display:block;font:700 .86rem/1.25 var(--rd-sans)}.rd-gems-new small{color:#4d6b55;font:.75rem var(--rd-sans)}
+.rd-gems-all{grid-column:1/-1;font:700 .88rem var(--rd-sans);color:var(--rd-green-d)}
+.rd-gift{margin-top:18px;background:linear-gradient(120deg,#fbe9dc,#f6e4d3);border:1px solid #efd5c0;border-radius:16px;padding:14px;display:grid;grid-template-columns:31% 1fr;grid-template-areas:"i t" "i b";gap:6px 12px;align-items:center}
+.rd-gift img{grid-area:i;width:100%;height:auto;border-radius:12px;display:block}
+.rd-gift-t{grid-area:t}.rd-gift .rd-btn{grid-area:b;justify-self:start;min-height:44px;font-size:.9rem;padding:.55rem 1rem}
+.rd-gift h2{font:800 clamp(1.2rem,5.4vw,1.6rem)/1.15 var(--rd-serif);margin:0 0 .3rem}
+.rd-gift p{margin:0;font:.86rem/1.45 var(--rd-sans);color:#3a1f30}
+.rd-picks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rd-picks a{display:grid;grid-template-columns:42% 1fr;gap:8px;align-items:center;background:#fff;border:1px solid #eadfd3;border-radius:12px;overflow:hidden;text-decoration:none;color:var(--rd-plum);height:100%}
+.rd-picks img{width:100%;height:100%;min-height:96px;object-fit:cover;display:block}
+.rd-picks div{padding:8px 8px 8px 0}
+.rd-picks b{display:block;font:800 .92rem/1.2 var(--rd-serif)}
+.rd-picks small{display:block;font:.76rem/1.35 var(--rd-sans);color:#5a3650;margin:.25rem 0}
+.rd-picks em{font:normal 700 .76rem var(--rd-sans);color:#6a1f3d}
+.rd-news{margin:22px 0 8px;background:var(--rd-hplum);border-radius:14px;padding:14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;color:var(--rd-cream)}
+.rd-news svg{color:var(--rd-gold);flex:none}
+.rd-news-t{flex:1;min-width:180px}
+.rd-news h2{color:var(--rd-gold);font:800 1.25rem/1.15 var(--rd-serif);margin:0}
+.rd-news p{margin:.2rem 0 0;font:.82rem/1.4 var(--rd-sans);color:var(--rd-cream)}
+.rd-news .rd-btn{flex:1 1 100%;min-height:46px;font-size:.92rem}
+.rd-ff{margin-top:18px;display:flex;gap:12px;align-items:center;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:12px;text-decoration:none;color:var(--rd-plum)}
+.rd-ff img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.rd-ffbox.has-list{margin-top:18px;background:#fbe3f6;border:1px solid #f0c3e8;border-radius:14px;padding:0 12px 12px}
+.rd-ffbox.has-list .rd-ff{margin-top:0;background:none;border:0;border-radius:0;padding:12px 0 10px}
+.rd-ff-new{border-top-color:#f0c3e8}.rd-ff-new small{color:#6b3f60}
+@media (min-width:520px){.rd-ff-new{grid-template-columns:repeat(3,1fr)}}
+.rd-ff b{display:block;font:800 1.05rem/1.2 var(--rd-serif)}.rd-ff small{font:.82rem/1.35 var(--rd-sans);color:#5a3650}
+.rd-more{max-width:1200px;margin:0 auto;padding:0 14px}
+.rd-more .sec{margin-top:1.4rem}
+.rd-hwp{text-align:center;font:.86rem var(--rd-sans);color:#5a3650;margin:16px 0 0}
+/* bottom nav (mobile only) */
+.pkb{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--rd-cream);border-top:1px solid #d9cbb8;display:grid;grid-template-columns:repeat(5,1fr);padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);box-shadow:0 -2px 10px rgba(27,14,23,.08)}
+.pkb a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:60px;padding:6px 2px;color:var(--rd-plum);font:600 clamp(.6rem,2.9vw,.72rem)/1.1 var(--rd-sans);text-decoration:none;position:relative;white-space:nowrap}
+.pkb a+a:before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:1px;background:#d9cbb8}
+.pkb a.on{color:var(--rd-red)}
+.pkb a.on:after{content:"";position:absolute;top:0;left:22%;right:22%;height:3px;border-radius:0 0 3px 3px;background:var(--rd-red)}
+body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+@media (max-width:339px){
+ .rd-cats{grid-template-columns:repeat(2,1fr)}
+ .rd-picks{grid-template-columns:1fr}
+ .pkh-word{font-size:2.3rem}.pkh-tag{letter-spacing:.08em}
+ .rd-hero-btns{grid-template-columns:1fr}
+}
+@media (min-width:520px){
+ .rd-gift{grid-template-columns:22% 1fr auto;grid-template-areas:"i t b"}
+ .rd-gift .rd-btn{justify-self:end}
+ .rd-news{flex-wrap:nowrap}.rd-news .rd-btn{flex:none}
+ .rd-gems{grid-template-columns:28% 1fr}
+ .rd-gems-new{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:900px){
+ .pkb{display:none}body{padding-bottom:0}
+ .pkh{display:grid;grid-template-columns:auto 1fr minmax(220px,300px);grid-template-rows:auto auto;align-items:center;column-gap:28px;padding:0 max(24px,calc((100% - 1200px)/2))}
+ .pkh-bar,.pk-nav{display:contents!important}
+ .pkh-btn{display:none}
+ .pkh-logo{grid-column:1;grid-row:1;align-items:flex-start;padding:16px 0}
+ .pkh-word{font-size:2.4rem}.pkh-tag{font-size:.6rem;margin-top:6px}
+ html.pkjs .pkh-srch,.pkh-srch{display:block;grid-column:3;grid-row:1;padding:0}
+ .pkh .topnav{grid-column:2;grid-row:1;flex-direction:row;justify-content:center;flex-wrap:wrap;padding:0}
+ .pkh .topnav a{border:0;padding:.5rem .75rem;font-size:.95rem;border-radius:8px}
+ .pkh .catnav{grid-column:1/-1;grid-row:2;background:var(--rd-plum2);margin:0 calc(-1*max(24px,(100vw - 1200px)/2))}
+ .pkh .catnav .in{justify-content:center;padding:.55rem 1rem}
+ .pkh .catnav a{background:transparent;color:var(--rd-cream);border:1px solid rgba(243,235,226,.25)}
+ .rd-w,.rd-more{padding:0 24px}
+ .rd-hero .rd-w{grid-template-columns:1.05fr 1fr;grid-template-areas:"h i" "p i" "b i";column-gap:36px;padding-top:44px;padding-bottom:44px;align-items:start}
+ .rd-hero h1{font-size:clamp(2.6rem,4.4vw,3.6rem);align-self:end}
+ .rd-hero p{font-size:1.12rem;max-width:34ch;align-self:start}
+ .rd-hero-btns{display:flex;gap:12px;align-self:start}
+ .rd-hero-img{margin:0;border-radius:18px;min-height:340px;box-shadow:0 10px 30px rgba(27,14,23,.15)}
+ .rd-cats{grid-template-columns:repeat(9,1fr);gap:12px}
+ .rd-cats a{aspect-ratio:1/1.08}
+ .rd-cats span{font-size:.82rem;padding:.5rem .3rem}
+ .rd-quick{max-width:620px;margin:16px auto 0}
+ .rd-gems{grid-template-columns:200px 1fr 1.25fr;padding:22px 26px;gap:22px}
+ .rd-gems-new{grid-column:3;grid-row:1;border:0;padding:0;margin:0;grid-template-columns:1fr}
+ .rd-gems-all{grid-column:2/-1}
+ .rd-duo{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;align-items:stretch;margin-top:22px}
+ .rd-duo .rd-sec{padding:0}.rd-duo .rd-gift{margin-top:44px;grid-template-columns:30% 1fr;grid-template-areas:"i t" "i b"}
+ .rd-duo .rd-gift .rd-btn{justify-self:start}
+ .rd-picks img{min-height:140px}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://pykkd.com/#website", "url": "https://pykkd.com/", "name": "Pykkd", "alternateName": ["Pykkd.com", "PYKKD"], "description": "Independent Top 10 gift guides and hand-picked product recommendations across Beauty, Tech, Home & Kitchen, Kids, and Budget picks.", "publisher": {"@id": "https://pykkd.com/#organization"}, "inLanguage": "en-US", "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://pykkd.com/search/?q={search_term_string}"}, "query-input": "required name=search_term_string"}}, {"@type": "Organization", "@id": "https://pykkd.com/#organization", "name": "Pykkd", "url": "https://pykkd.com/", "logo": {"@type": "ImageObject", "url": "https://pykkd.com/brand/favicon-512.png", "width": 512, "height": 512}, "email": "hello@pykkd.com", "sameAs": ["https://www.pinterest.com/pykkd/", "https://www.tiktok.com/@pykkd.com", "https://linktr.ee/pykkd"]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pykkd.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://pykkd.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Tired of Plugging In Your Christmas Lights Every Night? How to Put Them on Autopilot With Smart Plugs and Alexa (No More Cold-Porch Shuffle)", "item": "https://pykkd.com/blog/christmas-lights-smart-plugs-alexa/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Tired of Plugging In Your Christmas Lights Every Night? How to Put Them on Autopilot With Smart Plugs and Alexa (No More Cold-Porch Shuffle)", "description": "Tired of plugging in Christmas lights every night? A lighthearted how-to for putting them on autopilot with smart plug schedules, Alexa routines and groups.", "image": "https://pykkd.com/img/covers/christmas-lights-smart-plugs-alexa.png", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "wordCount": 1154, "mainEntityOfPage": "https://pykkd.com/blog/christmas-lights-smart-plugs-alexa/", "author": {"@type": "Organization", "name": "Pykkd", "url": "https://pykkd.com/"}, "publisher": {"@type": "Organization", "name": "Pykkd", "url": "https://pykkd.com/"}, "articleSection": "Tech"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="pkh"><div class="pkh-bar">
+<button class="pkh-btn pkh-menu" type="button" aria-controls="pk-nav" aria-expanded="false" aria-label="Open menu"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<a class="pkh-logo" href="../../"><span class="pkh-word">PYKKD</span><span class="pkh-tag">DISCOVER &bull; EXPLORE &bull; FIND SOMETHING GREAT</span></a>
+<button class="pkh-btn pkh-search" type="button" aria-controls="pkh-srch" aria-expanded="false" aria-label="Search"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+</div>
+<div class="pkh-srch" id="pkh-srch"><form class="srch" role="search" action="../../search/" method="get"><label for="srch-q" class="skip">Search Pykkd</label><input id="srch-q" name="q" type="search" placeholder="Search Pykkd" autocomplete="off"><ul class="srch-r" hidden></ul></form></div>
+<div class="pk-nav" id="pk-nav">
+<nav class="topnav" aria-label="Site"><a href="../../all-guides/">All guides</a><a href="../../gift-finder/">Gift Finder</a><a href="../../hidden-gems/">Hidden Gems</a><a href="../../daily-deals/">Daily deals</a><a href="../../blog/">Blog</a><a href="../../about/">About</a></nav>
+<nav class="catnav" aria-label="Categories"><div class="in"><a class="beauty" href="../../category/beauty/">Beauty</a><a class="tech on" href="../../category/tech/" aria-current="page">Tech</a><a class="home-kitchen" href="../../category/home-kitchen/">Home &amp; Kitchen</a><a class="for-him" href="../../category/for-him/">For Him</a><a class="for-her" href="../../category/for-her/">For Her</a><a class="kids" href="../../category/kids/">Kids</a><a class="budget" href="../../category/budget/">Budget</a><a class="big-ticket" href="../../category/big-ticket/">Big-Ticket</a><a class="hidden-gems" href="../../hidden-gems/">Hidden Gems</a><a class="fun-finds" href="../../fun-finds/">Fun Finds</a></div></nav>
+</div></header><script>(function(){var h=document.documentElement,m=document.querySelector('.pkh-menu'),s=document.querySelector('.pkh-search');if(!m||!s)return;
+function set(b,c,on){h.classList.toggle(c,on);b.setAttribute('aria-expanded',on?'true':'false');if(b===m)b.setAttribute('aria-label',on?'Close menu':'Open menu')}
+m.addEventListener('click',function(){var on=!h.classList.contains('pk-menu-open');set(s,'pk-srch-open',false);set(m,'pk-menu-open',on)});
+s.addEventListener('click',function(){var on=!h.classList.contains('pk-srch-open');set(m,'pk-menu-open',false);set(s,'pk-srch-open',on);if(on){var i=document.getElementById('srch-q');if(i)i.focus()}});
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape'){if(h.classList.contains('pk-menu-open'))m.focus();set(m,'pk-menu-open',false);set(s,'pk-srch-open',false)}});
+document.addEventListener('click',function(ev){if(h.classList.contains('pk-menu-open')&&!ev.target.closest('.pkh'))set(m,'pk-menu-open',false)});
+})();</script>
+<p class="disc">Pykkd earns commissions from qualifying purchases through various affiliate programs, including Best Buy Creator. As an Amazon Associate I earn from qualifying purchases.</p>
+<div id="main"><main>
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../blog/">Blog</a></li><li aria-current="page">Tired of Plugging In Your Christmas Lights Every Night? How to Put Them on Autopilot With Smart Plugs and Alexa (No More Cold-Porch Shuffle)</li></ol></nav>
+<article class="post">
+
+<h1>Tired of Plugging In Your Christmas Lights Every Night? How to Put Them on Autopilot With Smart Plugs and Alexa (No More Cold-Porch Shuffle)</h1>
+<p class="meta"><a href="../../category/tech/">Tech</a> · <time datetime="2026-12-18">December 18, 2026</time> · 5 min read</p>
+<img class="cover" src="../../img/covers/christmas-lights-smart-plugs-alexa.png" width="1000" height="1500" alt="Tired of Plugging In Your Christmas Lights Every Night? How to Put Them on Autopilot With Smart Plugs and Alexa (No More Cold-Porch Shuffle) cover image" fetchpriority="high">
+
+<p>Every evening, someone in the house puts on shoes, opens the door and does the cold-porch shuffle to plug in the Christmas lights. A few hours later, everyone is in pajamas, and someone asks, &quot;Did anybody turn off the lights?&quot; Cue the second cold-porch shuffle, this time in slippers.</p>
+<p>If that sounds familiar, the lights can handle this themselves. A smart plug, a schedule and a couple of Alexa routines can turn the display on and off without anyone braving the porch. <em>Last checked: Dec 18, 2026.</em></p>
+<p><strong>The short version:</strong></p>
+<ul><li>Put a schedule on the smart plug: on at sunset, off at a set time, repeating weekly</li><li>Use Alexa routines and simple voice names like &quot;Alexa, turn on the porch lights&quot;</li><li>Group indoor and outdoor plugs so one command runs the whole display</li><li>Use Away Mode when you travel for the holidays</li><li>Know what to check if a plug goes offline or a routine does not fire</li><li>Keep outdoor cords safe</li></ul>
+<h2>Fix 1: let the plug keep the schedule</h2>
+<p>The easiest autopilot lives right on the smart plug. TP-Link's <a href="https://www.tp-link.com/us/support/faq/947/" rel="noopener">Kasa schedule, Away Mode and timer guide</a> explains how to schedule a single device from its device page in the Kasa app:</p>
+<ul><li>Open the device page, choose <strong>Schedule</strong>, then tap <strong>+</strong> to add a new schedule</li><li>Choose a <strong>Custom Time</strong>, <strong>Sunrise</strong> or <strong>Sunset</strong>. Sunrise and sunset can also have an offset time, and they sync to your region</li><li>Set the <strong>Repeat</strong> days within a week</li><li>Tap <strong>Save</strong>. You can enable or disable a schedule later</li></ul>
+<p>For Christmas lights, a friendly setup is &quot;on at sunset&quot; and &quot;off at a set time,&quot; repeated daily. The lights show up when it gets dark and clock out without a reminder.</p>
+<p>Kasa also has a <strong>countdown timer</strong>, which turns a device on or off after a set amount of time. Handy for party lights you want off afterward.</p>
+<h2>Fix 2: give Alexa a routine and an easy name</h2>
+<p>Schedules handle the everyday rhythm. Voice commands handle the moments when you want the lights on right now.</p>
+<p>Amazon's help page on <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=TdcJSgWHc5BJHLtVsP" rel="nofollow sponsored noopener" target="_blank">creating an Alexa routine</a> lists these steps:</p>
+<ol><li>Open the Alexa app</li><li>Select <strong>More</strong></li><li>Select <strong>Routines</strong></li><li>Select <strong>Plus</strong></li><li>Select <strong>Add an event</strong> and choose what starts the routine</li><li>Select <strong>Add an action</strong> and choose the action. You can select multiple actions for the same routine</li><li>Select <strong>Save</strong></li></ol>
+<p>Give your plugs simple names in the app, such as &quot;porch lights&quot; or &quot;tree lights.&quot; Then &quot;Alexa, turn on the porch lights&quot; is easy to remember, even for whoever calls every smart device &quot;the thing.&quot;</p>
+<p>A routine starts from an event and runs one or more actions, so one routine can turn lights on and another can turn them off.</p>
+<h2>Fix 3: group the whole display</h2>
+<p>If you have lights on the porch, the tree and the windows, you do not want three separate commands. Grouping lets one action control several plugs.</p>
+<p>In the Kasa app, the guide says you can schedule several devices at once with <strong>Smart Actions</strong>:</p>
+<ul><li>Go to <strong>Smart</strong>, tap <strong>+</strong>, and choose <strong>Smart Actions</strong></li><li>Add a trigger time: custom, sunrise or sunset</li><li>Add actions for the devices you want to control</li><li>Or create a <strong>group</strong> of devices and add the group as the action</li></ul>
+<p>Alexa routines can also include multiple actions, so one routine can switch several plugs together. Name the group something cheerful, like &quot;Christmas lights,&quot; and the whole display answers to one request.</p>
+<h2>Fix 4: Away Mode for holiday travel</h2>
+<p>Heading out of town? Kasa <strong>Away Mode</strong> randomly turns a device on and off within a time window you set, so it looks like someone is home. In the Kasa app, open the device page, tap the <strong>Away</strong> icon, set the start and end time, choose the repeat days and tap <strong>Start</strong>. You can stop it from the same page anytime.</p>
+<p>Nice for holiday travel: the lights still come on, just not on a perfectly predictable schedule.</p>
+<h2>Fix 5: when a plug goes offline or a routine does not fire</h2>
+<p>Autopilot is great until the lights take the night off. Before blaming the plug, check the basics:</p>
+<ul><li><strong>Power:</strong> make sure the plug is switched on at the outlet and the lights themselves still work when plugged in directly</li><li><strong>Wi-Fi:</strong> smart plug schedules and actions need the device connected. If the plug shows offline in the app, check your Wi-Fi</li><li><strong>Schedule status:</strong> in Kasa, a saved schedule can be enabled or disabled manually. Make sure it is enabled</li><li><strong>Time settings:</strong> Kasa notes that sunrise and sunset times sync by region, and that location and time settings matter for automations. If a schedule runs at a strange hour, check those settings</li><li><strong>Routine setup:</strong> in Alexa, open the routine and confirm the event and actions are the ones you meant, then save again</li></ul>
+<p>If a routine does not fire, it is often a setting that got switched off, not a mystery.</p>
+<h2>Fix 6: outdoor cord safety</h2>
+<p>Outdoor lights mean outdoor cords, and those deserve a quick check. The Electrical Safety Foundation International's <a href="https://www.esfi.org/extension-cord-safety-tips/" rel="noopener">extension cord safety tips</a> say:</p>
+<ul><li>Make sure the extension cord is <strong>rated for the products plugged into it</strong> and <strong>marked for indoor or outdoor use</strong></li><li>In ESFI's cord designations, <strong>&quot;W&quot; means rated for outdoor use</strong></li><li><strong>Never use a cord that feels hot or is damaged</strong> in any way</li><li>Do not overload extension cords or let them run through water or snow on the ground</li></ul>
+<p>A smart plug does not make an outdoor cord safer by itself. Use outdoor-rated cords and plugs outdoors, and replace anything worn or damaged.</p>
+<h2>Keeping it running each season</h2>
+<p>Smart plugs are low-maintenance, but a yearly check helps:</p>
+<ul><li>Replace outdoor cords that are cracked, frayed or worn</li><li>Replace weather-exposed plugs if the casing or connections show wear</li><li>Check the app for firmware updates before the season starts</li><li>Review schedules, groups and routines each year, especially after a Wi-Fi change</li></ul>
+<h2>Who should skip this</h2>
+<p>If your Christmas lights already have a built-in timer, they are already on autopilot. Let them do their job and enjoy the evening.</p>
+<p>And if you have one indoor string that you switch off on the way to bed, you probably do not need schedules, groups or routines. Your nightly routine is already the automation. Everyone else, especially anyone tired of the cold-porch shuffle in slippers, can let the plug take the night shift.</p>
+<p class="callout">This is a general how-to based on the Kasa, Alexa and ESFI pages linked above. App menus can change, so follow the current app if a label looks different. Last checked: Dec 18, 2026.</p>
+<p>Want the weekly picks in your inbox? <a href="https://preview.mailerlite.io/forms/2744558/202421660617278565/share" rel="noopener">Join the Pykkd newsletter</a>. Just the picks, no spam, and your email is never sold. (We promise our inbox is less cluttered than yours.)</p>
+<p class="callout">Pykkd earns commissions from qualifying purchases through various affiliate programs, including Best Buy Creator. As an Amazon Associate I earn from qualifying purchases. Links to Amazon and Best Buy on this page are affiliate links; prices and availability change often, so check the retailer for current details.</p>
+</article>
+
+<section class="sec"><h2>More from the blog</h2><ul class="posts"><li class="cc-home-kitchen"><a href="../../blog/small-kitchen-storage-holiday-fixes/"><img src="../../img/covers/small-kitchen-storage-holiday-fixes.png" width="84" height="126" alt="" loading="lazy" decoding="async"><span><span class="tag">Home &amp; Kitchen</span><b>Need More Storage in a Small Kitchen? Simple Fixes Before Holiday Cooking Takes Over (Make Room for the Cookies)</b><small>Need more storage in a small kitchen? Free-first fixes for counters, cabinets and the lid pile, so holiday cooking and…</small></span></a></li><li class="cc-beauty"><a href="../../blog/gifts-for-curly-hair-4-hair-tools/"><img src="../../img/covers/gifts-for-curly-hair-4-hair-tools.png" width="84" height="126" alt="" loading="lazy" decoding="async"><span><span class="tag">Beauty</span><b>Gifts for Curly Hair: 4 Hair Tools That Work With Curls, Not Against Them</b><small>Four hair tools for curly, coily and wavy hair compared honestly: the Shark SpeedStyle Pro Curly-Coily HD732…</small></span></a></li><li class="cc-home-kitchen"><a href="../../blog/bbq-gifts-for-men-4-grill-gifts/"><img src="../../img/covers/bbq-gifts-for-men-4-grill-gifts.png" width="84" height="126" alt="" loading="lazy" decoding="async"><span><span class="tag">Home &amp; Kitchen</span><b>BBQ Gifts for Men: 4 Grill Gifts Worth Unwrapping</b><small>Four BBQ gifts for men compared honestly: the MEATER SE wireless thermometer, Cuisinart cast iron smash burger press…</small></span></a></li><li class="cc-tech"><a href="../../blog/tangled-charging-cables-fixes/"><img src="../../img/covers/tangled-charging-cables-fixes-photo.png" width="84" height="126" alt="" loading="lazy" decoding="async"><span><span class="tag">Tech</span><b>Hate Tangled Charging Cables? Simple Fixes for Your Desk, Nightstand and Travel Bag (Untie the Knot)</b><small>Hate tangled charging cables? Free fixes first, then simple setups for your desk, nightstand, travel bag and car, plus…</small></span></a></li></ul></section>
+</main></div>
+<footer>
+<nav aria-label="Footer"><a href="../../">Home</a><a href="../../daily-deals/">Daily deals</a><a href="../../blog/">Blog</a><a href="../../about/">About</a><a href="../../how-we-pick/">How we pick</a><a href="../../disclosure/">Disclosure &amp; Privacy</a></nav>
+<p>Pykkd earns commissions from qualifying purchases through various affiliate programs, including Best Buy Creator. As an Amazon Associate I earn from qualifying purchases.</p>
+<p>Product availability changes often; check Amazon or Best Buy for current details.</p>
+<p>&copy; 2026 Pykkd</p>
+</footer>
+<nav class="pkb" aria-label="Quick navigation"><a href="../../"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg><span>Home</span></a><a href="../../#categories"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg><span>Categories</span></a><a href="../../hidden-gems/"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l3 6-9 12L3 9z"/><path d="M3 9h18M9 3l3 6 3-6M12 9v12"/></svg><span>Hidden Gems</span></a><a href="../../daily-deals/"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12 12 20 3 11V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span>Deals</span></a><a href="../../about/"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg><span>About</span></a></nav>
+<script src="../../search.js" defer></script>
+<script>(function(){var els=document.querySelectorAll('[data-updated]');if(!els.length)return;function dayKey(d){try{return new Intl.DateTimeFormat('en-CA',{timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'}).format(d)}catch(e){return d.toISOString().slice(0,10)}}var now=new Date(),today=dayKey(now),yday=dayKey(new Date(now.getTime()-864e5));for(var i=0;i<els.length;i++){var t=Date.parse(els[i].getAttribute('data-updated'));if(isNaN(t))continue;var then=new Date(t),k=dayKey(then),h=Math.floor((now-then)/36e5),txt;if(k===today){txt=h>=1?'Refreshed '+h+'h ago':'Updated today'}else if(k===yday){txt='Updated yesterday'}else{continue}var pre=/^Last checked/.test(els[i].textContent);if(pre){txt='Last checked '+txt.replace(/^(Refreshed|Updated) /,'')}els[i].textContent=txt+(pre?'.':'')}})();</script><div class="pk-pop" id="pk-pop" hidden role="dialog" aria-modal="true" aria-labelledby="pk-pop-h"><div class="pk-pop-bd" data-close></div>
+<div class="pk-pop-box"><button type="button" class="pk-pop-x" aria-label="Close" data-close>&times;</button>
+<span class="pk-pop-k">The Pykkd weekly</span><h2 id="pk-pop-h">Get our best finds in your inbox</h2>
+<p>One short email a week with the picks worth your time. You can also get a daily deal-of-the-day email. No spam, unsubscribe anytime.</p>
+<div class="pk-newsletter-form">
+<p>Pick your topics and the daily deals email on the next page.</p>
+<p><a class="pk-open" href="https://preview.mailerlite.io/forms/2744558/202421660617278565/share" target="_blank" rel="noopener noreferrer">Sign up free</a></p>
+<p class="pk-privacy"><a href="/disclosure/">Privacy</a></p>
+</div>
+</div></div>
+<style>.pk-pop{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:1rem}.pk-pop[hidden]{display:none}.pk-pop-bd{position:absolute;inset:0;background:rgba(10,25,20,.62)}.pk-pop-box{position:relative;background:#fffdf8;border:2px solid #e0b04a;border-radius:16px;max-width:460px;width:100%;max-height:90vh;overflow:auto;padding:1.6rem 1.3rem 1.2rem;box-shadow:0 18px 50px rgba(0,0,0,.35);text-align:center}.pk-pop-box h2{font-family:"Playfair Display",Georgia,"Times New Roman",serif;color:#123c2f;font-size:1.5rem;margin:.3rem 0 .5rem}.pk-pop-box p{color:#5f5850;margin:0 0 .8rem}.pk-pop-k{color:#b8860b;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem}.pk-pop-x{position:absolute;top:.4rem;right:.5rem;background:none;border:0;font-size:1.8rem;line-height:1;color:#123c2f;cursor:pointer;padding:.2rem .5rem;min-height:44px;min-width:44px}.pk-open{display:inline-block;font:inherit;font-weight:700;font-size:1rem;background:var(--gold,#e0b04a);color:#1d1b19;text-decoration:none;border:0;border-radius:999px;padding:.75rem 1.4rem;min-height:48px;margin:.2rem 0 .9rem;cursor:pointer;box-shadow:0 2px 0 rgba(0,0,0,.18)}.pk-open:hover{background:#cf9d33}.signup button.pk-open{cursor:pointer;min-height:48px;border-radius:999px}@media(max-width:520px){.pk-pop{align-items:flex-end;padding:0}.pk-pop-box{border-radius:16px 16px 0 0;max-height:85vh}}</style>
+
+
+
+
+<script>window.goatcounter=Object.assign(window.goatcounter||{},{no_onload:(navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true)});</script>
+<script data-goatcounter="https://pykkd.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<!-- Pykkd privacy -->
+<link rel="stylesheet" href="/privacy/controls.css">
+<script src="/privacy/controls.js" defer></script>
+<noscript><p><a href="/newsletter/">Newsletter signup</a>. Affiliate links may use referral tracking after you follow them. <a href="/disclosure/">Privacy details</a>.</p></noscript>
+<!-- /Pykkd privacy -->
+</body>
+</html>
