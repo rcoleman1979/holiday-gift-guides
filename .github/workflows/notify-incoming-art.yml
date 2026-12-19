@@ -1,0 +1,33 @@
+name: Notify Buddy of incoming-art images
+
+# Fires only when an image file under incoming-art/ is pushed to main.
+# topics.md, README*, alt text files and normal site deploys do not trigger it.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'incoming-art/**/*.webp'
+      - 'incoming-art/**/*.png'
+      - 'incoming-art/**/*.jpg'
+      - 'incoming-art/**/*.jpeg'
+      - 'incoming-art/**/*.WEBP'
+      - 'incoming-art/**/*.PNG'
+      - 'incoming-art/**/*.JPG'
+      - 'incoming-art/**/*.JPEG'
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send signed webhook to Buddy
+        env:
+          BUDDY_ART_WEBHOOK_SECRET: ${{ secrets.BUDDY_ART_WEBHOOK_SECRET }}
+        run: |
+          set -euo pipefail
+          TS=$(date +%s)
+          BODY=$(printf '{"event":"incoming_art_push","repo":"%s","sha":"%s"}' "$GITHUB_REPOSITORY" "$GITHUB_SHA")
+          SIG=$(printf '%s.%s' "$TS" "$BODY" | openssl dgst -sha256 -hmac "$BUDDY_ART_WEBHOOK_SECRET" | awk '{print $NF}')
+          curl -fsS -X POST "https://api2.cursor.sh/automations/webhook/1553b2fd-d284-5299-8038-492b8fd812b4" -H "Content-Type: application/json" -H "X-Buddy-Signature: t=${TS},v1=${SIG}" -d "$BODY"
