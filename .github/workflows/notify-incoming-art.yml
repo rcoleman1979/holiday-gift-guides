@@ -1,6 +1,6 @@
 name: Notify Buddy of incoming-art images
 
-# Fires only when an image file under incoming-art/ is pushed to main.
+# Fires only when an image file (plain .webp/.png/.jpg/.jpeg, or base64 text .webp.b64 etc.) under incoming-art/ is pushed to main.
 # topics.md, README*, alt text files and normal site deploys do not trigger it.
 on:
   push:
@@ -14,6 +14,22 @@ on:
       - 'incoming-art/**/*.PNG'
       - 'incoming-art/**/*.JPG'
       - 'incoming-art/**/*.JPEG'
+      - 'incoming-art/**/*.webp.b64'
+      - 'incoming-art/**/*.webp.B64'
+      - 'incoming-art/**/*.WEBP.b64'
+      - 'incoming-art/**/*.WEBP.B64'
+      - 'incoming-art/**/*.png.b64'
+      - 'incoming-art/**/*.png.B64'
+      - 'incoming-art/**/*.PNG.b64'
+      - 'incoming-art/**/*.PNG.B64'
+      - 'incoming-art/**/*.jpg.b64'
+      - 'incoming-art/**/*.jpg.B64'
+      - 'incoming-art/**/*.JPG.b64'
+      - 'incoming-art/**/*.JPG.B64'
+      - 'incoming-art/**/*.jpeg.b64'
+      - 'incoming-art/**/*.jpeg.B64'
+      - 'incoming-art/**/*.JPEG.b64'
+      - 'incoming-art/**/*.JPEG.B64'
 
 permissions:
   contents: read
