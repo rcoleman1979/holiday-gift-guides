@@ -5,8 +5,18 @@
     <link>https://pykkd.com/daily-deals/</link>
     <description>Today's featured deal of the day from a few deal sites. Two picks each morning, with a link to see them all.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:11:31 -0600</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:54:29 -0600</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Today's deals, Dec 22</title>
+      <link>https://pykkd.com/daily-deals/</link>
+      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 05:54:08 -0600</pubDate>
+      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-22/thatdailydeal.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Couch, Bed &amp; Car Cup Holder Pillow Tray &amp; Caddy</strong><br>That Daily Deal · $14.99</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-22/13deals.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Wildfire Quad Jet Windproof Adjustable Flame Torch Lighter</strong><br>13 Deals · $14.99</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
+      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-22/thatdailydeal.jpg" length="55627" type="image/jpeg" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-22/thatdailydeal.jpg" medium="image" type="image/jpeg" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-22/13deals.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>Today's deals, Dec 21</title>
       <link>https://pykkd.com/daily-deals/</link>
@@ -66,16 +76,6 @@
       <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-16/thatdailydeal.jpg" length="39873" type="image/jpeg" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-16/thatdailydeal.jpg" medium="image" type="image/jpeg" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-16/tanga.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Today's deals, Dec 15</title>
-      <link>https://pykkd.com/daily-deals/</link>
-      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-15</guid>
-      <pubDate>Tue, 15 Dec 2026 05:47:02 -0600</pubDate>
-      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-15/sidedeal.webp" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Aukey MagFusion 15W Qi2 MagSafe Wireless Charging Vent Mount</strong><br>SideDeal · $14.99</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-15/meh.png" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>2-Pack: Aukey Magfusion Qi2 2-in-1 Foldable Charger 2 for</strong><br>Meh · $20.00</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
-      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-15/sidedeal.webp" length="183566" type="image/webp" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-15/sidedeal.webp" medium="image" type="image/webp" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-15/meh.png" medium="image" type="image/png" />
     </item>
   </channel>
 </rss>
