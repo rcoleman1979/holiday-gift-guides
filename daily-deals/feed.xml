@@ -5,8 +5,18 @@
     <link>https://pykkd.com/daily-deals/</link>
     <description>Today's featured deal of the day from a few deal sites. Two picks each morning, with a link to see them all.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 10:08:37 -0600</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:51:14 -0600</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Today's deals, Dec 24</title>
+      <link>https://pykkd.com/daily-deals/</link>
+      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 05:50:51 -0600</pubDate>
+      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-24/morningsave.webp" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Trophy Skin BrightenMD 4-in-1 LED Light Therapy Device</strong><br>MorningSave · $10.00</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-24/sidedeal.webp" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>4-Pack: Under Project Micro Modal Boxer Briefs</strong><br>SideDeal · 4 for $12.00</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
+      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-24/morningsave.webp" length="46786" type="image/webp" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-24/morningsave.webp" medium="image" type="image/webp" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-24/sidedeal.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Today's deals, Dec 23</title>
       <link>https://pykkd.com/daily-deals/</link>
@@ -66,16 +76,6 @@
       <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-18/thatdailydeal.jpg" length="77734" type="image/jpeg" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-18/thatdailydeal.jpg" medium="image" type="image/jpeg" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-18/13deals.png" medium="image" type="image/png" />
-    </item>
-    <item>
-      <title>Today's deals, Dec 17</title>
-      <link>https://pykkd.com/daily-deals/</link>
-      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 05:53:58 -0600</pubDate>
-      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-17/thatdailydeal.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>6 Piece Satin Set - You will receive 2 satin pillow cases, a satin sleep mask and 3 satin hair scrunchies</strong><br>That Daily Deal · $14.99</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-17/tanga.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Bitzee Interactive Character Toy - 2 Styles</strong><br>Tanga · $14.99</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
-      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-17/thatdailydeal.jpg" length="39873" type="image/jpeg" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-17/thatdailydeal.jpg" medium="image" type="image/jpeg" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-17/tanga.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
