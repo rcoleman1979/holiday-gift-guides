@@ -5,8 +5,18 @@
     <link>https://pykkd.com/daily-deals/</link>
     <description>Today's featured deal of the day from a few deal sites. Two picks each morning, with a link to see them all.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 17:57:47 -0600</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:52:07 -0600</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Today's deals, Dec 26</title>
+      <link>https://pykkd.com/daily-deals/</link>
+      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 05:51:45 -0600</pubDate>
+      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-26/tanga.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>2-Pack Rechargeable Flashlight High Lumens USB Zoomable Tactical Emergency Use</strong><br>Tanga · $13.99</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-26/13deals.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Wildfire Quad Jet Windproof Adjustable Flame Torch Lighter</strong><br>13 Deals · $14.99</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
+      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-26/tanga.jpg" length="69898" type="image/jpeg" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-26/tanga.jpg" medium="image" type="image/jpeg" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-26/13deals.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>Today's deals, Dec 25</title>
       <link>https://pykkd.com/daily-deals/</link>
@@ -66,16 +76,6 @@
       <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-20/thatdailydeal.jpg" length="77734" type="image/jpeg" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-20/thatdailydeal.jpg" medium="image" type="image/jpeg" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-20/sidedeal.webp" medium="image" type="image/webp" />
-    </item>
-    <item>
-      <title>Today's deals, Dec 19</title>
-      <link>https://pykkd.com/daily-deals/</link>
-      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 05:51:23 -0600</pubDate>
-      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-19/thatdailydeal.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Portable Karaoke Machine with Two Mics - Great deal because you will receive a random color</strong><br>That Daily Deal · $9.99</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-19/13deals.png" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Light Up RGB LED Dry / Erase Drawing Board</strong><br>13 Deals · $14.99</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
-      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-19/thatdailydeal.jpg" length="77734" type="image/jpeg" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-19/thatdailydeal.jpg" medium="image" type="image/jpeg" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-19/13deals.png" medium="image" type="image/png" />
     </item>
   </channel>
 </rss>
