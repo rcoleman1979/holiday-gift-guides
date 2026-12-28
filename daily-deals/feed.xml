@@ -5,8 +5,18 @@
     <link>https://pykkd.com/daily-deals/</link>
     <description>Today's featured deal of the day from a few deal sites. Two picks each morning, with a link to see them all.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 05:46:48 -0600</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:49:29 -0600</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Today's deals, Dec 28</title>
+      <link>https://pykkd.com/daily-deals/</link>
+      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 05:49:09 -0600</pubDate>
+      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-28/thatdailydeal.png" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>2 PACK of 1200 Lumen Adjustable Beam Aluminum Tactical Flashlights - &quot;Where</strong><br>That Daily Deal · $9.98</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-28/sidedeal.webp" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Ginsu Kiso 12-Piece Steak Knife Set</strong><br>SideDeal · $14.99</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
+      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-28/thatdailydeal.png" length="326521" type="image/png" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-28/thatdailydeal.png" medium="image" type="image/png" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-28/sidedeal.webp" medium="image" type="image/webp" />
+    </item>
     <item>
       <title>Today's deals, Dec 27</title>
       <link>https://pykkd.com/daily-deals/</link>
@@ -66,16 +76,6 @@
       <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-22/thatdailydeal.jpg" length="55627" type="image/jpeg" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-22/thatdailydeal.jpg" medium="image" type="image/jpeg" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-22/13deals.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Today's deals, Dec 21</title>
-      <link>https://pykkd.com/daily-deals/</link>
-      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 05:53:40 -0600</pubDate>
-      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-21/thatdailydeal.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Couch, Bed &amp; Car Cup Holder Pillow Tray &amp; Caddy</strong><br>That Daily Deal · $14.99</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-21/13deals.png" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Light Up RGB LED Dry / Erase Drawing Board</strong><br>13 Deals · $14.99</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
-      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-21/thatdailydeal.jpg" length="55627" type="image/jpeg" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-21/thatdailydeal.jpg" medium="image" type="image/jpeg" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-21/13deals.png" medium="image" type="image/png" />
     </item>
   </channel>
 </rss>
