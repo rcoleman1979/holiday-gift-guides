@@ -5,8 +5,18 @@
     <link>https://pykkd.com/daily-deals/</link>
     <description>Today's featured deal of the day from a few deal sites. Two picks each morning, with a link to see them all.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:20:16 -0600</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:55:55 -0600</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Today's deals, Dec 29</title>
+      <link>https://pykkd.com/daily-deals/</link>
+      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 05:55:35 -0600</pubDate>
+      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-29/sidedeal.webp" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>8-Pack: Perfect Pod Cafe Fill Reusable K-Cup Pods with Coffee Scoop</strong><br>SideDeal · 8 for $12.00</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-29/thatdailydeal.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>2-in-1 Wall Charger and Portable Power Bank With Built-In Charging Cable</strong><br>That Daily Deal · $14.99</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
+      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-29/sidedeal.webp" length="223218" type="image/webp" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-29/sidedeal.webp" medium="image" type="image/webp" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-29/thatdailydeal.jpg" medium="image" type="image/jpeg" />
+    </item>
     <item>
       <title>Today's deals, Dec 28</title>
       <link>https://pykkd.com/daily-deals/</link>
@@ -66,16 +76,6 @@
       <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-23/tanga.jpg" length="31770" type="image/jpeg" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-23/tanga.jpg" medium="image" type="image/jpeg" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-23/thatdailydeal.jpg" medium="image" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Today's deals, Dec 22</title>
-      <link>https://pykkd.com/daily-deals/</link>
-      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 05:54:08 -0600</pubDate>
-      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-22/thatdailydeal.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Couch, Bed &amp; Car Cup Holder Pillow Tray &amp; Caddy</strong><br>That Daily Deal · $14.99</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-22/13deals.jpg" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Wildfire Quad Jet Windproof Adjustable Flame Torch Lighter</strong><br>13 Deals · $14.99</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
-      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-22/thatdailydeal.jpg" length="55627" type="image/jpeg" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-22/thatdailydeal.jpg" medium="image" type="image/jpeg" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-22/13deals.jpg" medium="image" type="image/jpeg" />
     </item>
   </channel>
 </rss>
