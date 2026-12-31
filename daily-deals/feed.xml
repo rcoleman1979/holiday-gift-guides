@@ -5,8 +5,18 @@
     <link>https://pykkd.com/daily-deals/</link>
     <description>Today's featured deal of the day from a few deal sites. Two picks each morning, with a link to see them all.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:42:35 -0600</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:47:04 -0600</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Today's deals, Dec 31</title>
+      <link>https://pykkd.com/daily-deals/</link>
+      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 05:46:40 -0600</pubDate>
+      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-31/morningsave.webp" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>3-Pack: Statik Hypermount Vacuum Suction Magnetic Phone Mount</strong><br>MorningSave · 3 for $14.99</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-31/meh.png" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Homedics 400 Series Upper Arm Blood Pressure Monitor</strong><br>Meh · $14.99</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
+      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-31/morningsave.webp" length="59022" type="image/webp" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-31/morningsave.webp" medium="image" type="image/webp" />
+      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-31/meh.png" medium="image" type="image/png" />
+    </item>
     <item>
       <title>Today's deals, Dec 30</title>
       <link>https://pykkd.com/daily-deals/</link>
@@ -66,16 +76,6 @@
       <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-25/13deals.jpg" length="32619" type="image/jpeg" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-25/13deals.jpg" medium="image" type="image/jpeg" />
       <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-25/meh.png" medium="image" type="image/png" />
-    </item>
-    <item>
-      <title>Today's deals, Dec 24</title>
-      <link>https://pykkd.com/daily-deals/</link>
-      <guid isPermaLink="false">https://pykkd.com/daily-deals/#2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 05:50:51 -0600</pubDate>
-      <description><![CDATA[<p>Today's 2 picks:</p><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-24/morningsave.webp" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>Trophy Skin BrightenMD 4-in-1 LED Light Therapy Device</strong><br>MorningSave · $10.00</p></div><div><p><img src="https://pykkd.com/img/daily-deals/archive/2026-12-24/sidedeal.webp" alt="" width="600" style="max-width:100%;height:auto"></p><p><strong>4-Pack: Under Project Micro Modal Boxer Briefs</strong><br>SideDeal · 4 for $12.00</p></div><p><a href="https://pykkd.com/daily-deals/">See all today's deals</a></p>]]></description>
-      <enclosure url="https://pykkd.com/img/daily-deals/archive/2026-12-24/morningsave.webp" length="46786" type="image/webp" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-24/morningsave.webp" medium="image" type="image/webp" />
-      <media:content url="https://pykkd.com/img/daily-deals/archive/2026-12-24/sidedeal.webp" medium="image" type="image/webp" />
     </item>
   </channel>
 </rss>
